@@ -167,13 +167,13 @@
       }
     },
     "2026-11-23": {
-      "commits": 11,
+      "commits": 16,
       "projects": 4,
-      "active_days": 2,
+      "active_days": 3,
       "claude_commits": 8,
       "top_project": {
-        "title": "Wlprz",
-        "commits": 6
+        "title": "Paratroopers: Air Assault",
+        "commits": 8
       }
     }
   }
