@@ -10,7 +10,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 > I'm Todd Dube, an AI/ML architect in Richmond, VA. I started out writing 6502 assembly on a Commodore 64, spent years in C# and .NET, and now build GenAI platforms by day. These projects are what I build on nights and weekends.
 
 <!-- UPDATED:START -->
-<sub>Updated Dec 4, 2026 from the GitHub API · 5 projects active in the last 30 days · WK 49: 7 commits</sub>
+<sub>Updated Dec 5, 2026 from the GitHub API · 12 projects active in the last 30 days · WK 49: 80 commits</sub>
 <!-- UPDATED:END -->
 
 ## Most active right now
@@ -18,10 +18,10 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- TOP:START -->
 | Project | Commits (30 days) | Last 12 weeks |
 |---|---|---|
-| **[claudeMon](https://github.com/todddube/claudeMon)**<br><sub>Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.</sub> | 66 | `▁▁▁▁▁▁▁▁▂█▁▁` |
-| **[Paratroopers: Air Assault](https://github.com/todddube/paratroopers-rebuild)**<br><sub>A labour-of-love Swift rebuild of the 2010 iPhone game Paratroopers: Air Assault for modern iPhone and iPad. Progress log and showcase.</sub> | 15 | `▁▁▁▁▁▁▁▁▁▁▁█` |
-| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit.</sub> | 8 | `▁▁▁▅▃▅▁▁▁▁█▁` |
-| **[Wlprz](https://github.com/todddube/Wlprz)**<br><sub>Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar.</sub> | 6 | `▁▁▁▁▁▁▁▁▁▁█▁` |
+| **[claudeMon](https://github.com/todddube/claudeMon)**<br><sub>Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.</sub> | 81 | `▁▁▁▁▁▁▁▁▂█▁▃` |
+| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 53 | `▁▁▁▁▂▁▁▂▁▁▁█` |
+| **[Paratroopers: Air Assault](https://github.com/todddube/paratroopers-rebuild)**<br><sub>A labour-of-love Swift rebuild of the 2010 iPhone game Paratroopers: Air Assault for modern iPhone and iPad. Progress log and showcase.</sub> | 15 | `▁▁▁▁▁▁▁▁▁▁▃█` |
+| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit.</sub> | 8 | `▁▁▁▆▃▆▁▁▁█▂▁` |
 <!-- TOP:END -->
 
 ## Now building
@@ -29,13 +29,14 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- FEATURED:START -->
 | Project | What it is | Latest | Last 12 weeks |
 |---|---|---|---|
-| **[RetroSVR](https://github.com/todddube/retrosvr)**<br><sub>Windows · Swift · built with Claude Code</sub> | Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels. | <sub>committed 9 days ago</sub> | `▁▁▁▁▁▁▁▁▁▁█▁`<br><sub>1 commits this month</sub> |
-| **[C64 spritemove](https://github.com/todddube/C64-Projects/tree/main/spritemove)**<br><sub>Commodore 64 · Assembly · built with Claude Code</sub> | A Commodore 64 demo in 6502 assembly: raster bars, then up to 16 bouncing balls multiplexed through the VIC-II's eight hardware sprites. | <sub>committed 1 mo ago</sub> | `▁▃█▆▅▅▆▁▁▁▁▁` |
+| **[RetroSVR](https://github.com/todddube/retrosvr)**<br><sub>Windows · Swift · built with Claude Code</sub> | Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels. | <sub>committed 10 days ago</sub> | `▁▁▁▁▁▁▁▁▁▁█▁`<br><sub>1 commits this month</sub> |
+| **[Wlprz](https://github.com/todddube/Wlprz)**<br><sub>macOS · Swift · built with Claude Code</sub> | Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar. | <sub>committed today</sub> | `▁▁▁▁▁▁▁▁▁▁█▂`<br><sub>7 commits this month</sub> |
+| **[C64 spritemove](https://github.com/todddube/C64-Projects/tree/main/spritemove)**<br><sub>Commodore 64 · Assembly · built with Claude Code</sub> | A Commodore 64 demo in 6502 assembly: raster bars, then up to 16 bouncing balls multiplexed through the VIC-II's eight hardware sprites. | <sub>committed 1 mo ago</sub> | `▁▅▄▇▂█▁▁▁▁▁▁` |
 | **[SpaceRunner](https://github.com/todddube/spacerunner)**<br><sub>iOS · Swift · built with Claude Code</sub> | Fast-paced endless runner in space, built with SpriteKit for iOS 26. | <sub>committed 4 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
-| **[Vibe Stats for macOS](https://github.com/todddube/vstat_mac)**<br><sub>macOS · Swift · built with Claude Code</sub> | Menu bar app that tracks Claude, GitHub Copilot, OpenAI and Gemini health per component, so one vendor's bad day doesn't look like an outage of the tool you use. | <sub>committed 2 mo ago</sub> | `▁▁▁█▁▁▁▁▁▁▁▁` |
+| **[Vibe Stats for macOS](https://github.com/todddube/vstat_mac)**<br><sub>macOS · Swift · built with Claude Code</sub> | Menu bar app that tracks Claude, GitHub Copilot, OpenAI and Gemini health per component, so one vendor's bad day doesn't look like an outage of the tool you use. | <sub>committed today</sub> | `▁▁▁█▁▁▁▁▁▁▁▅`<br><sub>1 commits this month</sub> |
 | **[wthrr](https://github.com/todddube/wthrr_mac)**<br><sub>macOS · Swift · built with Claude Code</sub> | Animated weather on your macOS desktop: snow, rain, storms, fog and aurora across every display, driven by live weather and controlled from the menu bar. | [v1.2](https://github.com/todddube/wthrr_mac/releases/tag/v1.2)<br><sub>committed 1 mo ago</sub> | `▁▁▁▁█▁▁▁▁▁▁▁` |
 | **[C64 Agent Kit](https://github.com/todddube/c64-agent-kit)**<br><sub>Commodore 64 · Python · built with Claude Code</sub> | Agent Skills for Commodore 64 6502 assembly: KickAssembler, VICE, Regenerator 2000. Works in Claude Code, Codex, Cursor, Copilot and Gemini CLI. | <sub>committed 1 mo ago</sub> | `▁▁▁▁▁█▁▁▁▁▁▁` |
-| **[ReviewAppPerms](https://github.com/todddube/reviewAppPerms)**<br><sub>macOS · Swift · built with Claude Code</sub> | Inspect, audit and revoke macOS privacy permissions. Reads both TCC databases and shows which apps can use your camera, microphone, files and screen. | [v1.0b](https://github.com/todddube/reviewAppPerms/releases/tag/v1.0b)<br><sub>committed 4 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
+| **[ReviewAppPerms](https://github.com/todddube/reviewAppPerms)**<br><sub>macOS · Swift · built with Claude Code</sub> | Inspect, audit and revoke macOS privacy permissions. Reads both TCC databases and shows which apps can use your camera, microphone, files and screen. | [v1.0b](https://github.com/todddube/reviewAppPerms/releases/tag/v1.0b)<br><sub>committed today</sub> | `▁▁▁▁▁▁▁▁▁▁▁█`<br><sub>1 commits this month</sub> |
 | **[Lunar Lander](https://github.com/todddube/lander)**<br><sub>Windows · macOS · C++ · built with Claude Code</sub> | The classic lander in C++17 for Windows and macOS: gravity, thrust and a fuel gauge between you and the surface. | [v1.0.2](https://github.com/todddube/lander/releases/tag/v1.0.2)<br><sub>committed 4 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
 | **[Vibe Stats](https://github.com/todddube/vstat)**<br><sub>Browser · JavaScript · built with Claude Code</sub> | Browser extension for Chrome, Edge and Safari showing component-level status for the AI dev tools you rely on. | [v1.3.1](https://github.com/todddube/vstat/releases/tag/v1.3.1)<br><sub>committed 3 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
 <!-- FEATURED:END -->
@@ -43,14 +44,14 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 ## Latest commits
 
 <!-- ACTIVITY:START -->
-- **Paratroopers: Air Assault** · [`dcec5af`](https://github.com/todddube/paratroopers-rebuild/commit/dcec5af54386c23a82886e811b5d4c8f24d7a7dc) Progress update: v0.8.6 <sub>today</sub>
-- **Paratroopers: Air Assault** · [`c3785ad`](https://github.com/todddube/paratroopers-rebuild/commit/c3785adff58920a3047657bce760925182d5bea7) Progress update: v0.8.6 <sub>today</sub>
-- **Wlprz** · [`ace23b1`](https://github.com/todddube/Wlprz/commit/ace23b180eaae11acfe070217c693ff79f81598d) Render desktop scenes with a dedicated Metal pipeline: GPU 90% -> 29% <sub>8 days ago</sub>
-- **Wlprz** · [`7a615f4`](https://github.com/todddube/Wlprz/commit/7a615f415bf70de72bc1fdd62b2901acfae5acc9) Add MIT license <sub>8 days ago</sub>
-- **MacBridge** · [`42b4001`](https://github.com/todddube/macOSMCP/commit/42b400165c7b147e897c12a7e75ce5dd36e5e1c4) 1.9.0 build 10: close the delete prompt on hangup, new icon, README <sub>9 days ago</sub>
-- **RetroSVR** · [`45b5066`](https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8) Add macOS port: Retro8Bit.saver and Retro 8-Bit app <sub>9 days ago</sub>
-- **MacBridge** · [`616b9f6`](https://github.com/todddube/macOSMCP/commit/616b9f67d31b8a82a914c98a3fead6aa6839125a) Write richer repeats, several alerts and per-event time zones <sub>13 days ago</sub>
-- **claudeMon** · [`ceb9e90`](https://github.com/todddube/claudeMon/commit/ceb9e9007bf7ecfefd6eb64e0e98d5e1e0e2e357) README: plugin install from a session, usage, the tap, update and remove <sub>14 days ago</sub>
+- **NightDriverStrip** · [`4a6b4c6`](https://github.com/todddube/NightDriverStrip/commit/4a6b4c6c4e6a822526cadf0c051f485d8189bbad) cleanup: docs reflect the repo move out of ~/Documents; stale build state removed <sub>today</sub>
+- **NightDriverStrip** · [`e0621f4`](https://github.com/todddube/NightDriverStrip/commit/e0621f49edbda2662da1eb6262225fec1c43a445) docs(README): full build, deploy and run-locally instructions <sub>today</sub>
+- **python** · [`8ac0e45`](https://github.com/todddube/python/commit/8ac0e453583d9a6a954682be83f0a80439d8c648) Remove cached bytecode and log file; add .python-version <sub>today</sub>
+- **ReviewAppPerms** · [`9992e3a`](https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258) Update permission manager, content view and Xcode project <sub>today</sub>
+- **Vibe Stats for macOS** · [`c1c3c8c`](https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d) Update icon rendering, appearance settings and docs <sub>today</sub>
+- **Wlprz** · [`7427449`](https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0) Update Makefile, README and project.yml <sub>today</sub>
+- **wthrr_windows** · [`5a09064`](https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee) Add notify-hub workflow template <sub>today</sub>
+- **ipsweep** · [`fdeebc9`](https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5) Add README screenshots and keep local tool settings out of the repo <sub>today</sub>
 <!-- ACTIVITY:END -->
 
 ## Everything else
@@ -58,8 +59,10 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- MORE:START -->
 | Project | Description | Language | Last commit |
 |---|---|---|---|
-| [python](https://github.com/todddube/python) | — | Python | 1 mo ago |
-| [wthrr_windows](https://github.com/todddube/wthrr_windows) | Windows implementation of wthrr weather simulation | C++ | 8 mo ago |
+| [python](https://github.com/todddube/python) | — | Python | today |
+| [wthrr_windows](https://github.com/todddube/wthrr_windows) | Windows implementation of wthrr weather simulation | C++ | today |
+| [ipsweep](https://github.com/todddube/ipsweep) | Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN | Swift | today |
+| [homebrew-claudemon](https://github.com/todddube/homebrew-claudemon) | Homebrew tap for claudeMon, a task manager for Claude Code | Ruby | today |
 | [audio_spec](https://github.com/todddube/audio_spec) | Audio Spectrum Analyzer | JavaScript | 1 yr ago |
 | [agentic](https://github.com/todddube/agentic) | agentic things playing around | Python | 1 yr ago |
 | [claude](https://github.com/todddube/claude) | claude projects and fun stuff | Python | 1 yr ago |
