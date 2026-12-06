@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T15:02:05+00:00",
+  "generated_at": "2026-12-06T15:12:29+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 218,
+    "commits_30d": 222,
     "built_with_claude": 13
   },
   "metrics": {
@@ -30,15 +30,15 @@
     "start": "2026-11-30",
     "end": "2026-12-06",
     "today_index": 6,
-    "score": 122,
+    "score": 126,
     "projects": 11,
     "active_days": 4,
-    "claude_commits": 110,
+    "claude_commits": 114,
     "claude_pct": 90,
     "streak": 4,
     "top_project": {
       "title": "NightDriverStrip",
-      "commits": 82
+      "commits": 84
     },
     "days": [
       0,
@@ -47,7 +47,7 @@
       4,
       45,
       58,
-      15
+      19
     ],
     "languages": [
       "C++",
@@ -70,7 +70,7 @@
       }
     },
     "hi_score": {
-      "score": 122,
+      "score": 126,
       "start": "2026-11-30",
       "label": "WK 49"
     },
@@ -121,7 +121,7 @@
       },
       {
         "start": "2026-11-30",
-        "score": 122
+        "score": 126
       }
     ]
   },
@@ -129,34 +129,18 @@
     {
       "repo": "NightDriverStrip",
       "title": "NightDriverStrip",
-      "message": "fix: timezones.json ended in two NUL bytes, so /timezones.json wasn't valid JSON",
-      "sha": "ea36fbd",
-      "url": "https://github.com/todddube/NightDriverStrip/commit/ea36fbd8bf361acacb69276e56803ca08f7bc11b",
-      "date": "2026-12-06T15:00:23Z"
-    },
-    {
-      "repo": "NightDriverStrip",
-      "title": "NightDriverStrip",
-      "message": "feat: restart-required settings, time-zone suggestions, delete effect copies",
-      "sha": "34706d1",
-      "url": "https://github.com/todddube/NightDriverStrip/commit/34706d16bded1bf1469e0c824b1af609ec6fda25",
-      "date": "2026-12-06T14:59:08Z"
+      "message": "feat(site): full-screen firmware-update overlay (dims the UI, large progress ring)",
+      "sha": "121fdba",
+      "url": "https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64",
+      "date": "2026-12-06T15:11:09Z"
     },
     {
       "repo": "RasterKick",
       "title": "RasterKick",
-      "message": "Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped",
-      "sha": "80e180d",
-      "url": "https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b",
-      "date": "2026-12-06T14:51:39Z"
-    },
-    {
-      "repo": "RasterKick",
-      "title": "RasterKick",
-      "message": "Spec: fix broken C2 table row",
-      "sha": "b90ddae",
-      "url": "https://github.com/todddube/RasterKick/commit/b90ddae7dad73a2503e8810aae015872af7bbf12",
-      "date": "2026-12-06T14:49:34Z"
+      "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
+      "sha": "fea665e",
+      "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e",
+      "date": "2026-12-06T15:08:16Z"
     },
     {
       "repo": "python",
@@ -165,14 +149,6 @@
       "sha": "723f5ec",
       "url": "https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d",
       "date": "2026-12-05T19:20:11Z"
-    },
-    {
-      "repo": "python",
-      "title": "python",
-      "message": "Remove cached bytecode and log file; add .python-version",
-      "sha": "8ac0e45",
-      "url": "https://github.com/todddube/python/commit/8ac0e453583d9a6a954682be83f0a80439d8c648",
-      "date": "2026-12-05T15:43:47Z"
     },
     {
       "repo": "reviewAppPerms",
@@ -189,6 +165,30 @@
       "sha": "c1c3c8c",
       "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d",
       "date": "2026-12-05T15:43:47Z"
+    },
+    {
+      "repo": "Wlprz",
+      "title": "Wlprz",
+      "message": "Update Makefile, README and project.yml",
+      "sha": "7427449",
+      "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0",
+      "date": "2026-12-05T15:43:47Z"
+    },
+    {
+      "repo": "wthrr_windows",
+      "title": "wthrr_windows",
+      "message": "Add notify-hub workflow template",
+      "sha": "5a09064",
+      "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee",
+      "date": "2026-12-05T15:43:47Z"
+    },
+    {
+      "repo": "ipsweep",
+      "title": "ipsweep",
+      "message": "Add README screenshots and keep local tool settings out of the repo",
+      "sha": "fdeebc9",
+      "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5",
+      "date": "2026-12-05T14:49:16Z"
     }
   ],
   "top": [
@@ -209,14 +209,14 @@
       "open_issues": 0,
       "created_at": "2025-09-14T21:49:52Z",
       "last_commit": {
-        "date": "2026-12-06T15:00:23+00:00",
-        "message": "fix: timezones.json ended in two NUL bytes, so /timezones.json wasn't valid JSON",
-        "sha": "ea36fbd",
-        "url": "https://github.com/todddube/NightDriverStrip/commit/ea36fbd8bf361acacb69276e56803ca08f7bc11b"
+        "date": "2026-12-06T15:11:09+00:00",
+        "message": "feat(site): full-screen firmware-update overlay (dims the UI, large progress ring)",
+        "sha": "121fdba",
+        "url": "https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 82,
+      "commits_30d": 84,
       "activity": [
         0,
         0,
@@ -224,12 +224,12 @@
         1,
         0,
         0,
+        3,
+        8,
         0,
-        11,
         0,
         0,
-        0,
-        82
+        84
       ],
       "release": {
         "tag": "v2026.12.06",
@@ -367,14 +367,14 @@
       "open_issues": 0,
       "created_at": "2026-12-05T21:52:42Z",
       "last_commit": {
-        "date": "2026-12-06T14:51:39+00:00",
-        "message": "Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped",
-        "sha": "80e180d",
-        "url": "https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b"
+        "date": "2026-12-06T15:08:16+00:00",
+        "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
+        "sha": "fea665e",
+        "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 12,
+      "commits_30d": 14,
       "activity": [
         0,
         0,
@@ -387,7 +387,7 @@
         0,
         0,
         0,
-        12
+        14
       ],
       "release": null,
       "built_with_claude": false
@@ -416,7 +416,7 @@
         "sha": "42b4001",
         "url": "https://github.com/todddube/macOSMCP/commit/42b400165c7b147e897c12a7e75ce5dd36e5e1c4"
       },
-      "days_since_commit": 10,
+      "days_since_commit": 11,
       "status": "active",
       "commits_30d": 8,
       "activity": [

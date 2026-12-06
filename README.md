@@ -14,7 +14,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 > I'm Todd Dube, an AI/ML architect in Richmond, VA. I started out writing 6502 assembly on a Commodore 64, spent years in C# and .NET, and now build GenAI platforms by day. These projects are what I build on nights and weekends.
 
 <!-- UPDATED:START -->
-<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 122 commits</sub>
+<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 126 commits</sub>
 <!-- UPDATED:END -->
 
 ## Most active right now
@@ -22,10 +22,10 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- TOP:START -->
 | Project | Commits (30 days) | Last 12 weeks |
 |---|---|---|
-| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 82 | `▁▁▁▂▁▁▁▂▁▁▁█` |
+| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 84 | `▁▁▁▂▁▁▂▂▁▁▁█` |
 | **[claudeMon](https://github.com/todddube/claudeMon)**<br><sub>Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.</sub> | 81 | `▁▁▁▁▁▁▁▂▂█▁▃` |
 | **[Paratroopers: Air Assault](https://github.com/todddube/paratroopers-rebuild)**<br><sub>A labour-of-love Swift rebuild of the 2010 iPhone game Paratroopers: Air Assault for modern iPhone and iPad. Progress log and showcase.</sub> | 15 | `▁▁▁▁▁▁▁▁▁▁▃█` |
-| **[RasterKick](https://github.com/todddube/RasterKick)**<br><sub>Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).</sub> | 12 | `▁▁▁▁▁▁▁▁▁▁▁█` |
+| **[RasterKick](https://github.com/todddube/RasterKick)**<br><sub>Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).</sub> | 14 | `▁▁▁▁▁▁▁▁▁▁▁█` |
 <!-- TOP:END -->
 
 ## Now building
@@ -33,7 +33,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- FEATURED:START -->
 | Project | What it is | Latest | Last 12 weeks |
 |---|---|---|---|
-| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>macOS · Swift · built with Claude Code</sub> | Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit. | <sub>committed 10 days ago</sub> | `▁▁▁▆▅▄▁▁▁█▂▁`<br><sub>8 commits this month</sub> |
+| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>macOS · Swift · built with Claude Code</sub> | Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit. | <sub>committed 11 days ago</sub> | `▁▁▁▆▅▄▁▁▁█▂▁`<br><sub>8 commits this month</sub> |
 | **[RetroSVR](https://github.com/todddube/retrosvr)**<br><sub>Windows · Swift · built with Claude Code</sub> | Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels. | <sub>committed 11 days ago</sub> | `▁▁▁▁▁▁▁▁▁▁█▁`<br><sub>1 commits this month</sub> |
 | **[Wlprz](https://github.com/todddube/Wlprz)**<br><sub>macOS · Swift · built with Claude Code</sub> | Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar. | <sub>committed today</sub> | `▁▁▁▁▁▁▁▁▁▁█▂`<br><sub>7 commits this month</sub> |
 | **[C64 spritemove](https://github.com/todddube/C64-Projects/tree/main/spritemove)**<br><sub>Commodore 64 · Assembly · built with Claude Code</sub> | A Commodore 64 demo in 6502 assembly: raster bars, then up to 16 bouncing balls multiplexed through the VIC-II's eight hardware sprites. | <sub>committed 1 mo ago</sub> | `▁▅▄█▂█▁▁▁▁▁▁` |
@@ -49,14 +49,14 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 ## Leader board
 
 <!-- ACTIVITY:START -->
-- **NightDriverStrip** · [`ea36fbd`](https://github.com/todddube/NightDriverStrip/commit/ea36fbd8bf361acacb69276e56803ca08f7bc11b) fix: timezones.json ended in two NUL bytes, so /timezones.json wasn't valid JSON <sub>today</sub>
-- **NightDriverStrip** · [`34706d1`](https://github.com/todddube/NightDriverStrip/commit/34706d16bded1bf1469e0c824b1af609ec6fda25) feat: restart-required settings, time-zone suggestions, delete effect copies <sub>today</sub>
-- **RasterKick** · [`80e180d`](https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b) Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped <sub>today</sub>
-- **RasterKick** · [`b90ddae`](https://github.com/todddube/RasterKick/commit/b90ddae7dad73a2503e8810aae015872af7bbf12) Spec: fix broken C2 table row <sub>today</sub>
+- **NightDriverStrip** · [`121fdba`](https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64) feat(site): full-screen firmware-update overlay (dims the UI, large progress ring) <sub>today</sub>
+- **RasterKick** · [`fea665e`](https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e) Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget <sub>today</sub>
 - **python** · [`723f5ec`](https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d) Slim requirements to used packages and fix Python 3.13 installs <sub>today</sub>
-- **python** · [`8ac0e45`](https://github.com/todddube/python/commit/8ac0e453583d9a6a954682be83f0a80439d8c648) Remove cached bytecode and log file; add .python-version <sub>today</sub>
 - **ReviewAppPerms** · [`9992e3a`](https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258) Update permission manager, content view and Xcode project <sub>today</sub>
 - **Vibe Stats for macOS** · [`c1c3c8c`](https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d) Update icon rendering, appearance settings and docs <sub>today</sub>
+- **Wlprz** · [`7427449`](https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0) Update Makefile, README and project.yml <sub>today</sub>
+- **wthrr_windows** · [`5a09064`](https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee) Add notify-hub workflow template <sub>today</sub>
+- **ipsweep** · [`fdeebc9`](https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5) Add README screenshots and keep local tool settings out of the repo <sub>yesterday</sub>
 <!-- ACTIVITY:END -->
 
 ## Everything else
