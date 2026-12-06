@@ -11,6 +11,7 @@ Exits 1 on errors; warnings never fail the run. Messages are GitHub Actions anno
 """
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -47,6 +48,11 @@ def check_config(cfg):
     for key, lo, hi in (("activity_weeks", 4, 26), ("activity_items", 1, 20), ("top_count", 0, 6)):
         if key in cfg and not (isinstance(cfg[key], int) and not isinstance(cfg[key], bool) and lo <= cfg[key] <= hi):
             errors.append(f"'{key}' must be a whole number from {lo} to {hi}")
+
+    # GoatCounter site code for the visitor counter: "" or absent turns it off
+    gc = cfg.get("goatcounter", "")
+    if not (isinstance(gc, str) and (gc == "" or re.fullmatch(r"[a-z0-9][a-z0-9-]{1,49}", gc))):
+        errors.append("'goatcounter' must be your GoatCounter site code (the 'mysite' in mysite.goatcounter.com), or \"\" to turn it off")
 
     featured = cfg.get("featured")
     if not isinstance(featured, list) or not featured:

@@ -312,6 +312,22 @@
         #pac { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
         @media print, (prefers-reduced-motion: reduce) { .pac-lane { display: none; } }
 
+        /* Account metrics: an arcade marquee between the Pac-Man lane and the headline */
+        .marquee { display: flex; flex-wrap: wrap; gap: 1px; margin: 20px 0 0; background: var(--rule); box-shadow: 8px 8px 0 var(--shadow); }
+        .marquee > div { flex: 1 1 150px; display: grid; gap: 10px; align-content: start; padding: 14px 18px 12px; background: var(--surface); }
+        .marquee > div[hidden] { display: none; }
+        .marquee dt { font-family: var(--font-pixel); font-size: 10px; line-height: 1.5; color: var(--ink-faint); }
+        .marquee dd { margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+        .marquee dd a { text-decoration: none; }
+        .marquee dd a:hover .num { color: var(--accent); }
+        .marquee .num { font-size: clamp(18px, 2.4vw, 24px); }
+        .marquee .delta { font-size: 18px; color: var(--fresh); }
+        .marquee .delta.flat { color: var(--ink-faint); }
+        .marquee .follow { align-content: start; }
+        .marquee .follow .btn { font-size: 18px; }
+        .marquee-note { margin: 14px 0 0; font-size: 18px; color: var(--ink-faint); }
+        .marquee-note a { color: var(--ink-soft); }
+
         /* Most active: the busiest projects of the last 30 days as compact tiles */
         .tile-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 24px; }
         @media (min-width: 640px) { .tile-grid { grid-template-columns: 1fr 1fr; } }
@@ -409,6 +425,11 @@
         </nav>
 
         <div class="pac-lane" aria-hidden="true"><canvas id="pac"></canvas></div>
+
+        <section aria-label="GitHub stats" id="marquee-section" hidden>
+            <dl class="marquee" id="marquee"></dl>
+            <p class="marquee-note" id="marquee-note"></p>
+        </section>
 
         <header class="hero">
             <div>
@@ -659,6 +680,49 @@
         }
 
 
+        // Stars, followers and forks come from the daily run; site visitors (when a GoatCounter
+        // code is set in key-projects.json) load live from GoatCounter's public counter.
+        function renderMarquee(m, owner) {
+            const gh = `https://github.com/${encodeURIComponent(owner)}`;
+            const delta = (n, span) => n == null ? '' : n === 0
+                ? `<span class="delta flat">&plusmn;0 ${span}</span>`
+                : `<span class="delta">${n > 0 ? '+' : ''}${n} ${span}</span>`;
+            const cell = (label, n, href, extra = '') => `
+                <div><dt>${label}</dt><dd><a href="${esc(href)}"><span class="num" aria-label="${n}">${pad6(n)}</span></a>${extra}</dd></div>`;
+            const cells = [
+                cell('STARS', m.stars, `${gh}?tab=repositories&sort=stargazers`, delta(m.stars_30d, '/ 30d')),
+                cell('FOLLOWERS', m.followers, `${gh}?tab=followers`, delta(m.followers_30d, '/ 30d')),
+                cell('FORKS', m.forks, `${gh}?tab=repositories`),
+            ];
+            if (m.views_14d != null) cells.push(cell('REPO VIEWS / 14D', m.views_14d, `${gh}?tab=repositories`));
+            cells.push(`<div id="visitors-cell" hidden></div>`);
+            cells.push(`<div class="follow"><dt>NEW PLAYER?</dt><dd><a class="btn primary" href="${esc(gh)}">Follow on GitHub</a></dd></div>`);
+            document.getElementById('marquee').innerHTML = cells.join('');
+            document.getElementById('marquee-note').innerHTML = m.most_starred
+                ? `Most starred: <a href="${esc(m.most_starred.url)}">${esc(m.most_starred.title)}</a> (${plural(m.most_starred.stars, 'star')}). Star anything you find useful.`
+                : 'Star anything you find useful.';
+            document.getElementById('marquee-section').hidden = false;
+
+            const code = m.goatcounter;
+            if (!code || !/^[a-z0-9-]+$/.test(code)) return;
+            // Cookieless page-view counting; GoatCounter skips localhost by itself
+            const s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://gc.zgo.at/count.js';
+            s.dataset.goatcounter = `https://${code}.goatcounter.com/count`;
+            document.body.appendChild(s);
+            fetch(`https://${code}.goatcounter.com/counter/TOTAL.json`)
+                .then(r => r.ok ? r.json() : Promise.reject())
+                .then(c => {
+                    const n = parseInt(String(c.count).replace(/\D/g, ''), 10);
+                    if (!Number.isFinite(n)) return;
+                    const el = document.getElementById('visitors-cell');
+                    el.innerHTML = `<dt>VISITORS</dt><dd><span class="num" aria-label="${n}">${pad6(n)}</span></dd>`;
+                    el.hidden = false;
+                })
+                .catch(() => {});
+        }
+
         // ---- Arcade extras: sound toggle and a randomly timed Pac-Man run ----
         // Browsers block audio until the visitor interacts, so sound is opt-in and remembered.
         const soundBtn = document.getElementById('sound-btn');
@@ -785,6 +849,7 @@
                     `<strong>${t.projects} public projects</strong>, ${t.active} with commits this month and ${t.built_with_claude} built with Claude Code. Pulled from GitHub every morning.`;
                 document.getElementById('log-updated').textContent = `as of ${new Date(data.generated_at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`;
                 document.getElementById('generated').textContent = `Project data updated ${new Date(data.generated_at).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
+                if (data.metrics) renderMarquee(data.metrics, data.owner);
                 renderLog(data.activity);
                 const top = data.top || [];
                 const rest = data.featured;

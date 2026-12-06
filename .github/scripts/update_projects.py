@@ -3,11 +3,17 @@
 
 Reads curation from key-projects.json, pulls live data for every public repo
 (recent commits, weekly activity, latest release, whether it's built with
-Claude Code), then writes:
+Claude Code), plus account metrics (stars, followers, forks and, when TRAFFIC_TOKEN
+is set, repo traffic), then writes:
   - projects.json            consumed by index.html (www.thedubes.com)
+  - weekly.json, metrics.json  growing history behind the HI-SCORE and the metrics strip
   - README.md                sections between <!-- NAME:START/END --> markers
 
 Run locally with:  GITHUB_TOKEN=$(gh auth token) python3 .github/scripts/update_projects.py
+
+The Actions GITHUB_TOKEN can't read traffic (views). To include repo views, add a
+TRAFFIC_TOKEN secret: a fine-grained token with read-only "Administration" access to
+your public repos. Without it the views figures are simply left out.
 """
 import json
 import os
@@ -57,6 +63,47 @@ def all_repos(owner):
         if len(batch) < 100:
             return repos
         page += 1
+
+
+def star_times(repo):
+    """When each current star on a repo was given (the star+json media type adds starred_at)."""
+    times, page = [], 1
+    while page <= 10:
+        r = session.get(f"{API}/repos/{repo}/stargazers", params={"per_page": 100, "page": page},
+                        headers={"Accept": "application/vnd.github.star+json"}, timeout=20)
+        if r.status_code in (404, 409):
+            break
+        r.raise_for_status()
+        batch = r.json()
+        times += [parse_date(s["starred_at"]) for s in batch if s.get("starred_at")]
+        if len(batch) < 100:
+            break
+        page += 1
+    return times
+
+
+def repo_views(repos, token):
+    """Daily views summed across repos, as {date: {"count", "uniques"}} for the last 14 days.
+
+    Needs a token with Administration read access; returns None when there isn't one or
+    GitHub refuses it, so a missing secret never fails the daily run.
+    """
+    if not token:
+        return None
+    headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}"}
+    by_day = {}
+    for full in repos:
+        r = session.get(f"{API}/repos/{full}/traffic/views", headers=headers, timeout=20)
+        if r.status_code in (401, 403):
+            print(f"::warning::TRAFFIC_TOKEN can't read traffic for {full} ({r.status_code}); repo views skipped")
+            return None
+        if r.status_code != 200:
+            continue
+        for v in r.json().get("views", []):
+            day = by_day.setdefault(v["timestamp"][:10], {"count": 0, "uniques": 0})
+            day["count"] += v["count"]
+            day["uniques"] += v["uniques"]
+    return by_day
 
 
 def parse_date(s):
@@ -277,6 +324,67 @@ def weekly_stats(records, now, tz, history, window_weeks=12):
     return week, dict(sorted(history.items()))
 
 
+# ---------- Account metrics: stars, followers, forks, views ----------
+
+def build_metrics(now, tz, totals, stars_at, views, history, weeks=12):
+    """Headline numbers plus how they moved. Returns (metrics, history).
+
+    `totals` has stars, followers and forks right now. `stars_at` holds when each current
+    star was given, so star gains are exact from day one. Followers have no timestamps, so
+    their changes come from the daily snapshots kept in `history` (metrics.json) and stay
+    null until a snapshot old enough exists. `views` is repo_views() output or None.
+    """
+    today = now.astimezone(tz).date()
+    days = dict(history.get("days", {}))
+    days[today.isoformat()] = {k: totals[k] for k in ("stars", "followers", "forks")}
+    daily_views = dict(history.get("views", {}))
+    if views:
+        daily_views.update(views)
+
+    def change(key, n):
+        cutoff = (today - timedelta(days=n)).isoformat()
+        past = [d for d in days if d <= cutoff]
+        return totals[key] - days[max(past)][key] if past else None
+
+    def new_stars(n):
+        return sum(1 for t in stars_at if now - t < timedelta(days=n))
+
+    trend = [0] * weeks
+    for t in stars_at:
+        idx = weeks - 1 - (now - t).days // 7
+        if 0 <= idx < weeks:
+            trend[idx] += 1
+
+    window = [(today - timedelta(days=i)).isoformat() for i in range(14)]
+    seen = [daily_views[d] for d in window if d in daily_views]
+    metrics = {
+        "stars": totals["stars"],
+        "followers": totals["followers"],
+        "forks": totals["forks"],
+        "stars_7d": new_stars(7),
+        "stars_30d": new_stars(30),
+        "stars_trend": trend,
+        "followers_7d": change("followers", 7),
+        "followers_30d": change("followers", 30),
+        "views_14d": sum(v["count"] for v in seen) if views is not None else None,
+        "most_starred": totals.get("most_starred"),
+    }
+    return metrics, {"days": dict(sorted(days.items())), "views": dict(sorted(daily_views.items()))}
+
+
+def render_metrics(m):
+    def signed(n, what):
+        return f" ({'+' if n >= 0 else ''}{n} {what})" if n else ""
+    parts = [
+        f"★ **{m['stars']}** star{'' if m['stars'] == 1 else 's'}{signed(m['stars_30d'], 'this month')}",
+        f"**{m['followers']}** follower{'' if m['followers'] == 1 else 's'}{signed(m['followers_30d'] or 0, 'this month')}",
+        f"**{m['forks']}** fork{'' if m['forks'] == 1 else 's'}",
+    ]
+    if m.get("views_14d") is not None:
+        parts.append(f"**{m['views_14d']}** repo views in 14 days")
+    return "<sub>" + " · ".join(parts) + "</sub>"
+
+
 # ---------- README rendering ----------
 
 def rel_days(days):
@@ -374,8 +482,9 @@ def main():
     exclude = set(cfg.get("exclude", []))
     include_forks = set(cfg.get("include_forks", []))
 
+    everything = all_repos(owner)
     repos = [
-        r for r in all_repos(owner)
+        r for r in everything
         if not r["private"] and not r["archived"] and r["name"] not in exclude
         and (not r["fork"] or r["name"] in include_forks)
     ]
@@ -397,6 +506,36 @@ def main():
     weekly_path.write_text(json.dumps({
         "_comment": "Written by .github/scripts/update_projects.py. One entry per week (Monday start); never edit by hand.",
         "weeks": history,
+    }, indent=2, ensure_ascii=False) + "\n")
+
+    # Stars, followers and forks across every public repo you own (excluded ones still count)
+    mine = [r for r in everything if not r["private"] and not r["fork"]]
+    user = get(f"/users/{owner}") or {}
+    stars_at = [t for r in mine if r["stargazers_count"] for t in star_times(r["full_name"])]
+    titles = {f["repo"]: f.get("title") for f in cfg.get("featured", [])}
+    # Ties go to a featured repo, then the most recently pushed
+    top_starred = max(mine, key=lambda r: (r["stargazers_count"], r["name"] in titles, r["pushed_at"]), default=None)
+    totals = {
+        "stars": sum(r["stargazers_count"] for r in mine),
+        "forks": sum(r["forks_count"] for r in mine),
+        "followers": user.get("followers", 0),
+        "most_starred": {
+            "title": titles.get(top_starred["name"]) or top_starred["name"],
+            "stars": top_starred["stargazers_count"],
+            "url": top_starred["html_url"],
+        } if top_starred and top_starred["stargazers_count"] else None,
+    }
+    metrics_path = ROOT / "metrics.json"
+    metrics_history = json.loads(metrics_path.read_text()) if metrics_path.exists() else {}
+    metrics, metrics_history = build_metrics(
+        NOW, ZoneInfo(cfg.get("timezone", "America/New_York")), totals, stars_at,
+        repo_views([r["full_name"] for r in mine], os.environ.get("TRAFFIC_TOKEN")), metrics_history,
+        cfg.get("activity_weeks", 12),
+    )
+    metrics["goatcounter"] = cfg.get("goatcounter") or None
+    metrics_path.write_text(json.dumps({
+        "_comment": "Written by .github/scripts/update_projects.py. Daily stars/followers/forks snapshots and daily repo views; never edit by hand.",
+        **metrics_history,
     }, indent=2, ensure_ascii=False) + "\n")
 
     by_name = {p["name"]: p for p in projects}
@@ -431,6 +570,7 @@ def main():
             "commits_30d": sum(p["commits_30d"] for p in projects),
             "built_with_claude": sum(1 for p in projects if p["built_with_claude"]),
         },
+        "metrics": metrics,
         "week": week,
         "activity": feed,
         "top": top,
@@ -442,6 +582,7 @@ def main():
 
     readme = ROOT / "README.md"
     content = readme.read_text()
+    content = replace_section(content, "METRICS", render_metrics(metrics))
     content = replace_section(content, "TOP", render_top(top))
     content = replace_section(content, "FEATURED", render_featured(featured))
     content = replace_section(content, "ACTIVITY", render_activity(feed))

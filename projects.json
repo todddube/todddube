@@ -1,27 +1,57 @@
 {
-  "generated_at": "2026-12-05T17:46:47+00:00",
+  "generated_at": "2026-12-06T14:59:19+00:00",
   "owner": "todddube",
   "totals": {
-    "projects": 23,
-    "active": 12,
-    "commits_30d": 175,
+    "projects": 24,
+    "active": 13,
+    "commits_30d": 217,
     "built_with_claude": 13
+  },
+  "metrics": {
+    "stars": 3,
+    "followers": 8,
+    "forks": 0,
+    "stars_7d": 0,
+    "stars_30d": 0,
+    "stars_trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "followers_7d": null,
+    "followers_30d": null,
+    "views_14d": null,
+    "most_starred": {
+      "title": "Vibe Stats for macOS",
+      "stars": 1,
+      "url": "https://github.com/todddube/vstat_mac"
+    },
+    "goatcounter": null
   },
   "week": {
     "timezone": "America/New_York",
     "label": "WK 49",
     "start": "2026-11-30",
     "end": "2026-12-06",
-    "today_index": 5,
-    "score": 80,
-    "projects": 10,
-    "active_days": 3,
-    "claude_commits": 68,
-    "claude_pct": 85,
-    "streak": 3,
+    "today_index": 6,
+    "score": 121,
+    "projects": 11,
+    "active_days": 4,
+    "claude_commits": 109,
+    "claude_pct": 90,
+    "streak": 4,
     "top_project": {
       "title": "NightDriverStrip",
-      "commits": 53
+      "commits": 81
     },
     "days": [
       0,
@@ -29,15 +59,16 @@
       0,
       4,
       45,
-      31,
-      0
+      58,
+      14
     ],
     "languages": [
       "C++",
       "G-code",
       "Python",
       "Ruby",
-      "Swift"
+      "Swift",
+      "TypeScript"
     ],
     "last_week": {
       "label": "WK 48",
@@ -52,7 +83,7 @@
       }
     },
     "hi_score": {
-      "score": 80,
+      "score": 121,
       "start": "2026-11-30",
       "label": "WK 49"
     },
@@ -103,7 +134,7 @@
       },
       {
         "start": "2026-11-30",
-        "score": 80
+        "score": 121
       }
     ]
   },
@@ -111,18 +142,42 @@
     {
       "repo": "NightDriverStrip",
       "title": "NightDriverStrip",
-      "message": "cleanup: docs reflect the repo move out of ~/Documents; stale build state removed",
-      "sha": "4a6b4c6",
-      "url": "https://github.com/todddube/NightDriverStrip/commit/4a6b4c6c4e6a822526cadf0c051f485d8189bbad",
-      "date": "2026-12-05T16:15:43Z"
+      "message": "feat: restart-required settings, time-zone suggestions, delete effect copies",
+      "sha": "34706d1",
+      "url": "https://github.com/todddube/NightDriverStrip/commit/34706d16bded1bf1469e0c824b1af609ec6fda25",
+      "date": "2026-12-06T14:59:08Z"
     },
     {
       "repo": "NightDriverStrip",
       "title": "NightDriverStrip",
-      "message": "docs(README): full build, deploy and run-locally instructions",
-      "sha": "e0621f4",
-      "url": "https://github.com/todddube/NightDriverStrip/commit/e0621f49edbda2662da1eb6262225fec1c43a445",
-      "date": "2026-12-05T16:15:34Z"
+      "message": "effects: Wave draws full horizontal waves, Stocks chart in time order, On Air GIF",
+      "sha": "977f5b4",
+      "url": "https://github.com/todddube/NightDriverStrip/commit/977f5b401f0e35f594a8f266067f8c79ff431782",
+      "date": "2026-12-06T14:52:54Z"
+    },
+    {
+      "repo": "RasterKick",
+      "title": "RasterKick",
+      "message": "Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped",
+      "sha": "80e180d",
+      "url": "https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b",
+      "date": "2026-12-06T14:51:39Z"
+    },
+    {
+      "repo": "RasterKick",
+      "title": "RasterKick",
+      "message": "Spec: fix broken C2 table row",
+      "sha": "b90ddae",
+      "url": "https://github.com/todddube/RasterKick/commit/b90ddae7dad73a2503e8810aae015872af7bbf12",
+      "date": "2026-12-06T14:49:34Z"
+    },
+    {
+      "repo": "python",
+      "title": "python",
+      "message": "Slim requirements to used packages and fix Python 3.13 installs",
+      "sha": "723f5ec",
+      "url": "https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d",
+      "date": "2026-12-05T19:20:11Z"
     },
     {
       "repo": "python",
@@ -147,33 +202,56 @@
       "sha": "c1c3c8c",
       "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d",
       "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "Wlprz",
-      "title": "Wlprz",
-      "message": "Update Makefile, README and project.yml",
-      "sha": "7427449",
-      "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0",
-      "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "wthrr_windows",
-      "title": "wthrr_windows",
-      "message": "Add notify-hub workflow template",
-      "sha": "5a09064",
-      "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee",
-      "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "ipsweep",
-      "title": "ipsweep",
-      "message": "Add README screenshots and keep local tool settings out of the repo",
-      "sha": "fdeebc9",
-      "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5",
-      "date": "2026-12-05T14:49:16Z"
     }
   ],
   "top": [
+    {
+      "name": "NightDriverStrip",
+      "title": "NightDriverStrip",
+      "tagline": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
+      "description": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/NightDriverStrip",
+      "homepage": "https://github.com/todddube/NightDriverStrip/releases",
+      "language": "G-code",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2025-09-14T21:49:52Z",
+      "last_commit": {
+        "date": "2026-12-06T14:59:08+00:00",
+        "message": "feat: restart-required settings, time-zone suggestions, delete effect copies",
+        "sha": "34706d1",
+        "url": "https://github.com/todddube/NightDriverStrip/commit/34706d16bded1bf1469e0c824b1af609ec6fda25"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 81,
+      "activity": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        81
+      ],
+      "release": {
+        "tag": "v2026.12.06",
+        "name": "Mesmerizer v2026.12.06",
+        "date": "2026-12-06T13:38:50Z",
+        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06"
+      },
+      "built_with_claude": true
+    },
     {
       "name": "claudeMon",
       "title": "claudeMon",
@@ -202,7 +280,7 @@
         "sha": "00b91dd",
         "url": "https://github.com/todddube/claudeMon/commit/00b91dd963bce54f985376ffd6739847b12e2b04"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 81,
       "activity": [
@@ -213,8 +291,8 @@
         0,
         0,
         0,
-        0,
-        11,
+        4,
+        7,
         55,
         0,
         15
@@ -226,53 +304,6 @@
         "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.1"
       },
       "built_with_claude": false
-    },
-    {
-      "name": "NightDriverStrip",
-      "title": "NightDriverStrip",
-      "tagline": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
-      "description": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/NightDriverStrip",
-      "homepage": "https://github.com/todddube/NightDriverStrip/releases",
-      "language": "G-code",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2025-09-14T21:49:52Z",
-      "last_commit": {
-        "date": "2026-12-05T16:15:43+00:00",
-        "message": "cleanup: docs reflect the repo move out of ~/Documents; stale build state removed",
-        "sha": "4a6b4c6",
-        "url": "https://github.com/todddube/NightDriverStrip/commit/4a6b4c6c4e6a822526cadf0c051f485d8189bbad"
-      },
-      "days_since_commit": 0,
-      "status": "active",
-      "commits_30d": 53,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        11,
-        0,
-        0,
-        0,
-        53
-      ],
-      "release": {
-        "tag": "v2026.12.05",
-        "name": "Mesmerizer v2026.12.05",
-        "date": "2026-12-05T14:15:33Z",
-        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.05"
-      },
-      "built_with_claude": true
     },
     {
       "name": "paratroopers-rebuild",
@@ -303,7 +334,7 @@
         "sha": "dcec5af",
         "url": "https://github.com/todddube/paratroopers-rebuild/commit/dcec5af54386c23a82886e811b5d4c8f24d7a7dc"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "status": "active",
       "commits_30d": 15,
       "activity": [
@@ -323,6 +354,59 @@
       "release": null,
       "built_with_claude": false
     },
+    {
+      "name": "RasterKick",
+      "title": "RasterKick",
+      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/RasterKick",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [
+        "6502",
+        "c64",
+        "commodore-64",
+        "kick-assembler",
+        "mcp",
+        "retrodebugger",
+        "vice",
+        "vscode-extension"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-05T21:52:42Z",
+      "last_commit": {
+        "date": "2026-12-06T14:51:39+00:00",
+        "message": "Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped",
+        "sha": "80e180d",
+        "url": "https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 12,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      "release": null,
+      "built_with_claude": false
+    }
+  ],
+  "featured": [
     {
       "name": "macOSMCP",
       "title": "MacBridge",
@@ -353,8 +437,8 @@
         0,
         0,
         5,
-        2,
-        5,
+        4,
+        3,
         0,
         0,
         0,
@@ -364,9 +448,7 @@
       ],
       "release": null,
       "built_with_claude": true
-    }
-  ],
-  "featured": [
+    },
     {
       "name": "retrosvr",
       "title": "RetroSVR",
@@ -389,7 +471,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 10,
+      "days_since_commit": 11,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -473,16 +555,16 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 42,
+      "days_since_commit": 43,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
         6,
         4,
-        9,
+        10,
         1,
-        11,
+        10,
         0,
         0,
         0,
@@ -515,7 +597,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 134,
+      "days_since_commit": 135,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -563,8 +645,8 @@
       "activity": [
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -663,8 +745,8 @@
         0,
         0,
         0,
-        0,
-        5,
+        3,
+        2,
         0,
         0,
         0,
@@ -750,7 +832,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 131,
+      "days_since_commit": 132,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -797,7 +879,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 108,
+      "days_since_commit": 109,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -838,17 +920,17 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 0,
       "created_at": "2024-04-20T21:55:49Z",
       "last_commit": {
-        "date": "2026-12-05T15:44:13+00:00",
-        "message": "Remove cached bytecode and log file; add .python-version",
-        "sha": "8ac0e45",
-        "url": "https://github.com/todddube/python/commit/8ac0e453583d9a6a954682be83f0a80439d8c648"
+        "date": "2026-12-05T20:55:51+00:00",
+        "message": "Merge pull request #18 from todddube/requirements-py313-cleanup",
+        "sha": "0b7a065",
+        "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 1,
+      "commits_30d": 3,
       "activity": [
         0,
         0,
@@ -861,7 +943,7 @@
         0,
         0,
         0,
-        1
+        3
       ],
       "release": null,
       "built_with_claude": false
@@ -935,7 +1017,7 @@
         "sha": "fdeebc9",
         "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 5,
       "activity": [
@@ -943,8 +1025,8 @@
         0,
         0,
         0,
-        0,
-        6,
+        3,
+        3,
         0,
         0,
         0,
@@ -952,7 +1034,12 @@
         0,
         5
       ],
-      "release": null,
+      "release": {
+        "tag": "v0.11.0",
+        "name": "IPSweep 0.11.0",
+        "date": "2026-12-05T19:19:13Z",
+        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.11.0"
+      },
       "built_with_claude": false
     },
     {
@@ -977,7 +1064,7 @@
         "sha": "2791300",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/2791300f172e9444e210b40129eec341058746fb"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1019,7 +1106,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 385,
+      "days_since_commit": 386,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1061,7 +1148,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 426,
+      "days_since_commit": 427,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1103,7 +1190,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 523,
+      "days_since_commit": 524,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1187,7 +1274,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 943,
+      "days_since_commit": 944,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
