@@ -65,14 +65,24 @@ def all_repos(owner):
         page += 1
 
 
-def star_times(repo):
-    """When each current star on a repo was given (the star+json media type adds starred_at)."""
+def star_times(repo, token=None):
+    """When each current star on a repo was given (the star+json media type adds starred_at).
+
+    The Actions GITHUB_TOKEN is refused (403) on other repos' stargazer lists, so this uses
+    TRAFFIC_TOKEN when there is one and returns None when GitHub says no; star gains then
+    come from the daily snapshots instead, and the run carries on.
+    """
+    headers = {"Accept": "application/vnd.github.star+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     times, page = [], 1
     while page <= 10:
         r = session.get(f"{API}/repos/{repo}/stargazers", params={"per_page": 100, "page": page},
-                        headers={"Accept": "application/vnd.github.star+json"}, timeout=20)
+                        headers=headers, timeout=20)
         if r.status_code in (404, 409):
             break
+        if r.status_code in (401, 403):
+            return None
         r.raise_for_status()
         batch = r.json()
         times += [parse_date(s["starred_at"]) for s in batch if s.get("starred_at")]
@@ -330,9 +340,10 @@ def build_metrics(now, tz, totals, stars_at, views, history, weeks=12):
     """Headline numbers plus how they moved. Returns (metrics, history).
 
     `totals` has stars, followers and forks right now. `stars_at` holds when each current
-    star was given, so star gains are exact from day one. Followers have no timestamps, so
-    their changes come from the daily snapshots kept in `history` (metrics.json) and stay
-    null until a snapshot old enough exists. `views` is repo_views() output or None.
+    star was given, so star gains are exact from day one; it is None when GitHub refused
+    the stargazer lists, and then stars work like followers: changes come from the daily
+    snapshots kept in `history` (metrics.json) and stay null until one is old enough.
+    `views` is repo_views() output or None.
     """
     today = now.astimezone(tz).date()
     days = dict(history.get("days", {}))
@@ -347,13 +358,17 @@ def build_metrics(now, tz, totals, stars_at, views, history, weeks=12):
         return totals[key] - days[max(past)][key] if past else None
 
     def new_stars(n):
+        if stars_at is None:
+            return change("stars", n)
         return sum(1 for t in stars_at if now - t < timedelta(days=n))
 
-    trend = [0] * weeks
-    for t in stars_at:
-        idx = weeks - 1 - (now - t).days // 7
-        if 0 <= idx < weeks:
-            trend[idx] += 1
+    trend = None
+    if stars_at is not None:
+        trend = [0] * weeks
+        for t in stars_at:
+            idx = weeks - 1 - (now - t).days // 7
+            if 0 <= idx < weeks:
+                trend[idx] += 1
 
     window = [(today - timedelta(days=i)).isoformat() for i in range(14)]
     seen = [daily_views[d] for d in window if d in daily_views]
@@ -376,7 +391,7 @@ def render_metrics(m):
     def signed(n, what):
         return f" ({'+' if n >= 0 else ''}{n} {what})" if n else ""
     parts = [
-        f"★ **{m['stars']}** star{'' if m['stars'] == 1 else 's'}{signed(m['stars_30d'], 'this month')}",
+        f"★ **{m['stars']}** star{'' if m['stars'] == 1 else 's'}{signed(m['stars_30d'] or 0, 'this month')}",
         f"**{m['followers']}** follower{'' if m['followers'] == 1 else 's'}{signed(m['followers_30d'] or 0, 'this month')}",
         f"**{m['forks']}** fork{'' if m['forks'] == 1 else 's'}",
     ]
@@ -511,7 +526,16 @@ def main():
     # Stars, followers and forks across every public repo you own (excluded ones still count)
     mine = [r for r in everything if not r["private"] and not r["fork"]]
     user = get(f"/users/{owner}") or {}
-    stars_at = [t for r in mine if r["stargazers_count"] for t in star_times(r["full_name"])]
+    traffic_token = os.environ.get("TRAFFIC_TOKEN")
+    stars_at = []
+    for r in (r for r in mine if r["stargazers_count"]):
+        got = star_times(r["full_name"], traffic_token)
+        if got is None:
+            print("::notice::GitHub refused the stargazer lists; star gains come from daily snapshots "
+                  "(add a TRAFFIC_TOKEN secret for exact gains and repo views)")
+            stars_at = None
+            break
+        stars_at += got
     titles = {f["repo"]: f.get("title") for f in cfg.get("featured", [])}
     # Ties go to a featured repo, then the most recently pushed
     top_starred = max(mine, key=lambda r: (r["stargazers_count"], r["name"] in titles, r["pushed_at"]), default=None)
@@ -529,7 +553,7 @@ def main():
     metrics_history = json.loads(metrics_path.read_text()) if metrics_path.exists() else {}
     metrics, metrics_history = build_metrics(
         NOW, ZoneInfo(cfg.get("timezone", "America/New_York")), totals, stars_at,
-        repo_views([r["full_name"] for r in mine], os.environ.get("TRAFFIC_TOKEN")), metrics_history,
+        repo_views([r["full_name"] for r in mine], traffic_token), metrics_history,
         cfg.get("activity_weeks", 12),
     )
     metrics["goatcounter"] = cfg.get("goatcounter") or None

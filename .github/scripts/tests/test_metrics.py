@@ -40,6 +40,15 @@ class BuildMetrics(unittest.TestCase):
         self.assertEqual(m["views_14d"], 10)
         self.assertIn("2026-11-01", hist["views"])
 
+    def test_refused_star_lists_fall_back_to_snapshots(self):
+        history = {"days": {"2026-11-01": {"stars": 7, "followers": 5, "forks": 2}}}
+        m, _ = up.build_metrics(NOW, ET, TOTALS, None, None, history)
+        self.assertEqual((m["stars_7d"], m["stars_30d"]), (3, 3))
+        self.assertIsNone(m["stars_trend"])
+        m, _ = up.build_metrics(NOW, ET, TOTALS, None, None, {})
+        self.assertIsNone(m["stars_30d"])
+        self.assertIn("**10** stars", up.render_metrics(m))
+
     def test_readme_line(self):
         m, _ = up.build_metrics(NOW, ET, TOTALS, [ago(2)], None, {})
         line = up.render_metrics(m)
