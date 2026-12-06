@@ -4,7 +4,8 @@
 Fails (so GitHub emails you) when:
   - the site is down,
   - the live projects.json is older than 48 hours (the daily update has silently stopped), or
-  - a project's repo link or screenshot no longer loads (renamed, made private, file moved).
+  - a project's repo link or screenshot no longer loads (renamed, made private, file moved), or
+  - the leader board lists a project more than once (it should show one row per project).
 Dead release or homepage links only warn.
 """
 import json
@@ -54,6 +55,10 @@ def check(data, status_fn=http_status, now=None, sleep=time.sleep):
             f"The live projects.json is {age_h:.0f} hours old (limit {MAX_AGE_HOURS}). "
             "The daily 'Update Projects' workflow has stopped producing fresh data; check the Actions tab."
         )
+    board = [c["repo"] for c in data.get("activity", [])]
+    dupes = sorted({r for r in board if board.count(r) > 1})
+    if dupes:
+        errors.append(f"The leader board lists {', '.join(dupes)} more than once; it should show one row per project.")
     todo, seen = [], set()
     for p in data.get("top", []) + data["featured"] + data["others"]:
         entries = [(f"{p['name']} repo link", p["url"], errors)]

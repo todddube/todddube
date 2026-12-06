@@ -20,7 +20,7 @@ For each public, non-fork repo the script collects:
 - whether the repo has a `CLAUDE.md`, shown as "Built with Claude Code"
 - stars, language, topics, description
 
-It also builds the "Leader board" feed (latest commits): newest first, at most 2 per project, merge commits skipped.
+It also builds the "Leader board" feed: each project's newest commit, one row per project, newest first, merge commits skipped.
 
 ## Automation
 
@@ -99,7 +99,7 @@ Edit `key-projects.json`:
 | `featured[].path` | Optional folder inside the repo (e.g. `spritemove`). The card links to that folder instead of the repo root. |
 | `exclude` | Repos never shown. |
 | `include_forks` | Forks to treat as your own work (forks are hidden by default). |
-| `activity_items` / `activity_weeks` | Length of the commit feed and the activity strip. |
+| `activity_items` / `activity_weeks` | Rows on the leader board (one per project) and weeks in the activity strip. |
 
 Every other public, non-fork repo appears automatically under "Everything else". Private and archived repos are never listed.
 

@@ -406,10 +406,16 @@
 
         footer { border-top: 1px solid var(--rule); padding-top: 28px; padding-bottom: 48px; font-size: 18px; color: var(--ink-faint); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
         footer a { color: var(--ink-soft); }
-        .versions { font-size: 18px; color: var(--ink-faint); padding-bottom: 48px; margin-top: -24px; }
+        /* Status bar under the nav: data freshness, source repo and the site version */
+        .status-bar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 0 0 10px; font-size: 18px; color: var(--ink-faint); }
+        .status-bar a { color: var(--ink-soft); text-decoration: none; }
+        .status-bar a:hover { color: var(--ink); text-decoration: underline; }
+        .versions { margin-left: auto; color: var(--ink-faint); }
+        .versions[open] { flex-basis: 100%; margin-left: 0; }
+        .versions summary b { font-family: var(--font-pixel); font-weight: 400; font-size: 11px; color: var(--fresh); }
         .versions summary { cursor: pointer; width: fit-content; }
         .versions summary:hover { color: var(--ink); }
-        .versions ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; max-width: 46em; }
+        .versions ol { list-style: none; margin: 12px 0 8px; padding: 0; display: grid; gap: 10px; max-width: 46em; }
         .versions li b { font-family: var(--font-pixel); font-weight: 400; font-size: 12px; color: var(--accent); margin-right: 10px; }
         .versions li time { color: var(--ink-faint); margin-right: 10px; }
         .versions li span { color: var(--ink-soft); }
@@ -429,6 +435,15 @@
                 <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch color theme">Light</button>
             </div>
         </nav>
+
+        <div class="status-bar">
+            <span id="generated">Pulled from GitHub every morning</span>
+            <a href="https://github.com/todddube/todddube">Source: todddube/todddube</a>
+            <details class="versions" id="versions" hidden>
+                <summary id="version-label">Version history</summary>
+                <ol id="version-list"></ol>
+            </details>
+        </div>
 
         <div class="pac-lane" aria-hidden="true"><canvas id="pac"></canvas></div>
 
@@ -498,12 +513,7 @@
 
         <footer>
             <span>Made by Todd Dube in Richmond, VA. Also on <a href="https://www.linkedin.com/in/tdube/">LinkedIn</a>.</span>
-            <span id="generated"></span>
         </footer>
-        <details class="versions" id="versions" hidden>
-            <summary id="version-label">Version history</summary>
-            <ol id="version-list"></ol>
-        </details>
     </div>
 
     <script>
@@ -842,7 +852,7 @@
         fetch('versions.json', { cache: 'no-cache' })
             .then(r => r.ok ? r.json() : Promise.reject())
             .then(v => {
-                document.getElementById('version-label').textContent = `Site v${v.current} · version history`;
+                document.getElementById('version-label').innerHTML = `<b>SITE v${esc(v.current)}</b> &middot; version history`;
                 document.getElementById('version-list').innerHTML = v.releases.map(r =>
                     `<li><b>v${esc(r.version)}</b><time datetime="${esc(r.date)}">${fmtDay(r.date)}</time><span>${esc(r.notes)}</span></li>`).join('');
                 document.getElementById('versions').hidden = false;
@@ -856,7 +866,7 @@
                 document.getElementById('totals').innerHTML =
                     `<strong>${t.projects} public projects</strong>, ${t.active} with commits this month and ${t.built_with_claude} built with Claude Code. Pulled from GitHub every morning.`;
                 document.getElementById('log-updated').textContent = `as of ${new Date(data.generated_at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`;
-                document.getElementById('generated').textContent = `Project data updated ${new Date(data.generated_at).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
+                document.getElementById('generated').textContent = `Data updated ${new Date(data.generated_at).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
                 if (data.metrics) renderMarquee(data.metrics, data.owner);
                 renderLog(data.activity);
                 const top = data.top || [];

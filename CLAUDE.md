@@ -17,11 +17,11 @@ Todd Dube's GitHub profile repository and the GitHub Pages site at www.thedubes.
 - `README.md` - Profile README; METRICS / TOP / FEATURED / ACTIVITY / MORE / UPDATED sections are generated, so github.com/todddube stays in step with the site
 - `index.html` - Single-file site that fetches `projects.json` client-side; follows the system light/dark setting by default; the toggle saves an override in localStorage (`td-theme-choice`)
 - `CNAME`, `.nojekyll` - Custom domain; serve `index.html` as-is
-- `versions.json` - Site version history (newest first, one or two lines each), shown in the page footer; edited only by `.github/scripts/release.py`
+- `versions.json` - Site version history (newest first, one or two lines each), shown in the status bar under the nav; edited only by `.github/scripts/release.py`
 - `SETUP.md` - How the data flow and curation work
 - `.github/workflows/`:
   - `update-projects.yml` - Daily: validates `key-projects.json`, runs the script, commits `projects.json`, `weekly.json`, `metrics.json` + `README.md`
-  - `health-check.yml` - Daily: checks the live site is up and fresh and its links/screenshots load
+  - `health-check.yml` - Daily: checks the live site is up and fresh, its links/screenshots load, and the leader board has one row per project
   - `weekly-recap.yml` - Mondays: posts last week's recap as a closed issue labelled `weekly-recap`
   - `release.yml` - On a pushed `vX.Y.Z` tag: creates the GitHub release with notes from `versions.json`
   - `validate.yml` - On pull requests: API-checks the config, runs the tests, syntax-checks the page JavaScript

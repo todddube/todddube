@@ -26,5 +26,18 @@ class PickTop(unittest.TestCase):
         self.assertEqual(up.pick_top([proj("a", 3)], 0), [])
 
 
+class LeaderBoard(unittest.TestCase):
+    def test_one_row_per_project_newest_first(self):
+        feed = [{"repo": r, "date": d} for r, d in [
+            ("a", "2026-12-01T10:00:00Z"), ("a", "2026-12-06T10:00:00Z"), ("b", "2026-12-05T10:00:00Z"),
+            ("b", "2026-12-04T10:00:00Z"), ("c", "2026-11-01T10:00:00Z")]]
+        board = up.leader_board(feed, 8)
+        self.assertEqual([(c["repo"], c["date"][:10]) for c in board], [("a", "2026-12-06"), ("b", "2026-12-05"), ("c", "2026-11-01")])
+
+    def test_limit(self):
+        feed = [{"repo": str(i), "date": f"2026-12-0{i}T00:00:00Z"} for i in range(1, 6)]
+        self.assertEqual([c["repo"] for c in up.leader_board(feed, 2)], ["5", "4"])
+
+
 if __name__ == "__main__":
     unittest.main()

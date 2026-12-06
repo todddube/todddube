@@ -432,6 +432,16 @@ def pick_top(projects, count):
     return busy[:count]
 
 
+def leader_board(feed, limit):
+    """The leader board: each project's newest commit, one row per project, newest first."""
+    seen, board = set(), []
+    for c in sorted(feed, key=lambda c: c["date"], reverse=True):
+        if c["repo"] not in seen:
+            seen.add(c["repo"])
+            board.append(c)
+    return board[:limit]
+
+
 def render_top(projects):
     if not projects:
         return "_Nothing committed in the last 30 days._"
@@ -576,14 +586,7 @@ def main():
         (p for p in projects if p["name"] not in curation and p["name"] not in top_names),
         key=lambda p: p["last_commit"]["date"], reverse=True,
     )
-    # Newest first, at most 2 per project so one busy repo doesn't fill the feed
-    feed.sort(key=lambda c: c["date"], reverse=True)
-    per_repo, trimmed = {}, []
-    for c in feed:
-        per_repo[c["repo"]] = per_repo.get(c["repo"], 0) + 1
-        if per_repo[c["repo"]] <= 2:
-            trimmed.append(c)
-    feed = trimmed[: cfg.get("activity_items", 8)]
+    feed = leader_board(feed, cfg.get("activity_items", 8))
 
     data = {
         "generated_at": NOW.isoformat(timespec="seconds"),

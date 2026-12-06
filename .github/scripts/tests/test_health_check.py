@@ -55,6 +55,16 @@ class Check(unittest.TestCase):
         self.assertEqual(calls.count("https://github.com/todddube/shared"), 1)
 
 
+class LeaderBoard(unittest.TestCase):
+    def test_duplicate_projects_are_an_error(self):
+        d = data()
+        d["activity"] = [{"repo": "a"}, {"repo": "b"}, {"repo": "a"}]
+        errors, _ = hc.check(d, status_map({}), NOW, sleep=lambda s: None)
+        self.assertTrue(any("lists a more than once" in e for e in errors))
+        d["activity"] = [{"repo": "a"}, {"repo": "b"}]
+        self.assertEqual(hc.check(d, status_map({}), NOW, sleep=lambda s: None)[0], [])
+
+
 class Probe(unittest.TestCase):
     def test_falls_back_to_get_when_head_is_rejected(self):
         fn = lambda url, method="HEAD": 405 if method == "HEAD" else 200  # noqa: E731
