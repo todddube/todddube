@@ -28,9 +28,9 @@ Everything runs on GitHub Actions with the built-in `GITHUB_TOKEN`; no extra sec
 
 | Workflow | When | What it does | A red run means |
 |---|---|---|---|
-| Update Projects | Daily 9:00 UTC, and on pushes that change the config or script | Validates `key-projects.json`, then regenerates `projects.json`, `weekly.json` and the README | The config is invalid (the log names the exact problem), or the GitHub API failed. The site keeps yesterday's data. |
+| Update Projects | Daily 9:00 UTC, and on pushes that change the config or script | Validates `key-projects.json`, then regenerates `projects.json`, `weekly.json`, `metrics.json` and the README | The config is invalid (the log names the exact problem), or the GitHub API failed. The site keeps yesterday's data. |
 | Site Health Check | Daily 15:00 UTC | Loads the live site; checks it's up, its data is under 48 hours old, and every repo link and screenshot loads | The site is down, the daily update has silently stopped, or a repo or screenshot link broke. |
-| Weekly Recap | Mondays 12:00 UTC | Posts last week's recap (score, Claude share, top project, releases, 12-week trend) as an issue labelled `weekly-recap`, then closes it. Set `CLOSE_RECAP` to `"false"` in the workflow to leave them open. | Last week's numbers aren't final yet (re-run after the daily update) or `weekly.json` has no entry for that week. |
+| Weekly Recap | Mondays 12:00 UTC | Posts last week's recap (score, Claude share, top project, stars and followers gained, releases, 12-week trend) as an issue labelled `weekly-recap`, then closes it. Set `CLOSE_RECAP` to `"false"` in the workflow to leave them open. | Last week's numbers aren't final yet (re-run after the daily update) or `weekly.json` has no entry for that week. |
 | Validate | On pull requests that touch the config, site, scripts or workflows | Checks `key-projects.json` against the GitHub API, runs the tests, and syntax-checks the page's JavaScript | The PR would break the site or the daily run. |
 | Dependabot | Mondays 6:00 Eastern | Opens one grouped pull request bumping the pinned Action versions | Not a workflow; merge its PR when Validate is green. |
 | Release | When a `vX.Y.Z` tag is pushed | Publishes a GitHub release with the notes from `versions.json` | The tag has no matching entry in `versions.json`. |
@@ -44,6 +44,9 @@ Scripts live in `.github/scripts/` and their tests in `.github/scripts/tests/`. 
 The "High score" section is an arcade scoreboard computed by the same daily run from real commit data (no AI-written text, so it can't drift from the facts):
 
 - **Score** is commits this week, one point each. Weeks run Monday to Sunday in the `timezone` set in `key-projects.json` (default `America/New_York`). Merge commits and bot commits don't count.
+- **Metrics strip** (between the Pac-Man lane and the headline, and the METRICS line at the top of the README): total stars, followers and forks across your public non-fork repos. Star gains come from GitHub's star timestamps, so they're exact from day one; follower changes come from the daily snapshots in `metrics.json` and appear once a snapshot 30 days old exists.
+- **Repo views** need a `TRAFFIC_TOKEN` repo secret: a fine-grained token with read-only *Administration* access to your public repos (the built-in Actions token can't read traffic). Without it, views are left out. GitHub keeps only 14 days of traffic, so `metrics.json` keeps the daily totals.
+- **Site visitors** use [GoatCounter](https://www.goatcounter.com) (free, open source, no cookies, so no consent banner). Sign up, pick a site code, turn on *Settings > Allow adding visitor counts on your website*, and put the code in `"goatcounter"` in `key-projects.json`. Empty turns it off.
 - **HI-SCORE** is the best week on record. `weekly.json` stores one entry per week and is never trimmed, so the record outlives the 12-week window the API provides. A week is final once the following Monday's run has written it.
 - **With Claude** is the share of commits carrying a Claude Code trailer (`Co-Authored-By: Claude`). It's a floor: commits made without the trailer count as unassisted.
 - **Streak** is consecutive days with a commit, counting back from today (or yesterday if today has none).

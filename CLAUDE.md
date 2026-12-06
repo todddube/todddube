@@ -9,17 +9,18 @@ Todd Dube's GitHub profile repository and the GitHub Pages site at www.thedubes.
 ## Repository Structure
 
 - `key-projects.json` - Curation: featured repos (in order), their taglines/platform/screenshot, `top_count` (auto-picked highlight tiles for the most active repos), and exclusions
-- `.github/scripts/update_projects.py` - Pulls repo data from the GitHub API, writes `projects.json`, and rewrites README sections between `<!-- NAME:START/END -->` markers
+- `.github/scripts/update_projects.py` - Pulls repo data from the GitHub API, writes `projects.json`, and rewrites README sections (METRICS, TOP, FEATURED, ...) between `<!-- NAME:START/END -->` markers
 - `.github/scripts/` also has `validate_config.py`, `health_check.py` and `weekly_recap.py`; tests are in `.github/scripts/tests/` (stdlib `unittest`, run by the Validate workflow)
 - `projects.json` - Generated data (including the weekly `week` block); do not hand-edit
 - `weekly.json` - Generated week-by-week history behind the HI-SCORE; created by the first workflow run, never hand-edit
-- `README.md` - Profile README; TOP / FEATURED / ACTIVITY / MORE / UPDATED sections are generated
+- `metrics.json` - Generated daily stars/followers/forks snapshots and repo views behind the metrics strip (`TRAFFIC_TOKEN` secret enables views; `goatcounter` in `key-projects.json` enables the site visitor counter); never hand-edit
+- `README.md` - Profile README; METRICS / TOP / FEATURED / ACTIVITY / MORE / UPDATED sections are generated, so github.com/todddube stays in step with the site
 - `index.html` - Single-file site that fetches `projects.json` client-side; follows the system light/dark setting by default; the toggle saves an override in localStorage (`td-theme-choice`)
 - `CNAME`, `.nojekyll` - Custom domain; serve `index.html` as-is
 - `versions.json` - Site version history (newest first, one or two lines each), shown in the page footer; edited only by `.github/scripts/release.py`
 - `SETUP.md` - How the data flow and curation work
 - `.github/workflows/`:
-  - `update-projects.yml` - Daily: validates `key-projects.json`, runs the script, commits `projects.json`, `weekly.json` + `README.md`
+  - `update-projects.yml` - Daily: validates `key-projects.json`, runs the script, commits `projects.json`, `weekly.json`, `metrics.json` + `README.md`
   - `health-check.yml` - Daily: checks the live site is up and fresh and its links/screenshots load
   - `weekly-recap.yml` - Mondays: posts last week's recap as a closed issue labelled `weekly-recap`
   - `release.yml` - On a pushed `vX.Y.Z` tag: creates the GitHub release with notes from `versions.json`

@@ -100,18 +100,18 @@
       }
     },
     "2026-10-05": {
-      "commits": 13,
-      "projects": 2,
+      "commits": 14,
+      "projects": 3,
       "active_days": 4,
-      "claude_commits": 11,
+      "claude_commits": 12,
       "top_project": {
         "title": "C64 spritemove",
         "commits": 8
       }
     },
     "2026-10-12": {
-      "commits": 15,
-      "projects": 4,
+      "commits": 18,
+      "projects": 5,
       "active_days": 2,
       "claude_commits": 15,
       "top_project": {
@@ -120,21 +120,24 @@
       }
     },
     "2026-10-19": {
-      "commits": 10,
-      "projects": 2,
-      "active_days": 2,
-      "claude_commits": 10,
+      "commits": 14,
+      "projects": 4,
+      "active_days": 3,
+      "claude_commits": 11,
       "top_project": {
         "title": "C64 spritemove",
         "commits": 9
       }
     },
     "2026-10-26": {
-      "commits": 0,
-      "projects": 0,
-      "active_days": 0,
-      "claude_commits": 0,
-      "top_project": null
+      "commits": 11,
+      "projects": 1,
+      "active_days": 1,
+      "claude_commits": 11,
+      "top_project": {
+        "title": "NightDriverStrip",
+        "commits": 11
+      }
     },
     "2026-11-02": {
       "commits": 5,
@@ -167,13 +170,23 @@
       }
     },
     "2026-11-23": {
-      "commits": 11,
+      "commits": 16,
       "projects": 4,
-      "active_days": 2,
+      "active_days": 3,
       "claude_commits": 8,
       "top_project": {
-        "title": "Wlprz",
-        "commits": 6
+        "title": "Paratroopers: Air Assault",
+        "commits": 8
+      }
+    },
+    "2026-11-30": {
+      "commits": 121,
+      "projects": 11,
+      "active_days": 4,
+      "claude_commits": 109,
+      "top_project": {
+        "title": "NightDriverStrip",
+        "commits": 81
       }
     }
   }

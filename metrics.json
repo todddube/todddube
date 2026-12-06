@@ -1,0 +1,11 @@
+{
+  "_comment": "Written by .github/scripts/update_projects.py. Daily stars/followers/forks snapshots and daily repo views; never edit by hand.",
+  "days": {
+    "2026-12-06": {
+      "stars": 3,
+      "followers": 8,
+      "forks": 0
+    }
+  },
+  "views": {}
+}

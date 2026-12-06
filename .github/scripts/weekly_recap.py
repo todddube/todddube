@@ -40,8 +40,20 @@ def local_date(iso, tz):
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(tz).date()
 
 
-def build_recap(weekly, projects, today, tz):
-    """Recap for the Monday-to-Sunday week before `today`. Returns (title, body)."""
+def snapshot_change(days, key, start, end):
+    """How `key` moved over start..end in metrics.json snapshots, or None without both ends."""
+    before = [d for d in days if d < start.isoformat()]
+    upto = [d for d in days if d <= end.isoformat()]
+    if not before or not upto:
+        return None
+    return days[max(upto)][key] - days[max(before)][key], days[max(upto)][key]
+
+
+def build_recap(weekly, projects, today, tz, metrics=None):
+    """Recap for the Monday-to-Sunday week before `today`. Returns (title, body).
+
+    `metrics` is metrics.json; when it has snapshots on both sides of the week, the
+    recap adds how stars and followers moved."""
     weeks = weekly["weeks"]
     start = today - timedelta(days=today.weekday() + 7)
     end = start + timedelta(days=6)
@@ -66,6 +78,11 @@ def build_recap(weekly, projects, today, tz):
         rows.append(("With Claude", f"{pct}% ({week['claude_commits']} of {commits} commits)"))
         if week.get("top_project"):
             rows.append(("Top project", f"{week['top_project']['title']} ({plural(week['top_project']['commits'], 'commit')})"))
+    for key, word in (("stars", "Stars"), ("followers", "Followers")):
+        moved = snapshot_change((metrics or {}).get("days", {}), key, start, end)
+        if moved:
+            diff, total = moved
+            rows.append((word, f"{total} ({'+' if diff >= 0 else ''}{diff} this week)"))
 
     # Best week up to and including this one; ties go to the earliest, like an arcade table
     best = None
@@ -116,6 +133,8 @@ def main(argv):
     tz = ZoneInfo(cfg.get("timezone", "America/New_York"))
     weekly = json.loads((ROOT / "weekly.json").read_text())
     data = json.loads((ROOT / "projects.json").read_text())
+    metrics_path = ROOT / "metrics.json"
+    metrics = json.loads(metrics_path.read_text()) if metrics_path.exists() else None
     today = date.fromisoformat(os.environ["RECAP_TODAY"]) if os.environ.get("RECAP_TODAY") else datetime.now(tz).date()
 
     # Last week is only final once today's update has run
@@ -125,7 +144,7 @@ def main(argv):
               "The daily update hasn't run yet, so last week's numbers might not be final. Re-run this workflow after it does.")
         return 1
     try:
-        title, body = build_recap(weekly, data.get("top", []) + data["featured"] + data["others"], today, tz)
+        title, body = build_recap(weekly, data.get("top", []) + data["featured"] + data["others"], today, tz, metrics)
     except LookupError as e:
         print(f"::error::{e}")
         return 1
