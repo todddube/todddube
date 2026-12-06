@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:26:07+00:00",
+  "generated_at": "2026-12-06T15:26:40+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
@@ -11,22 +11,9 @@
     "stars": 3,
     "followers": 8,
     "forks": 0,
-    "stars_7d": 0,
-    "stars_30d": 0,
-    "stars_trend": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
+    "stars_7d": null,
+    "stars_30d": null,
+    "stars_trend": null,
     "followers_7d": null,
     "followers_30d": null,
     "views_14d": null,
