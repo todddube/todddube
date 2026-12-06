@@ -4,7 +4,8 @@ name: Update Projects
 # latest release, Claude Code usage) and writes:
 #   - projects.json  -> rendered by index.html at www.thedubes.com
 #   - metrics.json   -> daily stars / followers / forks snapshots and repo views
-#   - README.md      -> the METRICS / TOP / FEATURED / ACTIVITY / MORE / UPDATED sections
+#   - assets/profile -> retro SVG cards (dark + light) that give the profile README the site's look
+#   - README.md      -> the TOPBAR / METRICS / SCORE / TOP / FEATURED / ACTIVITY / MORE / UPDATED sections
 # Repo views need a TRAFFIC_TOKEN secret (fine-grained token, read-only
 # "Administration" on your public repos); without it they're just left out.
 # Which repos are featured, and their taglines, live in key-projects.json.
@@ -18,6 +19,9 @@ on:
     paths:
       - key-projects.json
       - .github/scripts/update_projects.py
+      - .github/scripts/profile_cards.py
+      - assets/profile/fonts/**
+      - versions.json  # a release updates the SITE vX.Y.Z on the profile card
 
 permissions:
   contents: write
@@ -52,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add projects.json weekly.json metrics.json README.md
+          git add projects.json weekly.json metrics.json README.md assets/profile
           if git diff --staged --quiet; then
             echo "No changes"
           else

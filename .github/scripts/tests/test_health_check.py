@@ -65,6 +65,15 @@ class LeaderBoard(unittest.TestCase):
         self.assertEqual(hc.check(d, status_map({}), NOW, sleep=lambda s: None)[0], [])
 
 
+class ProfileCards(unittest.TestCase):
+    def test_missing_card_is_an_error(self):
+        d = dict(data(), owner="todddube")
+        url = "https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/stats-light.svg"
+        errors, _ = hc.check(d, status_map({url: 404}), NOW, sleep=lambda s: None)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("stats-light", errors[0])
+
+
 class Probe(unittest.TestCase):
     def test_falls_back_to_get_when_head_is_rejected(self):
         fn = lambda url, method="HEAD": 405 if method == "HEAD" else 200  # noqa: E731

@@ -1,19 +1,32 @@
 {
-  "generated_at": "2026-12-06T15:12:29+00:00",
+  "generated_at": "2026-12-06T15:26:07+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 222,
+    "commits_30d": 224,
     "built_with_claude": 13
   },
   "metrics": {
     "stars": 3,
     "followers": 8,
     "forks": 0,
-    "stars_7d": null,
-    "stars_30d": null,
-    "stars_trend": null,
+    "stars_7d": 0,
+    "stars_30d": 0,
+    "stars_trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
     "followers_7d": null,
     "followers_30d": null,
     "views_14d": null,
@@ -30,15 +43,15 @@
     "start": "2026-11-30",
     "end": "2026-12-06",
     "today_index": 6,
-    "score": 126,
+    "score": 128,
     "projects": 11,
     "active_days": 4,
-    "claude_commits": 114,
-    "claude_pct": 90,
+    "claude_commits": 116,
+    "claude_pct": 91,
     "streak": 4,
     "top_project": {
       "title": "NightDriverStrip",
-      "commits": 84
+      "commits": 86
     },
     "days": [
       0,
@@ -47,7 +60,7 @@
       4,
       45,
       58,
-      19
+      21
     ],
     "languages": [
       "C++",
@@ -70,7 +83,7 @@
       }
     },
     "hi_score": {
-      "score": 126,
+      "score": 128,
       "start": "2026-11-30",
       "label": "WK 49"
     },
@@ -121,7 +134,7 @@
       },
       {
         "start": "2026-11-30",
-        "score": 126
+        "score": 128
       }
     ]
   },
@@ -129,10 +142,10 @@
     {
       "repo": "NightDriverStrip",
       "title": "NightDriverStrip",
-      "message": "feat(site): full-screen firmware-update overlay (dims the UI, large progress ring)",
-      "sha": "121fdba",
-      "url": "https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64",
-      "date": "2026-12-06T15:11:09Z"
+      "message": "docs: STATUS notes release v2026.12.06.2",
+      "sha": "c1b9b35",
+      "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0",
+      "date": "2026-12-06T15:18:28Z"
     },
     {
       "repo": "RasterKick",
@@ -209,14 +222,14 @@
       "open_issues": 0,
       "created_at": "2025-09-14T21:49:52Z",
       "last_commit": {
-        "date": "2026-12-06T15:11:09+00:00",
-        "message": "feat(site): full-screen firmware-update overlay (dims the UI, large progress ring)",
-        "sha": "121fdba",
-        "url": "https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64"
+        "date": "2026-12-06T15:18:28+00:00",
+        "message": "docs: STATUS notes release v2026.12.06.2",
+        "sha": "c1b9b35",
+        "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 84,
+      "commits_30d": 86,
       "activity": [
         0,
         0,
@@ -224,18 +237,18 @@
         1,
         0,
         0,
-        3,
-        8,
+        5,
+        6,
         0,
         0,
         0,
-        84
+        86
       ],
       "release": {
-        "tag": "v2026.12.06",
-        "name": "Mesmerizer v2026.12.06",
-        "date": "2026-12-06T13:38:50Z",
-        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06"
+        "tag": "v2026.12.06.2",
+        "name": "Mesmerizer v2026.12.06.2",
+        "date": "2026-12-06T15:17:58Z",
+        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06.2"
       },
       "built_with_claude": true
     },
@@ -424,8 +437,8 @@
         0,
         0,
         5,
-        4,
-        3,
+        5,
+        2,
         0,
         0,
         0,
@@ -724,7 +737,7 @@
         "sha": "ed57d29",
         "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
       },
-      "days_since_commit": 43,
+      "days_since_commit": 44,
       "status": "recent",
       "commits_30d": 0,
       "activity": [

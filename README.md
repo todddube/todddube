@@ -1,39 +1,57 @@
-```
-▀█▀ █▀█ █▀▄ █▀▄   █▀▄ █░█ █▄▄ █▀▀
-░█░ █▄█ █▄▀ █▄▀   █▄▀ █▄█ █▄█ ██▄
-```
+<!-- TOPBAR:START -->
+<a href="https://www.thedubes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-light.svg"><img alt="todddube / projects · data updated Dec 6, 2026 · site v1.3.0" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg" width="100%"></picture></a>
+<!-- TOPBAR:END -->
 
 <!-- METRICS:START -->
-<sub>★ **3** stars · **8** followers · **0** forks</sub>
+<a href="https://github.com/todddube?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/stats-light.svg"><img alt="GitHub stats: 3 stars, 8 followers, 0 forks" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/stats-dark.svg" width="100%"></picture></a>
 <!-- METRICS:END -->
 
-### Things I'm building, in the open
+<p><a href="https://www.thedubes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/hero-light.svg"><img alt="Things I'm building, in the open." src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/hero-dark.svg" width="100%"></picture></a></p>
 
 macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on AI services. Everything here is open source, and most of it is pair-programmed with [Claude Code](https://claude.com/claude-code). Browse the live version at **[thedubes.com](https://www.thedubes.com)**.
 
 > I'm Todd Dube, an AI/ML architect in Richmond, VA. I started out writing 6502 assembly on a Commodore 64, spent years in C# and .NET, and now build GenAI platforms by day. These projects are what I build on nights and weekends.
 
 <!-- UPDATED:START -->
-<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 126 commits</sub>
+<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 128 commits</sub>
 <!-- UPDATED:END -->
 
-## Most active right now
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-leader-board-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-leader-board-light.svg"><img alt="Leader board" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-leader-board-dark.svg" width="100%"></picture></h3>
+
+<!-- ACTIVITY:START -->
+- `1ST` **NightDriverStrip** · [`c1b9b35`](https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0) docs: STATUS notes release v2026.12.06.2 <sub>today</sub>
+- `2ND` **RasterKick** · [`fea665e`](https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e) Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget <sub>today</sub>
+- `3RD` **python** · [`723f5ec`](https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d) Slim requirements to used packages and fix Python 3.13 installs <sub>today</sub>
+- `4TH` **ReviewAppPerms** · [`9992e3a`](https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258) Update permission manager, content view and Xcode project <sub>today</sub>
+- `5TH` **Vibe Stats for macOS** · [`c1c3c8c`](https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d) Update icon rendering, appearance settings and docs <sub>today</sub>
+- `6TH` **Wlprz** · [`7427449`](https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0) Update Makefile, README and project.yml <sub>today</sub>
+- `7TH` **wthrr_windows** · [`5a09064`](https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee) Add notify-hub workflow template <sub>today</sub>
+- `8TH` **ipsweep** · [`fdeebc9`](https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5) Add README screenshots and keep local tool settings out of the repo <sub>yesterday</sub>
+<!-- ACTIVITY:END -->
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-most-active-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-most-active-light.svg"><img alt="Most active" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-most-active-dark.svg" width="100%"></picture></h3>
 
 <!-- TOP:START -->
 | Project | Commits (30 days) | Last 12 weeks |
 |---|---|---|
-| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 84 | `▁▁▁▂▁▁▂▂▁▁▁█` |
+| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 86 | `▁▁▁▂▁▁▂▂▁▁▁█` |
 | **[claudeMon](https://github.com/todddube/claudeMon)**<br><sub>Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.</sub> | 81 | `▁▁▁▁▁▁▁▂▂█▁▃` |
 | **[Paratroopers: Air Assault](https://github.com/todddube/paratroopers-rebuild)**<br><sub>A labour-of-love Swift rebuild of the 2010 iPhone game Paratroopers: Air Assault for modern iPhone and iPad. Progress log and showcase.</sub> | 15 | `▁▁▁▁▁▁▁▁▁▁▃█` |
 | **[RasterKick](https://github.com/todddube/RasterKick)**<br><sub>Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).</sub> | 14 | `▁▁▁▁▁▁▁▁▁▁▁█` |
 <!-- TOP:END -->
 
-## Now building
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-high-score-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-high-score-light.svg"><img alt="High score" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-high-score-dark.svg" width="100%"></picture></h3>
+
+<!-- SCORE:START -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/score-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/score-light.svg"><img alt="High score board: WK 49 score 128 commits, hi-score 128; 11 projects, 4 of 7 active days, streak 4 days" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/score-dark.svg" width="100%"></picture>
+<!-- SCORE:END -->
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-more-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-more-projects-light.svg"><img alt="More projects" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-more-projects-dark.svg" width="100%"></picture></h3>
 
 <!-- FEATURED:START -->
 | Project | What it is | Latest | Last 12 weeks |
 |---|---|---|---|
-| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>macOS · Swift · built with Claude Code</sub> | Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit. | <sub>committed 11 days ago</sub> | `▁▁▁▆▅▄▁▁▁█▂▁`<br><sub>8 commits this month</sub> |
+| **[MacBridge](https://github.com/todddube/macOSMCP)**<br><sub>macOS · Swift · built with Claude Code</sub> | Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit. | <sub>committed 11 days ago</sub> | `▁▁▁▆▆▃▁▁▁█▂▁`<br><sub>8 commits this month</sub> |
 | **[RetroSVR](https://github.com/todddube/retrosvr)**<br><sub>Windows · Swift · built with Claude Code</sub> | Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels. | <sub>committed 11 days ago</sub> | `▁▁▁▁▁▁▁▁▁▁█▁`<br><sub>1 commits this month</sub> |
 | **[Wlprz](https://github.com/todddube/Wlprz)**<br><sub>macOS · Swift · built with Claude Code</sub> | Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar. | <sub>committed today</sub> | `▁▁▁▁▁▁▁▁▁▁█▂`<br><sub>7 commits this month</sub> |
 | **[C64 spritemove](https://github.com/todddube/C64-Projects/tree/main/spritemove)**<br><sub>Commodore 64 · Assembly · built with Claude Code</sub> | A Commodore 64 demo in 6502 assembly: raster bars, then up to 16 bouncing balls multiplexed through the VIC-II's eight hardware sprites. | <sub>committed 1 mo ago</sub> | `▁▅▄█▂█▁▁▁▁▁▁` |
@@ -46,20 +64,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 | **[Vibe Stats](https://github.com/todddube/vstat)**<br><sub>Browser · JavaScript · built with Claude Code</sub> | Browser extension for Chrome, Edge and Safari showing component-level status for the AI dev tools you rely on. | [v1.3.1](https://github.com/todddube/vstat/releases/tag/v1.3.1)<br><sub>committed 3 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
 <!-- FEATURED:END -->
 
-## Leader board
-
-<!-- ACTIVITY:START -->
-- **NightDriverStrip** · [`121fdba`](https://github.com/todddube/NightDriverStrip/commit/121fdba444d50221df0fd0309d5744f6c9767e64) feat(site): full-screen firmware-update overlay (dims the UI, large progress ring) <sub>today</sub>
-- **RasterKick** · [`fea665e`](https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e) Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget <sub>today</sub>
-- **python** · [`723f5ec`](https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d) Slim requirements to used packages and fix Python 3.13 installs <sub>today</sub>
-- **ReviewAppPerms** · [`9992e3a`](https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258) Update permission manager, content view and Xcode project <sub>today</sub>
-- **Vibe Stats for macOS** · [`c1c3c8c`](https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d) Update icon rendering, appearance settings and docs <sub>today</sub>
-- **Wlprz** · [`7427449`](https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0) Update Makefile, README and project.yml <sub>today</sub>
-- **wthrr_windows** · [`5a09064`](https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee) Add notify-hub workflow template <sub>today</sub>
-- **ipsweep** · [`fdeebc9`](https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5) Add README screenshots and keep local tool settings out of the repo <sub>yesterday</sub>
-<!-- ACTIVITY:END -->
-
-## Everything else
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-everything-else-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-everything-else-light.svg"><img alt="Everything else" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/h-everything-else-dark.svg" width="100%"></picture></h3>
 
 <!-- MORE:START -->
 | Project | Description | Language | Last commit |

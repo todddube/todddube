@@ -7,6 +7,7 @@ Claude Code), plus account metrics (stars, followers, forks and, when TRAFFIC_TO
 is set, repo traffic), then writes:
   - projects.json            consumed by index.html (www.thedubes.com)
   - weekly.json, metrics.json  growing history behind the HI-SCORE and the metrics strip
+  - assets/profile/*.svg     retro cards that give the profile README the site's look
   - README.md                sections between <!-- NAME:START/END --> markers
 
 Run locally with:  GITHUB_TOKEN=$(gh auth token) python3 .github/scripts/update_projects.py
@@ -27,6 +28,9 @@ from zoneinfo import ZoneInfo
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import profile_cards  # noqa: E402
 
 # A commit counts as Claude-assisted when Claude Code left its co-author or "generated with" trailer
 CLAUDE_RE = re.compile(r"co-authored-by:\s*claude|generated with \[?claude", re.I)
@@ -474,11 +478,15 @@ def render_featured(projects):
     return "\n".join(rows)
 
 
+RANKS = ["1ST", "2ND", "3RD"]
+
+
 def render_activity(feed):
     lines = []
-    for c in feed:
+    for i, c in enumerate(feed):
         days = (NOW - parse_date(c["date"])).days
-        lines.append(f"- **{c['title']}** · [`{c['sha']}`]({c['url']}) {md_escape(c['message'])} <sub>{rel_days(days)}</sub>")
+        rank = RANKS[i] if i < len(RANKS) else f"{i + 1}TH"
+        lines.append(f"- `{rank}` **{c['title']}** · [`{c['sha']}`]({c['url']}) {md_escape(c['message'])} <sub>{rel_days(days)}</sub>")
     return "\n".join(lines) or "_No commits in the last few weeks._"
 
 
@@ -607,9 +615,18 @@ def main():
     (ROOT / "projects.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     print(f"projects.json: {len(top)} top, {len(featured)} featured, {len(others)} others, {len(feed)} activity items")
 
+    # Retro SVG cards so the profile README matches the site (GitHub strips CSS and fonts)
+    version = json.loads((ROOT / "versions.json").read_text()).get("current")
+    profile_cards.write_cards(data, ROOT / "assets" / "profile", version)
+    gh = f"https://github.com/{owner}"
+
     readme = ROOT / "README.md"
     content = readme.read_text()
-    content = replace_section(content, "METRICS", render_metrics(metrics))
+    content = replace_section(content, "TOPBAR", profile_cards.picture(
+        owner, "top", f"{owner} / projects · data updated {NOW:%b %-d, %Y} · site v{version}", "https://www.thedubes.com"))
+    content = replace_section(content, "METRICS", profile_cards.picture(
+        owner, "stats", profile_cards.stats_alt(metrics), f"{gh}?tab=followers"))
+    content = replace_section(content, "SCORE", profile_cards.picture(owner, "score", profile_cards.score_alt(week)))
     content = replace_section(content, "TOP", render_top(top))
     content = replace_section(content, "FEATURED", render_featured(featured))
     content = replace_section(content, "ACTIVITY", render_activity(feed))

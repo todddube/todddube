@@ -9,6 +9,7 @@ on:
       - key-projects.json
       - index.html
       - .github/scripts/**
+      - assets/profile/fonts/**
       - .github/workflows/**
       - .github/dependabot.yml
   workflow_dispatch:

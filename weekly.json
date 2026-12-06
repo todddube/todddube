@@ -180,13 +180,13 @@
       }
     },
     "2026-11-30": {
-      "commits": 126,
+      "commits": 128,
       "projects": 11,
       "active_days": 4,
-      "claude_commits": 114,
+      "claude_commits": 116,
       "top_project": {
         "title": "NightDriverStrip",
-        "commits": 84
+        "commits": 86
       }
     }
   }

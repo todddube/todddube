@@ -5,7 +5,8 @@ Fails (so GitHub emails you) when:
   - the site is down,
   - the live projects.json is older than 48 hours (the daily update has silently stopped), or
   - a project's repo link or screenshot no longer loads (renamed, made private, file moved), or
-  - the leader board lists a project more than once (it should show one row per project).
+  - the leader board lists a project more than once (it should show one row per project), or
+  - a retro card image on the GitHub profile README (assets/profile/*.svg) doesn't load.
 Dead release or homepage links only warn.
 """
 import json
@@ -17,6 +18,7 @@ from datetime import datetime, timezone
 
 SITE = "https://www.thedubes.com"
 MAX_AGE_HOURS = 48
+PROFILE_CARDS = ("top", "stats", "hero", "score")
 HEADERS = {"User-Agent": "todddube-health-check"}
 
 
@@ -72,6 +74,11 @@ def check(data, status_fn=http_status, now=None, sleep=time.sleep):
             if url not in seen:
                 seen.add(url)
                 todo.append((label, url, bucket))
+    if data.get("owner"):
+        raw = f"https://raw.githubusercontent.com/{data['owner']}/{data['owner']}/main/assets/profile"
+        for card in PROFILE_CARDS:
+            for theme in ("dark", "light"):
+                todo.append((f"profile card {card}-{theme}", f"{raw}/{card}-{theme}.svg", errors))
     for label, url, bucket in todo:
         status = probe(url, status_fn, sleep)
         if status != 200:
