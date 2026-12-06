@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T15:26:40+00:00",
+  "generated_at": "2026-12-06T17:40:42+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 224,
+    "commits_30d": 234,
     "built_with_claude": 13
   },
   "metrics": {
@@ -30,10 +30,10 @@
     "start": "2026-11-30",
     "end": "2026-12-06",
     "today_index": 6,
-    "score": 128,
+    "score": 138,
     "projects": 11,
     "active_days": 4,
-    "claude_commits": 116,
+    "claude_commits": 126,
     "claude_pct": 91,
     "streak": 4,
     "top_project": {
@@ -47,7 +47,7 @@
       4,
       45,
       58,
-      21
+      31
     ],
     "languages": [
       "C++",
@@ -70,7 +70,7 @@
       }
     },
     "hi_score": {
-      "score": 128,
+      "score": 138,
       "start": "2026-11-30",
       "label": "WK 49"
     },
@@ -121,11 +121,19 @@
       },
       {
         "start": "2026-11-30",
-        "score": 128
+        "score": 138
       }
     ]
   },
   "activity": [
+    {
+      "repo": "RasterKick",
+      "title": "RasterKick",
+      "message": "M3: Claude Code agent plugin + skills installer; M3 done (except the Ultimate hardware check)",
+      "sha": "4903ed9",
+      "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02",
+      "date": "2026-12-06T17:07:27Z"
+    },
     {
       "repo": "NightDriverStrip",
       "title": "NightDriverStrip",
@@ -133,14 +141,6 @@
       "sha": "c1b9b35",
       "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0",
       "date": "2026-12-06T15:18:28Z"
-    },
-    {
-      "repo": "RasterKick",
-      "title": "RasterKick",
-      "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
-      "sha": "fea665e",
-      "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e",
-      "date": "2026-12-06T15:08:16Z"
     },
     {
       "repo": "python",
@@ -224,8 +224,8 @@
         1,
         0,
         0,
-        5,
-        6,
+        11,
+        0,
         0,
         0,
         0,
@@ -278,8 +278,8 @@
         0,
         0,
         0,
-        4,
-        7,
+        5,
+        6,
         55,
         0,
         15
@@ -290,6 +290,57 @@
         "date": "2026-12-04T20:31:09Z",
         "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.1"
       },
+      "built_with_claude": false
+    },
+    {
+      "name": "RasterKick",
+      "title": "RasterKick",
+      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/RasterKick",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [
+        "6502",
+        "c64",
+        "commodore-64",
+        "kick-assembler",
+        "mcp",
+        "retrodebugger",
+        "vice",
+        "vscode-extension"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-05T21:52:42Z",
+      "last_commit": {
+        "date": "2026-12-06T17:07:27+00:00",
+        "message": "M3: Claude Code agent plugin + skills installer; M3 done (except the Ultimate hardware check)",
+        "sha": "4903ed9",
+        "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 24,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24
+      ],
+      "release": null,
       "built_with_claude": false
     },
     {
@@ -335,59 +386,8 @@
         0,
         0,
         0,
-        3,
-        12
-      ],
-      "release": null,
-      "built_with_claude": false
-    },
-    {
-      "name": "RasterKick",
-      "title": "RasterKick",
-      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/RasterKick",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [
-        "6502",
-        "c64",
-        "commodore-64",
-        "kick-assembler",
-        "mcp",
-        "retrodebugger",
-        "vice",
-        "vscode-extension"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-05T21:52:42Z",
-      "last_commit": {
-        "date": "2026-12-06T15:08:16+00:00",
-        "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
-        "sha": "fea665e",
-        "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e"
-      },
-      "days_since_commit": 0,
-      "status": "active",
-      "commits_30d": 14,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14
+        8,
+        7
       ],
       "release": null,
       "built_with_claude": false
@@ -424,8 +424,8 @@
         0,
         0,
         5,
-        5,
-        2,
+        6,
+        1,
         0,
         0,
         0,
@@ -500,7 +500,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -626,7 +626,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -668,7 +668,7 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 50,
+      "days_since_commit": 51,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -772,7 +772,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -957,7 +957,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1219,7 +1219,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 658,
+      "days_since_commit": 659,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
