@@ -20,7 +20,7 @@ For each public, non-fork repo the script collects:
 - whether the repo has a `CLAUDE.md`, shown as "Built with Claude Code"
 - stars, language, topics, description
 
-It also builds the "Latest commits" feed: newest first, at most 2 per project, merge commits skipped.
+It also builds the "Leader board" feed (latest commits): newest first, at most 2 per project, merge commits skipped.
 
 ## Automation
 

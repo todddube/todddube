@@ -201,12 +201,14 @@
             align-items: baseline;
             padding: 0 18px 12px;
         }
-        .log-head h2 { font-size: 13px; line-height: 1.4; margin: 0; }
+        /* Latest commits as an arcade leader board: ranked rows, top three in gold, silver and accent */
+        .log-head h2 { font-size: 13px; line-height: 1.4; margin: 0; color: var(--fresh); letter-spacing: 0.08em; }
+        .log-head { border-bottom: 1px dashed var(--rule); margin: 0 18px 6px; padding: 0 0 12px; }
         .log-head span { font-size: 17px; color: var(--ink-faint); }
         .log ol { list-style: none; margin: 0; padding: 0; }
         .log li a {
             display: grid;
-            grid-template-columns: 1fr auto;
+            grid-template-columns: 3.2em 1fr auto;
             gap: 2px 16px;
             padding: 10px 18px;
             text-decoration: none;
@@ -222,6 +224,10 @@
         .log-repo { font-size: 17px; color: var(--accent); font-weight: 600; }
         .log-sha { font-family: var(--font-text); font-size: 16px; color: var(--ink-faint); text-align: right; }
         .log li.is-fresh .log-when { color: var(--fresh); }
+        .log-rank { grid-row: span 2; font-family: var(--font-pixel); font-size: 11px; line-height: 1.9; color: var(--ink-faint); }
+        .log li:nth-child(1) .log-rank { color: var(--fresh); }
+        .log li:nth-child(2) .log-rank { color: var(--ink); }
+        .log li:nth-child(3) .log-rank { color: var(--accent); }
 
         /* Sections */
         .section { padding-bottom: 80px; }
@@ -444,7 +450,7 @@
             </div>
             <section class="log" aria-labelledby="log-title">
                 <div class="log-head">
-                    <h2 id="log-title">Latest commits</h2>
+                    <h2 id="log-title" aria-label="Leader board: latest commits">LEADER BOARD</h2>
                     <span id="log-updated"></span>
                 </div>
                 <ol id="log"></ol>
@@ -538,10 +544,12 @@
         }
         const langStyle = lang => LANG_COLORS[lang] ? ` style="--lang:${LANG_COLORS[lang]}"` : '';
 
+        const RANKS = ['1ST', '2ND', '3RD'];
         function renderLog(items) {
-            document.getElementById('log').innerHTML = items.map(c => `
+            document.getElementById('log').innerHTML = items.map((c, i) => `
                 <li class="${daysAgo(c.date) < 7 ? 'is-fresh' : ''}">
                     <a href="${esc(c.url)}">
+                        <span class="log-rank">${RANKS[i] || `${i + 1}TH`}</span>
                         <span class="log-repo">${esc(c.title)}</span>
                         <span class="log-when">${ago(c.date)}</span>
                         <span class="log-msg">${esc(c.message)}</span>

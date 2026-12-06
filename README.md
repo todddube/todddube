@@ -46,7 +46,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 | **[Vibe Stats](https://github.com/todddube/vstat)**<br><sub>Browser · JavaScript · built with Claude Code</sub> | Browser extension for Chrome, Edge and Safari showing component-level status for the AI dev tools you rely on. | [v1.3.1](https://github.com/todddube/vstat/releases/tag/v1.3.1)<br><sub>committed 3 mo ago</sub> | `▁▁▁▁▁▁▁▁▁▁▁▁` |
 <!-- FEATURED:END -->
 
-## Latest commits
+## Leader board
 
 <!-- ACTIVITY:START -->
 - **NightDriverStrip** · [`ea36fbd`](https://github.com/todddube/NightDriverStrip/commit/ea36fbd8bf361acacb69276e56803ca08f7bc11b) fix: timezones.json ended in two NUL bytes, so /timezones.json wasn't valid JSON <sub>today</sub>
