@@ -14,7 +14,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 > I'm Todd Dube, an AI/ML architect in Richmond, VA. I started out writing 6502 assembly on a Commodore 64, spent years in C# and .NET, and now build GenAI platforms by day. These projects are what I build on nights and weekends.
 
 <!-- UPDATED:START -->
-<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 121 commits</sub>
+<sub>Updated Dec 6, 2026 from the GitHub API · 13 projects active in the last 30 days · WK 49: 122 commits</sub>
 <!-- UPDATED:END -->
 
 ## Most active right now
@@ -22,7 +22,7 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 <!-- TOP:START -->
 | Project | Commits (30 days) | Last 12 weeks |
 |---|---|---|
-| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 81 | `▁▁▁▂▁▁▁▂▁▁▁█` |
+| **[NightDriverStrip](https://github.com/todddube/NightDriverStrip)**<br><sub>Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.</sub> | 82 | `▁▁▁▂▁▁▁▂▁▁▁█` |
 | **[claudeMon](https://github.com/todddube/claudeMon)**<br><sub>Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.</sub> | 81 | `▁▁▁▁▁▁▁▂▂█▁▃` |
 | **[Paratroopers: Air Assault](https://github.com/todddube/paratroopers-rebuild)**<br><sub>A labour-of-love Swift rebuild of the 2010 iPhone game Paratroopers: Air Assault for modern iPhone and iPad. Progress log and showcase.</sub> | 15 | `▁▁▁▁▁▁▁▁▁▁▃█` |
 | **[RasterKick](https://github.com/todddube/RasterKick)**<br><sub>Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).</sub> | 12 | `▁▁▁▁▁▁▁▁▁▁▁█` |
@@ -49,8 +49,8 @@ macOS apps, Commodore 64 assembly, small games and tools for keeping an eye on A
 ## Latest commits
 
 <!-- ACTIVITY:START -->
+- **NightDriverStrip** · [`ea36fbd`](https://github.com/todddube/NightDriverStrip/commit/ea36fbd8bf361acacb69276e56803ca08f7bc11b) fix: timezones.json ended in two NUL bytes, so /timezones.json wasn't valid JSON <sub>today</sub>
 - **NightDriverStrip** · [`34706d1`](https://github.com/todddube/NightDriverStrip/commit/34706d16bded1bf1469e0c824b1af609ec6fda25) feat: restart-required settings, time-zone suggestions, delete effect copies <sub>today</sub>
-- **NightDriverStrip** · [`977f5b4`](https://github.com/todddube/NightDriverStrip/commit/977f5b401f0e35f594a8f266067f8c79ff431782) effects: Wave draws full horizontal waves, Stocks chart in time order, On Air GIF <sub>today</sub>
 - **RasterKick** · [`80e180d`](https://github.com/todddube/RasterKick/commit/80e180d4ce07d4019c53ae612a5ac3f4782cef4b) Docs: README status for M2, Debug step in Getting started, launch.json spec matches what shipped <sub>today</sub>
 - **RasterKick** · [`b90ddae`](https://github.com/todddube/RasterKick/commit/b90ddae7dad73a2503e8810aae015872af7bbf12) Spec: fix broken C2 table row <sub>today</sub>
 - **python** · [`723f5ec`](https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d) Slim requirements to used packages and fix Python 3.13 installs <sub>today</sub>
