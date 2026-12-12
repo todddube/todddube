@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T02:21:42+00:00",
+  "generated_at": "2026-12-12T02:11:52+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 223,
+    "commits_30d": 229,
     "built_with_claude": 13
   },
   "metrics": {
@@ -29,24 +29,30 @@
     "label": "WK 50",
     "start": "2026-12-07",
     "end": "2026-12-13",
-    "today_index": 3,
-    "score": 0,
-    "projects": 0,
-    "active_days": 0,
-    "claude_commits": 0,
-    "claude_pct": null,
-    "streak": 0,
-    "top_project": null,
+    "today_index": 4,
+    "score": 4,
+    "projects": 2,
+    "active_days": 1,
+    "claude_commits": 2,
+    "claude_pct": 50,
+    "streak": 1,
+    "top_project": {
+      "title": "claudeMon",
+      "commits": 2
+    },
     "days": [
       0,
       0,
       0,
       0,
-      0,
+      4,
       0,
       0
     ],
-    "languages": [],
+    "languages": [
+      "Python",
+      "Swift"
+    ],
     "last_week": {
       "label": "WK 49",
       "start": "2026-11-30",
@@ -111,11 +117,27 @@
       },
       {
         "start": "2026-12-07",
-        "score": 0
+        "score": 4
       }
     ]
   },
   "activity": [
+    {
+      "repo": "claudeMon",
+      "title": "claudeMon",
+      "message": "Homebrew: the 0.2.2 release",
+      "sha": "7b79b25",
+      "url": "https://github.com/todddube/claudeMon/commit/7b79b25904e6eb4986ab8e8eca7a70c8880cc387",
+      "date": "2026-12-11T21:06:41Z"
+    },
+    {
+      "repo": "ipsweep",
+      "title": "ipsweep",
+      "message": "Document live ping colours, device details and where history is kept",
+      "sha": "36b6592",
+      "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38",
+      "date": "2026-12-11T21:05:37Z"
+    },
     {
       "repo": "RasterKick",
       "title": "RasterKick",
@@ -163,22 +185,6 @@
       "sha": "7427449",
       "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0",
       "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "wthrr_windows",
-      "title": "wthrr_windows",
-      "message": "Add notify-hub workflow template",
-      "sha": "5a09064",
-      "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee",
-      "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "ipsweep",
-      "title": "ipsweep",
-      "message": "Add README screenshots and keep local tool settings out of the repo",
-      "sha": "fdeebc9",
-      "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5",
-      "date": "2026-12-05T14:49:16Z"
     }
   ],
   "top": [
@@ -204,7 +210,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 4,
+      "days_since_commit": 5,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -218,8 +224,8 @@
         0,
         0,
         0,
-        0,
-        86
+        32,
+        54
       ],
       "release": {
         "tag": "v2026.12.06.2",
@@ -252,14 +258,14 @@
       "open_issues": 0,
       "created_at": "2026-11-08T12:50:20Z",
       "last_commit": {
-        "date": "2026-12-04T20:34:45+00:00",
-        "message": "Merge pull request #10 from todddube/formula-0.2.1",
-        "sha": "00b91dd",
-        "url": "https://github.com/todddube/claudeMon/commit/00b91dd963bce54f985376ffd6739847b12e2b04"
+        "date": "2026-12-11T21:10:19+00:00",
+        "message": "Merge pull request #12 from todddube/formula-0.2.2",
+        "sha": "803df2a",
+        "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
       },
-      "days_since_commit": 6,
+      "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 70,
+      "commits_30d": 74,
       "activity": [
         0,
         0,
@@ -269,16 +275,16 @@
         0,
         0,
         11,
-        52,
-        3,
+        55,
         0,
-        15
+        15,
+        4
       ],
       "release": {
-        "tag": "v0.2.1",
-        "name": "claudeMon 0.2.1",
-        "date": "2026-12-04T20:31:09Z",
-        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.1"
+        "tag": "v0.2.2",
+        "name": "claudeMon 0.2.2",
+        "date": "2026-12-11T21:06:37Z",
+        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.2"
       },
       "built_with_claude": false
     },
@@ -313,7 +319,7 @@
         "sha": "4903ed9",
         "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02"
       },
-      "days_since_commit": 4,
+      "days_since_commit": 5,
       "status": "active",
       "commits_30d": 24,
       "activity": [
@@ -362,7 +368,7 @@
         "sha": "dcec5af",
         "url": "https://github.com/todddube/paratroopers-rebuild/commit/dcec5af54386c23a82886e811b5d4c8f24d7a7dc"
       },
-      "days_since_commit": 6,
+      "days_since_commit": 7,
       "status": "active",
       "commits_30d": 15,
       "activity": [
@@ -376,8 +382,8 @@
         0,
         0,
         0,
-        12,
-        3
+        15,
+        0
       ],
       "release": null,
       "built_with_claude": false
@@ -406,15 +412,15 @@
         "sha": "42b4001",
         "url": "https://github.com/todddube/macOSMCP/commit/42b400165c7b147e897c12a7e75ce5dd36e5e1c4"
       },
-      "days_since_commit": 15,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 8,
       "activity": [
         0,
         0,
-        0,
         5,
-        7,
+        2,
+        5,
         0,
         0,
         0,
@@ -448,7 +454,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 15,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -490,7 +496,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -532,16 +538,16 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 47,
+      "days_since_commit": 48,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         2,
         8,
-        5,
-        5,
+        8,
         2,
-        9,
+        8,
+        3,
         0,
         0,
         0,
@@ -574,7 +580,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 139,
+      "days_since_commit": 140,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -616,7 +622,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -658,15 +664,15 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 55,
+      "days_since_commit": 56,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -714,7 +720,7 @@
         "sha": "ed57d29",
         "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
       },
-      "days_since_commit": 48,
+      "days_since_commit": 49,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -722,8 +728,8 @@
         0,
         0,
         0,
-        4,
-        1,
+        5,
+        0,
         0,
         0,
         0,
@@ -762,7 +768,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -809,7 +815,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 137,
+      "days_since_commit": 138,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -856,7 +862,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 114,
+      "days_since_commit": 115,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -884,6 +890,95 @@
   ],
   "others": [
     {
+      "name": "homebrew-claudemon",
+      "title": "homebrew-claudemon",
+      "tagline": "Homebrew tap for claudeMon, a task manager for Claude Code",
+      "description": "Homebrew tap for claudeMon, a task manager for Claude Code",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/homebrew-claudemon",
+      "homepage": "https://github.com/todddube/claudeMon",
+      "language": "Ruby",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-04T18:06:18Z",
+      "last_commit": {
+        "date": "2026-12-11T21:10:30+00:00",
+        "message": "claudemon: sync from todddube/claudeMon@main",
+        "sha": "0ee8dc8",
+        "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 1,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "release": null,
+      "built_with_claude": false
+    },
+    {
+      "name": "ipsweep",
+      "title": "ipsweep",
+      "tagline": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
+      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/ipsweep",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-10-18T13:00:30Z",
+      "last_commit": {
+        "date": "2026-12-11T21:05:37+00:00",
+        "message": "Document live ping colours, device details and where history is kept",
+        "sha": "36b6592",
+        "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 7,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "release": {
+        "tag": "v0.13.0",
+        "name": "IPSweep 0.13.0",
+        "date": "2026-12-11T21:05:58Z",
+        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.13.0"
+      },
+      "built_with_claude": false
+    },
+    {
       "name": "python",
       "title": "python",
       "tagline": "",
@@ -905,7 +1000,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -913,8 +1008,8 @@
         0,
         0,
         1,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -947,7 +1042,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -973,95 +1068,6 @@
       "built_with_claude": true
     },
     {
-      "name": "ipsweep",
-      "title": "ipsweep",
-      "tagline": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/ipsweep",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-10-18T13:00:30Z",
-      "last_commit": {
-        "date": "2026-12-05T14:49:16+00:00",
-        "message": "Add README screenshots and keep local tool settings out of the repo",
-        "sha": "fdeebc9",
-        "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5"
-      },
-      "days_since_commit": 5,
-      "status": "active",
-      "commits_30d": 5,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        5,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5
-      ],
-      "release": {
-        "tag": "v0.11.0",
-        "name": "IPSweep 0.11.0",
-        "date": "2026-12-05T19:19:13Z",
-        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.11.0"
-      },
-      "built_with_claude": false
-    },
-    {
-      "name": "homebrew-claudemon",
-      "title": "homebrew-claudemon",
-      "tagline": "Homebrew tap for claudeMon, a task manager for Claude Code",
-      "description": "Homebrew tap for claudeMon, a task manager for Claude Code",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/homebrew-claudemon",
-      "homepage": "https://github.com/todddube/claudeMon",
-      "language": "Ruby",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-04T18:06:18Z",
-      "last_commit": {
-        "date": "2026-12-04T20:34:53+00:00",
-        "message": "claudemon: sync from todddube/claudeMon@main",
-        "sha": "2791300",
-        "url": "https://github.com/todddube/homebrew-claudemon/commit/2791300f172e9444e210b40129eec341058746fb"
-      },
-      "days_since_commit": 6,
-      "status": "active",
-      "commits_30d": 1,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "release": null,
-      "built_with_claude": false
-    },
-    {
       "name": "audio_spec",
       "title": "audio_spec",
       "tagline": "Audio Spectrum Analyzer",
@@ -1083,7 +1089,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 390,
+      "days_since_commit": 391,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1125,7 +1131,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 431,
+      "days_since_commit": 432,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1167,7 +1173,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 529,
+      "days_since_commit": 530,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1209,7 +1215,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 663,
+      "days_since_commit": 664,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1251,7 +1257,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 949,
+      "days_since_commit": 950,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
