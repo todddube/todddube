@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T19:18:21+00:00",
+  "generated_at": "2026-12-17T15:38:38+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 197,
+    "commits_30d": 189,
     "built_with_claude": 13
   },
   "metrics": {
@@ -29,7 +29,7 @@
     "label": "WK 51",
     "start": "2026-12-14",
     "end": "2026-12-20",
-    "today_index": 2,
+    "today_index": 3,
     "score": 0,
     "projects": 0,
     "active_days": 0,
@@ -204,7 +204,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 10,
+      "days_since_commit": 11,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -228,59 +228,6 @@
         "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06.2"
       },
       "built_with_claude": true
-    },
-    {
-      "name": "claudeMon",
-      "title": "claudeMon",
-      "tagline": "Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.",
-      "description": "A btop-style terminal task manager for Claude Code: token burn, limits forecast, subagents, prompt cache. Python stdlib only.",
-      "platform": "Terminal",
-      "why": "A btop-style task manager for Claude Code: watch token burn, forecast limits, and see subagents and prompt-cache hits live in the terminal.",
-      "image": null,
-      "url": "https://github.com/todddube/claudeMon",
-      "homepage": null,
-      "language": "Python",
-      "topics": [
-        "claude-code",
-        "monitoring",
-        "python",
-        "terminal",
-        "tui"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-11-08T12:50:20Z",
-      "last_commit": {
-        "date": "2026-12-11T21:10:19+00:00",
-        "message": "Merge pull request #12 from todddube/formula-0.2.2",
-        "sha": "803df2a",
-        "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
-      },
-      "days_since_commit": 4,
-      "status": "active",
-      "commits_30d": 30,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        11,
-        52,
-        3,
-        0,
-        15,
-        4
-      ],
-      "release": {
-        "tag": "v0.2.2",
-        "name": "claudeMon 0.2.2",
-        "date": "2026-12-11T21:06:37Z",
-        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.2"
-      },
-      "built_with_claude": false
     },
     {
       "name": "RasterKick",
@@ -381,6 +328,59 @@
       ],
       "release": null,
       "built_with_claude": false
+    },
+    {
+      "name": "claudeMon",
+      "title": "claudeMon",
+      "tagline": "Terminal task manager for Claude Code: token burn, limits forecast, subagents and prompt cache. Python stdlib only.",
+      "description": "A btop-style terminal task manager for Claude Code: token burn, limits forecast, subagents, prompt cache. Python stdlib only.",
+      "platform": "Terminal",
+      "why": "A btop-style task manager for Claude Code: watch token burn, forecast limits, and see subagents and prompt-cache hits live in the terminal.",
+      "image": null,
+      "url": "https://github.com/todddube/claudeMon",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "claude-code",
+        "monitoring",
+        "python",
+        "terminal",
+        "tui"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-11-08T12:50:20Z",
+      "last_commit": {
+        "date": "2026-12-11T21:10:19+00:00",
+        "message": "Merge pull request #12 from todddube/formula-0.2.2",
+        "sha": "803df2a",
+        "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
+      },
+      "days_since_commit": 5,
+      "status": "active",
+      "commits_30d": 22,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        52,
+        3,
+        0,
+        15,
+        4
+      ],
+      "release": {
+        "tag": "v0.2.2",
+        "name": "claudeMon 0.2.2",
+        "date": "2026-12-11T21:06:37Z",
+        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.2"
+      },
+      "built_with_claude": false
     }
   ],
   "featured": [
@@ -406,7 +406,7 @@
         "sha": "144730b",
         "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274"
       },
-      "days_since_commit": 2,
+      "days_since_commit": 3,
       "status": "active",
       "commits_30d": 13,
       "activity": [
@@ -448,7 +448,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 21,
+      "days_since_commit": 22,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -502,8 +502,8 @@
         0,
         0,
         0,
-        0,
         6,
+        0,
         1,
         0
       ],
@@ -532,7 +532,7 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 53,
+      "days_since_commit": 54,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -574,7 +574,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 145,
+      "days_since_commit": 146,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -714,7 +714,7 @@
         "sha": "ed57d29",
         "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
       },
-      "days_since_commit": 54,
+      "days_since_commit": 55,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -856,7 +856,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 119,
+      "days_since_commit": 120,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -905,7 +905,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 4,
+      "days_since_commit": 5,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -947,7 +947,7 @@
         "sha": "36b6592",
         "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
       },
-      "days_since_commit": 4,
+      "days_since_commit": 5,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -994,7 +994,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 10,
+      "days_since_commit": 11,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -1083,7 +1083,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 396,
+      "days_since_commit": 397,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1125,7 +1125,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 437,
+      "days_since_commit": 438,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1251,7 +1251,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 954,
+      "days_since_commit": 955,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
