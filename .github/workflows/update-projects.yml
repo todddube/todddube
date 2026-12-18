@@ -18,8 +18,8 @@ on:
     branches: [main]
     paths:
       - key-projects.json
-      - .github/scripts/update_projects.py
-      - .github/scripts/profile_cards.py
+      - .github/scripts/**
+      - .github/workflows/update-projects.yml
       - assets/profile/fonts/**
       - versions.json  # a release updates the SITE vX.Y.Z on the profile card
 
@@ -43,6 +43,11 @@ jobs:
 
       - run: pip install requests
 
+      - name: Scripts compile and tests pass (a broken script never reaches the live site)
+        run: |
+          python3 -m py_compile .github/scripts/*.py
+          python3 -m unittest discover -s .github/scripts/tests
+
       - name: Validate key-projects.json
         run: python3 .github/scripts/validate_config.py
 
@@ -61,5 +66,7 @@ jobs:
             echo "No changes"
           else
             git commit -m "🤖 Update project data"
+            # A hand push may have landed while this ran: rebase onto it rather than fail
+            git pull --rebase origin main
             git push
           fi

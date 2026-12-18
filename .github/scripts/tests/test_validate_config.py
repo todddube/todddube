@@ -49,6 +49,10 @@ class OfflineChecks(unittest.TestCase):
             "no featured": lambda c: c.update(featured=[]),
             "bad owner": lambda c: c.update(owner=""),
             "weeks out of range": lambda c: c.update(activity_weeks=1),
+            "more pins than tiles": lambda c: c.update(top_count=1, pinned=["a", "b"]),
+            "pinned and site_pinned overlap": lambda c: c.update(pinned=["a"], site_pinned=["a"]),
+            "pinned twice": lambda c: c.update(pinned=["a", "a"]),
+            "pinned not a list": lambda c: c.update(pinned="a"),
             "exclude not a list": lambda c: c.update(exclude="vstat"),
         }
         for name, fn in cases.items():

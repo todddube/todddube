@@ -8,6 +8,7 @@ animated ones, so update_projects.py writes these cards every day from projects.
     stats    the STARS / FOLLOWERS / FORKS marquee
     hero     the headline with its blinking cursor
     score    the weekly HI-SCORE board
+    ticker   scrolling "now playing" strip of the newest commits (animated)
     h-*      pixel section headings
 
 Each card comes in a dark and a light version (assets/profile/<name>-dark.svg / -light.svg),
@@ -27,15 +28,15 @@ FONTS = ROOT / "assets" / "profile" / "fonts"
 W = 880
 
 THEMES = {
-    "dark": dict(bg="#1D1846", surface="#262059", ink="#E6E3FA", soft="#ABA4DA", faint="#7C74B4",
-                 rule="#3A3378", accent="#A79CF5", fresh="#D9E38A", idle="#3A3378", shadow="#110D2E"),
-    "light": dict(bg="#EEEFFA", surface="#FFFFFF", ink="#1F1A4D", soft="#4B4583", faint="#7B76A8",
-                  rule="#D6D4EE", accent="#4C3FB8", fresh="#6E7A12", idle="#DCDAF0", shadow="#C9C4EE"),
+    "dark": dict(bg="#352879", surface="#2C2166", ink="#E4DFFF", soft="#B3A9F0", faint="#8A80D6",
+                 rule="#4D3FA6", accent="#70A4B2", fresh="#B8C76F", idle="#4D3FA6", shadow="#1F1650"),
+    "light": dict(bg="#D4CFF7", surface="#EDEBFC", ink="#352879", soft="#4A3C9E", faint="#5B4DA8",
+                  rule="#A9A0E0", accent="#4A3C9E", fresh="#3F7030", idle="#BDB6EE", shadow="#A59DE0"),
 }
 
 HEADINGS = {
-    "leader-board": ("LEADER BOARD", "Each project's newest commit."),
-    "most-active": ("Most active", "Committed to most in the last 30 days."),
+    "leader-board": ("LEADER BOARD", "Newest commit in each pinned project."),
+    "most-active": ("Pinned", "My main projects, always up top."),
     "high-score": ("High score", "1 point per commit, Mon-Sun."),
     "more-projects": ("More projects", "Bars: commits per week, last 12 weeks."),
     "everything-else": ("Everything else", "Older experiments and starting points."),
@@ -174,15 +175,83 @@ def card_stats(m, t):
     return svg(ph + 54, t, "".join(body))
 
 
+def _stars(t, n=26, w=W, h=110, seed=7):
+    """Twinkling pixel stars: a fixed pseudo-random sprinkle, three twinkle phases."""
+    out, x = [], seed
+    for i in range(n):
+        x = (x * 1103515245 + 12345) % 2147483648
+        sx = x % w
+        x = (x * 1103515245 + 12345) % 2147483648
+        sy = x % h
+        size = 2 if i % 3 else 4
+        out.append(f'<rect class="tw{i % 3}" x="{sx}" y="{sy}" width="{size}" height="{size}" fill="{t["accent"] if i % 4 == 0 else t["faint"]}"/>')
+    return "".join(out)
+
+
+def _boing(t, cx, base, r=22):
+    """The Amiga Boing ball: checkered red and white, rolling while it bounces, with a shadow."""
+    band = r / 2
+    stripes = "".join(
+        f'<rect x="{-r * 2 + i * band * 2:.1f}" y="{-r}" width="{band:.1f}" height="{r * 2}" fill="#E8F0FF"/>'
+        for i in range(0, 6)
+    )
+    return (
+        f'<defs><clipPath id="ball"><circle r="{r}"/></clipPath></defs>'
+        f'<g class="travel" transform="translate({cx} 0)">'
+        f'<ellipse class="shade" cx="0" cy="{base + 4}" rx="{r}" ry="4" fill="{t["shadow"]}"/>'
+        f'<g class="bounce"><g transform="translate(0 {base - r})"><g clip-path="url(#ball)">'
+        f'<circle r="{r}" fill="#E0212B"/><g class="roll">{stripes}</g></g></g></g></g>'
+    )
+
+
 def card_hero(t):
-    css = "@keyframes blink{50%{opacity:0}}.blink{animation:blink 1.1s steps(1) infinite}"
+    css = (
+        "@keyframes blink{50%{opacity:0}}.blink{animation:blink 1.1s steps(1) infinite}"
+        "@keyframes tw{0%,100%{opacity:1}50%{opacity:.15}}"
+        ".tw0{animation:tw 2.4s steps(2) infinite}.tw1{animation:tw 3.1s steps(2) .8s infinite}.tw2{animation:tw 1.7s steps(2) .3s infinite}"
+        "@keyframes bounce{0%,100%{transform:translateY(0);animation-timing-function:cubic-bezier(.3,0,.8,.5)}"
+        "50%{transform:translateY(-52px);animation-timing-function:cubic-bezier(.2,.5,.7,1)}}"
+        ".bounce{animation:bounce 1s infinite}"
+        "@keyframes roll{to{transform:translateX(22px)}}.roll{animation:roll .9s linear infinite}"
+        "@keyframes travel{0%,100%{transform:translateX(560px)}50%{transform:translateX(820px)}}"
+        ".travel{animation:travel 6s ease-in-out infinite}"
+        "@keyframes shade{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.6);opacity:.5}}"
+        ".shade{animation:shade 1s infinite;transform-box:fill-box;transform-origin:center}"
+    )
     size = 32
     body = [
+        _stars(t),
         text(0, 44, "Things I'm building,", size, t["ink"], "p"),
         text(0, 44 + size * 1.35, "in the open.", size, t["ink"], "p"),
         f'<rect class="blink" x="{12 * size + 3}" y="{44 + size * 1.35 - size * .78:.1f}" width="{size * .5:.0f}" height="{size * .78:.1f}" fill="{t["accent"]}"/>',
+        _boing(t, 0, 100),
     ]
     return svg(110, t, "".join(body), css)
+
+
+def _ascii(s, n):
+    s = s.encode("ascii", "ignore").decode().strip()
+    return s if len(s) <= n else s[: n - 3].rstrip() + "..."
+
+
+def card_ticker(feed, t):
+    """A scrolling "now playing" strip: each project's newest commit, looping."""
+    size, adv = 20, 20 * 0.4
+    items = [f"{_ascii(c['title'], 24)}: {_ascii(c['message'], 56)}" for c in feed] or ["Nothing committed lately"]
+    line = "   //   ".join(items) + "   //   "
+    span = len(line) * adv
+    reps = int(W // span) + 2
+    body = [
+        panel(0, 4, W - 8, 32, t, 4),
+        f'<clipPath id="tk"><rect x="150" y="4" width="{W - 8 - 150}" height="32"/></clipPath>',
+        text(14, 27, "NOW PLAYING", 10, t["fresh"], "p"),
+        f'<g clip-path="url(#tk)"><g class="tick">'
+        + "".join(text(160 + i * span, 27, line, size, t["soft"], extra=' xml:space="preserve"') for i in range(reps))
+        + "</g></g>",
+    ]
+    css = (f"@keyframes tick{{to{{transform:translateX(-{span:.0f}px)}}}}"
+           f".tick{{animation:tick {max(20, len(line) * 0.28):.0f}s linear infinite}}")
+    return svg(44, t, "".join(body), css)
 
 
 def card_score(w, t):
@@ -230,6 +299,7 @@ def build_cards(data, version=None):
     for name, t in THEMES.items():
         out[f"top-{name}.svg"] = card_top(data, t, version)
         out[f"hero-{name}.svg"] = card_hero(t)
+        out[f"ticker-{name}.svg"] = card_ticker(data.get("activity", []), t)
         if data.get("metrics"):
             out[f"stats-{name}.svg"] = card_stats(data["metrics"], t)
         if data.get("week"):

@@ -26,6 +26,16 @@ class PickTop(unittest.TestCase):
         self.assertEqual(up.pick_top([proj("a", 3)], 0), [])
 
 
+class PinnedBoard(unittest.TestCase):
+    def test_one_row_per_pinned_project_newest_first_and_ignores_unpinned(self):
+        def p(name, date, pinned=True, sha="abc1234"):
+            return {"name": name, "title": name.upper(), "url": "u", "pinned": pinned,
+                    "last_commit": {"date": date, "message": "m", "sha": sha, "url": "c"}}
+        top = [p("a", "2026-12-01T00:00:00+00:00"), p("b", "2026-12-05T00:00:00+00:00"),
+               p("x", "2026-12-09T00:00:00+00:00", pinned=False), p("n", "2026-12-07T00:00:00+00:00", sha=None)]
+        self.assertEqual([r["repo"] for r in up.pinned_board(top)], ["b", "a"])
+
+
 class LeaderBoard(unittest.TestCase):
     def test_one_row_per_project_newest_first(self):
         feed = [{"repo": r, "date": d} for r, d in [

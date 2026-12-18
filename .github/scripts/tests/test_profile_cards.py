@@ -58,3 +58,25 @@ class Cards(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Animated(unittest.TestCase):
+    def test_ticker_is_ascii_looping_and_respects_reduced_motion(self):
+        import profile_cards as pc
+        feed = [{"title": "Wlprz", "message": "Fix café ✨ bug"}, {"title": "claudeMon", "message": "x" * 200}]
+        out = pc.card_ticker(feed, pc.THEMES["dark"])
+        self.assertIn("NOW PLAYING", out)
+        self.assertIn("@keyframes tick", out)
+        self.assertIn("prefers-reduced-motion", out)
+        self.assertNotIn("✨", out)
+        self.assertIn("...", out)
+
+    def test_ticker_survives_an_empty_feed(self):
+        import profile_cards as pc
+        self.assertIn("Nothing committed lately", pc.card_ticker([], pc.THEMES["light"]))
+
+    def test_hero_has_stars_and_ball(self):
+        import profile_cards as pc
+        out = pc.card_hero(pc.THEMES["dark"])
+        self.assertIn("class=\"tw0\"", out)
+        self.assertIn("class=\"bounce\"", out)

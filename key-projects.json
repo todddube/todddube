@@ -4,6 +4,14 @@
   "_comment": "Curation for projects.json, the README, and www.thedubes.com. The most active repos (top_count of them, by commits in the last 30 days) become highlight tiles at the top; other featured repos follow, in this order; every other public, non-fork repo is listed automatically under 'Everything else'. Taglines and images are optional - the repo description is used when tagline is missing.",
   "featured": [
     {
+      "repo": "NightDriverStrip",
+      "title": "Mesmerizer (NightDriverStrip)",
+      "why": "Firmware and a web control panel for my 64x32 ESP32 LED matrix: 62 light shows, audio-reactive effects, settings that survive updates and calm over-the-air flashing.",
+      "tagline": "Firmware and web UI for a 64x32 RGB LED matrix on an ESP32: 62 effects, a phone-friendly control panel, crash-safe settings. Built on Dave Plummer's NightDriverStrip.",
+      "platform": "ESP32 · LED matrix",
+      "image": "assets/ui-dark.png"
+    },
+    {
       "repo": "claudeMon",
       "title": "claudeMon",
       "why": "A btop-style task manager for Claude Code: watch token burn, forecast limits, and see subagents and prompt-cache hits live in the terminal.",
@@ -97,7 +105,9 @@
     }
   ],
   "include_forks": [],
-  "top_count": 4,
+  "top_count": 6,
+  "site_pinned": ["NightDriverStrip"],
+  "pinned": ["claudeMon", "macOSMCP", "paratroopers-rebuild", "retrosvr", "Wlprz"],
   "exclude": [
     "todddube",
     "agentic_demo",

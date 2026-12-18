@@ -12,8 +12,8 @@
     <meta property="og:site_name" content="Todd Dube">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://www.thedubes.com/">
-    <meta name="theme-color" content="#1D1846" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#EEEFFA" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#6C5EB5" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#352879" media="(prefers-color-scheme: light)">
     <script>
         // Follow the system light/dark setting unless the visitor picked one with the toggle
         (function () {
@@ -31,59 +31,65 @@
         /* C64-inspired palette: deep VIC-II blue, its light-blue ink, and yellow for fresh activity */
         :root,
         :root[data-theme="dark"] {
-            --bg: #1D1846;
-            --surface: #262059;
-            --surface-2: #2F2869;
-            --ink: #E6E3FA;
-            --ink-soft: #ABA4DA;
-            --ink-faint: #7C74B4;
-            --rule: #3A3378;
-            --accent: #A79CF5;
-            --fresh: #D9E38A;
-            --bar-idle: #3A3378;
-            --tile: #352C8A;
-            --shadow: #110D2E;
+            --bg: #352879;
+            --surface: #2C2166;
+            --surface-2: #3B2E8C;
+            --ink: #E4DFFF;
+            --ink-soft: #B3A9F0;
+            --ink-faint: #8A80D6;
+            --rule: #4D3FA6;
+            --accent: #70A4B2;
+            --fresh: #B8C76F;
+            --bar-idle: #4D3FA6;
+            --tile: #43359A;
+            --shadow: #1F1650;
+            --border: #6C5EB5;
             --scan: 0.12;
             color-scheme: dark;
         }
         :root[data-theme="light"] {
-            --bg: #EEEFFA;
-            --surface: #FFFFFF;
-            --surface-2: #F5F5FD;
-            --ink: #1F1A4D;
-            --ink-soft: #4B4583;
-            --ink-faint: #7B76A8;
-            --rule: #D6D4EE;
-            --accent: #4C3FB8;
-            --fresh: #6E7A12;
-            --bar-idle: #DCDAF0;
-            --tile: #DCD8FA;
-            --shadow: #C9C4EE;
+            --bg: #D4CFF7;
+            --surface: #EDEBFC;
+            --surface-2: #E1DEF9;
+            --ink: #352879;
+            --ink-soft: #4A3C9E;
+            --ink-faint: #5B4DA8;
+            --rule: #A9A0E0;
+            --accent: #4A3C9E;
+            --fresh: #3F7030;
+            --bar-idle: #BDB6EE;
+            --tile: #C3BDF3;
+            --shadow: #A59DE0;
+            --border: #352879;
             --scan: 0;
             color-scheme: light;
         }
         /* No-JS fallback: same light tokens when the system prefers light */
         @media (prefers-color-scheme: light) {
             :root:not([data-theme]) {
-                --bg: #EEEFFA;
-                --surface: #FFFFFF;
-                --surface-2: #F5F5FD;
-                --ink: #1F1A4D;
-                --ink-soft: #4B4583;
-                --ink-faint: #7B76A8;
-                --rule: #D6D4EE;
-                --accent: #4C3FB8;
-                --fresh: #6E7A12;
-                --bar-idle: #DCDAF0;
-                --tile: #DCD8FA;
-                --shadow: #C9C4EE;
-            --scan: 0;
+                --bg: #D4CFF7;
+                --surface: #EDEBFC;
+                --surface-2: #E1DEF9;
+                --ink: #352879;
+                --ink-soft: #4A3C9E;
+                --ink-faint: #5B4DA8;
+                --rule: #A9A0E0;
+                --accent: #4A3C9E;
+                --fresh: #3F7030;
+                --bar-idle: #BDB6EE;
+                --tile: #C3BDF3;
+                --shadow: #A59DE0;
+                --border: #352879;
+                --scan: 0;
                 color-scheme: light;
             }
         }
 
         *, *::before, *::after { box-sizing: border-box; }
-        html { -webkit-text-size-adjust: 100%; }
+        /* The C64 border: a light-blue frame around the blue screen (dark blue around light paper in light mode) */
+        html { -webkit-text-size-adjust: 100%; background: var(--border); padding: 10px; }
+        @media (min-width: 720px) { html { padding: 18px; } }
+        body { min-height: calc(100vh - 20px); }
         body {
             margin: 0;
             background: var(--bg);
@@ -335,9 +341,65 @@
         .marquee-note a { color: var(--ink-soft); }
 
         /* Most active: the busiest projects of the last 30 days as compact tiles */
+
+        /* Retro motion: everything below only runs when the visitor hasn't asked for reduced motion */
+        .boot { font-family: var(--font-pixel); font-size: 10px; line-height: 1.9; color: var(--accent); margin: 0 0 16px; text-transform: uppercase; }
+        .boot .cursor { width: 10px; height: 10px; margin-left: 6px; vertical-align: -1px; background: var(--ink); }
+        .ticker { display: flex; align-items: center; gap: 14px; background: var(--surface); box-shadow: 4px 4px 0 var(--shadow); padding: 8px 14px; margin: 0 0 20px; overflow: hidden; }
+        .ticker[hidden] { display: none; }
+        .ticker-lbl { font-family: var(--font-pixel, 'Press Start 2P', monospace); font-size: 10px; color: var(--fresh); white-space: nowrap; }
+        .ticker-win { overflow: hidden; flex: 1; font-size: 19px; color: var(--ink-soft); white-space: nowrap; }
+        .ticker-run { display: inline-block; white-space: nowrap; }
+        .tile .tile-rank span:first-child { color: var(--fresh); }
+        @media (prefers-reduced-motion: no-preference) {
+            /* twinkling pixel stars behind the page (dark mode only; the theme colors stay readable) */
+            :root[data-theme="dark"] body::before {
+                content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+                background-image:
+                    radial-gradient(2px 2px at 8% 12%, var(--accent) 50%, transparent 51%),
+                    radial-gradient(2px 2px at 27% 38%, var(--ink-faint) 50%, transparent 51%),
+                    radial-gradient(3px 3px at 46% 7%, var(--accent) 50%, transparent 51%),
+                    radial-gradient(2px 2px at 63% 29%, var(--ink-faint) 50%, transparent 51%),
+                    radial-gradient(2px 2px at 81% 15%, var(--accent) 50%, transparent 51%),
+                    radial-gradient(3px 3px at 92% 44%, var(--ink-faint) 50%, transparent 51%),
+                    radial-gradient(2px 2px at 14% 71%, var(--ink-faint) 50%, transparent 51%),
+                    radial-gradient(2px 2px at 71% 83%, var(--accent) 50%, transparent 51%);
+                animation: twinkle 3.2s steps(2) infinite;
+            }
+            @keyframes twinkle { 50% { opacity: .25; } }
+            /* sections power on one after another, in chunky steps */
+            .section, .log, .hero > div { animation: boot .5s steps(6) both; }
+            .section:nth-of-type(2) { animation-delay: .1s; } .section:nth-of-type(3) { animation-delay: .2s; }
+            .section:nth-of-type(4) { animation-delay: .3s; }
+            @keyframes boot { from { opacity: 0; transform: translateY(10px); } }
+            /* leader board rows drop in like a score table filling up */
+            .log li { animation: row .4s steps(4) both; }
+            .log li:nth-child(2) { animation-delay: .08s; } .log li:nth-child(3) { animation-delay: .16s; }
+            .log li:nth-child(4) { animation-delay: .24s; } .log li:nth-child(5) { animation-delay: .32s; }
+            @keyframes row { from { opacity: 0; transform: translateX(-16px); } }
+            /* tiles hop up on hover, shadow stays hard-edged */
+            .tile { transition: transform .12s steps(2), box-shadow .12s steps(2); }
+            .tile:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--shadow); }
+            .tile:hover .tile-rank span:first-child { animation: blink .6s steps(1) infinite; }
+            /* the now-playing strip scrolls like a marquee */
+            .ticker-run { animation: scroll var(--dur, 40s) linear infinite; }
+            .ticker:hover .ticker-run { animation-play-state: paused; }
+            @keyframes scroll { to { transform: translateX(-50%); } }
+        }
+        @media (prefers-reduced-motion: reduce) { .ticker-win { overflow-x: auto; } }
+        .how-lede { font-size: 24px; color: var(--ink-soft); max-width: 44em; margin: 20px 0 24px; }
+        .how-lede strong { color: var(--fresh); font-weight: 400; }
+        .how-grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
+        @media (min-width: 800px) { .how-grid { grid-template-columns: repeat(3, 1fr); } }
+        .how-card { background: var(--surface); box-shadow: 6px 6px 0 var(--shadow); padding: 16px 18px 18px; border-top: 4px solid var(--accent); }
+        .how-card h3 { font-size: 13px; line-height: 1.6; margin: 0 0 10px; color: var(--ink); }
+        .how-card p { margin: 0; font-size: 20px; color: var(--ink-soft); }
+        .how-card a { color: var(--ink); }
+        .how-note { margin: 24px 0 0; font-size: 21px; color: var(--ink-faint); max-width: 44em; }
+        .how-note::before { content: "> "; color: var(--accent); }
         .tile-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 24px; }
         @media (min-width: 640px) { .tile-grid { grid-template-columns: 1fr 1fr; } }
-        @media (min-width: 1000px) { .tile-grid { grid-template-columns: repeat(4, 1fr); gap: 24px; } }
+        @media (min-width: 1000px) { .tile-grid { grid-template-columns: repeat(var(--cols, 5), 1fr); gap: 16px; } }
         .tile { display: flex; flex-direction: column; gap: 12px; background: var(--surface); padding: 12px 12px 16px; box-shadow: 6px 6px 0 var(--shadow); }
         .tile .media { box-shadow: none; aspect-ratio: 16 / 9; }
         .tile .media-tile { padding: 10px 12px; }
@@ -426,8 +488,9 @@
         <nav class="top" aria-label="Site">
             <a class="top-name" href="https://github.com/todddube">todddube <span>/ projects</span></a>
             <div class="top-links">
-                <a class="section-link" href="#top-section">Most active</a>
+                <a class="section-link" href="#top-section">Pinned</a>
                 <a class="section-link" href="#score-section">High score</a>
+                <a class="section-link" href="#how">How I build</a>
                 <a class="section-link" href="#building">More projects</a>
                 <a class="section-link" href="#more">Everything else</a>
                 <a href="https://github.com/todddube">GitHub</a>
@@ -445,6 +508,10 @@
             </details>
         </div>
 
+        <div class="boot" aria-hidden="true"><div>**** TODD DUBE PROJECTS V2 ****</div><div>64K RAM SYSTEM &nbsp;38911 BASIC BYTES FREE</div><div>READY.<span class="cursor"></span></div></div>
+
+        <div class="ticker" id="ticker" aria-hidden="true" hidden><span class="ticker-lbl">NOW PLAYING</span><div class="ticker-win"><div class="ticker-run" id="ticker-run"></div></div></div>
+
         <div class="pac-lane" aria-hidden="true"><canvas id="pac"></canvas></div>
 
         <section aria-label="GitHub stats" id="marquee-section" hidden>
@@ -460,7 +527,7 @@
                     Everything here is open source, and most of it is pair-programmed with
                     <a href="https://claude.com/claude-code">Claude Code</a>.
                 </p>
-                <p class="hero-about">I&rsquo;m Todd Dube, an AI/ML architect in Richmond, VA. I started out writing 6502 assembly on a Commodore 64, spent years in C# and .NET, and now build GenAI platforms by day. These projects are what I build on nights and weekends.</p>
+                <p class="hero-about">I&rsquo;m Todd Dube, an AI/ML architect at CarMax in Richmond, VA. These are my nights-and-weekends projects, still written the way I started: for the fun of it, on a C64.</p>
                 <p class="hero-totals" id="totals">Pulled from GitHub every morning.</p>
             </div>
             <section class="log" aria-labelledby="log-title">
@@ -475,8 +542,8 @@
         <main>
             <section class="section" id="top-section" aria-labelledby="top-title" hidden>
                 <div class="section-head">
-                    <h2 id="top-title">Most active</h2>
-                    <p class="section-note">What I&rsquo;ve been committing to most in the last 30 days.</p>
+                    <h2 id="top-title">Pinned</h2>
+                    <p class="section-note">My main projects, always up top.</p>
                 </div>
                 <div class="tile-grid" id="top"></div>
             </section>
@@ -487,6 +554,20 @@
                     <p class="section-note" id="score-note"></p>
                 </div>
                 <div class="score" id="score"></div>
+            </section>
+
+            <section class="section" id="how" aria-labelledby="how-title">
+                <div class="section-head">
+                    <h2 id="how-title">How I build</h2>
+                    <p class="section-note">Claude Code, agents and a lot of review.</p>
+                </div>
+                <p class="how-lede">I treat AI as a fast, tireless pair programmer and keep the judgment for myself. <strong id="how-count">Most of these projects</strong> are built with Claude Code: I set the direction, it drafts, I read every diff, and tests and CI decide what ships. The typing got cheap. Taste, specs and knowing when to say no did not.</p>
+                <div class="how-grid">
+                    <article class="how-card"><h3>Pair, don&rsquo;t autopilot</h3><p>Small steps, clear specs, constant review. Claude writes the first draft; I own the design and the last word.</p></article>
+                    <article class="how-card"><h3>Agents with guardrails</h3><p>Review subagents, test suites and CI gate every change, so I can hand off more work and still trust what lands.</p></article>
+                    <article class="how-card"><h3>Tools for the loop</h3><p>I build what I wish I had: <a href="https://github.com/todddube/claudeMon">claudeMon</a> to watch token burn, <a href="https://github.com/todddube/macOSMCP">MacBridge</a> to give Claude my Calendar, <a href="https://github.com/todddube/c64-agent-kit">C64 Agent Kit</a> to teach agents 6502.</p></article>
+                </div>
+                <p class="how-note">Agentic thought of the day: the best prompt is a good spec, the best agent is one you can audit, and the best retro computer still boots in two seconds.</p>
             </section>
 
             <section class="section" id="building" aria-labelledby="building-title" hidden>
@@ -606,11 +687,21 @@
                 <p class="activity-cap">${cap}</p>`;
         }
 
+        function renderTicker(items) {
+            if (!items || !items.length) return;
+            const line = items.map(c => `${esc(c.title)}: ${esc(c.message)}`).join('  //  ') + '  //  ';
+            const run = document.getElementById('ticker-run');
+            run.innerHTML = `<span>${line}</span><span>${line}</span>`;
+            run.style.setProperty('--dur', Math.max(25, line.length * 0.3) + 's');
+            document.getElementById('ticker').hidden = false;
+        }
+
         function renderTop(projects) {
+            document.getElementById('top').style.setProperty('--cols', projects.length === 6 ? 3 : Math.min(projects.length, 5) || 1);
             document.getElementById('top').innerHTML = projects.map((p, i) => `
                 <article class="tile">
                     <a class="media" href="${esc(p.url)}" tabindex="-1" aria-hidden="true">${mediaHtml(p)}</a>
-                    <div class="tile-rank"><span>#${i + 1}</span><span class="count"><b>${p.commits_30d}</b> commit${p.commits_30d === 1 ? '' : 's'} / 30d</span></div>
+                    <div class="tile-rank"><span>PIN ${i + 1}</span><span class="count"><b>${p.commits_30d}</b> commit${p.commits_30d === 1 ? '' : 's'} / 30d</span></div>
                     <div>
                         <h3><a href="${esc(p.url)}">${esc(p.title)}</a></h3>
                         <p class="why">${esc(p.why || p.tagline)}</p>
@@ -863,12 +954,14 @@
             .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(data => {
                 const t = data.totals;
+                document.getElementById('how-count').textContent = `${t.built_with_claude} of my ${t.projects} public projects`;
                 document.getElementById('totals').innerHTML =
                     `<strong>${t.projects} public projects</strong>, ${t.active} with commits this month and ${t.built_with_claude} built with Claude Code. Pulled from GitHub every morning.`;
                 document.getElementById('log-updated').textContent = `as of ${new Date(data.generated_at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`;
                 document.getElementById('generated').textContent = `Data updated ${new Date(data.generated_at).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
                 if (data.metrics) renderMarquee(data.metrics, data.owner);
                 renderLog(data.activity);
+                renderTicker(data.activity);
                 const top = data.top || [];
                 const rest = data.featured;
                 renderTop(top);

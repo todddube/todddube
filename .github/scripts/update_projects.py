@@ -428,12 +428,27 @@ def md_escape(s):
     return (s or "").replace("|", "\\|")
 
 
-def pick_top(projects, count):
-    """The `count` busiest projects by commits in the last 30 days, ties to the most recent commit.
-    Projects with no commits in that window never qualify, so a quiet month shows fewer tiles."""
-    busy = [p for p in projects if p["commits_30d"] > 0]
+def pick_top(projects, count, pinned=()):
+    """The highlight tiles: `pinned` repos first, always, in the order listed (even in a quiet month),
+    then the busiest projects by commits in the last 30 days, ties to the most recent commit, up to
+    `count` tiles in all. Unpinned projects with no commits in that window never qualify."""
+    by_name = {p["name"]: p for p in projects}
+    top = [by_name[n] for n in dict.fromkeys(pinned) if n in by_name][:count]
+    taken = {p["name"] for p in top}
+    busy = [p for p in projects if p["commits_30d"] > 0 and p["name"] not in taken]
     busy.sort(key=lambda p: (p["commits_30d"], p["last_commit"]["date"]), reverse=True)
-    return busy[:count]
+    return top + busy[: max(0, count - len(top))]
+
+
+def pinned_board(top):
+    """The leader board when repos are pinned: exactly one row per pinned project (its newest commit,
+    even in a quiet month), newest first. Projects with no commit on record are skipped."""
+    rows = [
+        {"repo": p["name"], "title": p["title"], "message": p["last_commit"]["message"] or "",
+         "sha": p["last_commit"]["sha"], "url": p["last_commit"]["url"] or p["url"], "date": p["last_commit"]["date"]}
+        for p in top if p.get("pinned") and p["last_commit"]["sha"]
+    ]
+    return sorted(rows, key=lambda c: c["date"], reverse=True)
 
 
 def leader_board(feed, limit):
@@ -587,14 +602,22 @@ def main():
             # Renamed, made private, archived or a fork: surfaces as an annotation on the Actions run
             print(f"::warning::Featured repo '{f['repo']}' in key-projects.json was not found among public repos")
     # The most active projects (commits in the last 30 days) become highlight tiles at the top
-    top = pick_top(projects, cfg.get("top_count", 4))
+    pinned = cfg.get("pinned", [])
+    site_pinned = cfg.get("site_pinned", [])  # pinned on the website only; the profile README skips them
+    for n in pinned + site_pinned:
+        if n not in by_name:
+            print(f"::warning::Pinned repo '{n}' in key-projects.json was not found among public repos")
+    top = pick_top(projects, cfg.get("top_count", 4), pinned + site_pinned)
+    for p in top:
+        p["pinned"] = p["name"] in pinned or p["name"] in site_pinned
+        p["site_only"] = p["name"] in site_pinned
     top_names = {p["name"] for p in top}
     featured = [p for p in featured if p["name"] not in top_names]
     others = sorted(
         (p for p in projects if p["name"] not in curation and p["name"] not in top_names),
         key=lambda p: p["last_commit"]["date"], reverse=True,
     )
-    feed = leader_board(feed, cfg.get("activity_items", 8))
+    feed = pinned_board(top) if pinned or site_pinned else leader_board(feed, cfg.get("activity_items", 8))
 
     data = {
         "generated_at": NOW.isoformat(timespec="seconds"),
@@ -617,7 +640,10 @@ def main():
 
     # Retro SVG cards so the profile README matches the site (GitHub strips CSS and fonts)
     version = json.loads((ROOT / "versions.json").read_text()).get("current")
-    profile_cards.write_cards(data, ROOT / "assets" / "profile", version)
+    site_only = {p["name"] for p in top if p.get("site_only")}
+    readme_top = [p for p in top if p["name"] not in site_only]
+    readme_feed = [c for c in feed if c["repo"] not in site_only]
+    profile_cards.write_cards({**data, "top": readme_top, "activity": readme_feed}, ROOT / "assets" / "profile", version)
     gh = f"https://github.com/{owner}"
 
     readme = ROOT / "README.md"
@@ -626,10 +652,12 @@ def main():
         owner, "top", f"{owner} / projects · data updated {NOW:%b %-d, %Y} · site v{version}", "https://www.thedubes.com"))
     content = replace_section(content, "METRICS", profile_cards.picture(
         owner, "stats", profile_cards.stats_alt(metrics), f"{gh}?tab=followers"))
+    content = replace_section(content, "TICKER", profile_cards.picture(
+        owner, "ticker", "Latest commits: " + "; ".join(f"{c['title']}: {c['message']}" for c in readme_feed[:3]), "https://www.thedubes.com"))
     content = replace_section(content, "SCORE", profile_cards.picture(owner, "score", profile_cards.score_alt(week)))
-    content = replace_section(content, "TOP", render_top(top))
+    content = replace_section(content, "TOP", render_top(readme_top))
     content = replace_section(content, "FEATURED", render_featured(featured))
-    content = replace_section(content, "ACTIVITY", render_activity(feed))
+    content = replace_section(content, "ACTIVITY", render_activity(readme_feed))
     content = replace_section(content, "MORE", render_more(others))
     content = replace_section(content, "UPDATED", f"<sub>Updated {NOW:%b %-d, %Y} from the GitHub API · {data['totals']['active']} projects active in the last 30 days · {week['label']}: {week['score']} commit{'s' if week['score'] != 1 else ''}</sub>")
     readme.write_text(content)
