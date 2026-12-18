@@ -1,20 +1,33 @@
 {
-  "generated_at": "2026-12-06T15:26:40+00:00",
+  "generated_at": "2026-12-18T18:01:33+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
     "active": 13,
-    "commits_30d": 224,
+    "commits_30d": 189,
     "built_with_claude": 13
   },
   "metrics": {
     "stars": 3,
     "followers": 8,
     "forks": 0,
-    "stars_7d": null,
-    "stars_30d": null,
-    "stars_trend": null,
-    "followers_7d": null,
+    "stars_7d": 0,
+    "stars_30d": 0,
+    "stars_trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "followers_7d": 0,
     "followers_30d": null,
     "views_14d": null,
     "most_starred": {
@@ -26,63 +39,45 @@
   },
   "week": {
     "timezone": "America/New_York",
-    "label": "WK 49",
-    "start": "2026-11-30",
-    "end": "2026-12-06",
-    "today_index": 6,
-    "score": 128,
-    "projects": 11,
-    "active_days": 4,
-    "claude_commits": 116,
-    "claude_pct": 91,
-    "streak": 4,
-    "top_project": {
-      "title": "NightDriverStrip",
-      "commits": 86
-    },
+    "label": "WK 51",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "today_index": 4,
+    "score": 0,
+    "projects": 0,
+    "active_days": 0,
+    "claude_commits": 0,
+    "claude_pct": null,
+    "streak": 0,
+    "top_project": null,
     "days": [
       0,
       0,
       0,
-      4,
-      45,
-      58,
-      21
+      0,
+      0,
+      0,
+      0
     ],
-    "languages": [
-      "C++",
-      "G-code",
-      "Python",
-      "Ruby",
-      "Swift",
-      "TypeScript"
-    ],
+    "languages": [],
     "last_week": {
-      "label": "WK 48",
-      "start": "2026-11-23",
+      "label": "WK 50",
+      "start": "2026-12-07",
       "score": 16,
       "projects": 4,
       "active_days": 3,
-      "claude_pct": 50,
+      "claude_pct": 44,
       "top_project": {
         "title": "Paratroopers: Air Assault",
-        "commits": 8
+        "commits": 7
       }
     },
     "hi_score": {
-      "score": 128,
+      "score": 138,
       "start": "2026-11-30",
       "label": "WK 49"
     },
     "trend": [
-      {
-        "start": "2026-09-14",
-        "score": 2
-      },
-      {
-        "start": "2026-09-21",
-        "score": 4
-      },
       {
         "start": "2026-09-28",
         "score": 6
@@ -121,50 +116,50 @@
       },
       {
         "start": "2026-11-30",
-        "score": 128
+        "score": 138
+      },
+      {
+        "start": "2026-12-07",
+        "score": 16
+      },
+      {
+        "start": "2026-12-14",
+        "score": 0
       }
     ]
   },
   "activity": [
     {
+      "repo": "macOSMCP",
+      "title": "MacBridge",
+      "message": "ROADMAP: Read-only and Read & write badges checked on light and dark bars",
+      "sha": "144730b",
+      "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274",
+      "date": "2026-12-13T23:50:25+00:00"
+    },
+    {
+      "repo": "paratroopers-rebuild",
+      "title": "Paratroopers: Air Assault",
+      "message": "Progress update: v0.8.8",
+      "sha": "9e7fcc0",
+      "url": "https://github.com/todddube/paratroopers-rebuild/commit/9e7fcc0bcc737ffc75c21759c175b92b10d5f5d2",
+      "date": "2026-12-13T16:35:50+00:00"
+    },
+    {
+      "repo": "claudeMon",
+      "title": "claudeMon",
+      "message": "Merge pull request #12 from todddube/formula-0.2.2",
+      "sha": "803df2a",
+      "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668",
+      "date": "2026-12-11T21:10:19+00:00"
+    },
+    {
       "repo": "NightDriverStrip",
-      "title": "NightDriverStrip",
+      "title": "Mesmerizer (NightDriverStrip)",
       "message": "docs: STATUS notes release v2026.12.06.2",
       "sha": "c1b9b35",
       "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0",
-      "date": "2026-12-06T15:18:28Z"
-    },
-    {
-      "repo": "RasterKick",
-      "title": "RasterKick",
-      "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
-      "sha": "fea665e",
-      "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e",
-      "date": "2026-12-06T15:08:16Z"
-    },
-    {
-      "repo": "python",
-      "title": "python",
-      "message": "Slim requirements to used packages and fix Python 3.13 installs",
-      "sha": "723f5ec",
-      "url": "https://github.com/todddube/python/commit/723f5ecc369d94a18c3437f5a86e0db05d92325d",
-      "date": "2026-12-05T19:20:11Z"
-    },
-    {
-      "repo": "reviewAppPerms",
-      "title": "ReviewAppPerms",
-      "message": "Update permission manager, content view and Xcode project",
-      "sha": "9992e3a",
-      "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258",
-      "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "vstat_mac",
-      "title": "Vibe Stats for macOS",
-      "message": "Update icon rendering, appearance settings and docs",
-      "sha": "c1c3c8c",
-      "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d",
-      "date": "2026-12-05T15:43:47Z"
+      "date": "2026-12-06T15:18:28+00:00"
     },
     {
       "repo": "Wlprz",
@@ -172,73 +167,18 @@
       "message": "Update Makefile, README and project.yml",
       "sha": "7427449",
       "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0",
-      "date": "2026-12-05T15:43:47Z"
+      "date": "2026-12-05T15:43:47+00:00"
     },
     {
-      "repo": "wthrr_windows",
-      "title": "wthrr_windows",
-      "message": "Add notify-hub workflow template",
-      "sha": "5a09064",
-      "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee",
-      "date": "2026-12-05T15:43:47Z"
-    },
-    {
-      "repo": "ipsweep",
-      "title": "ipsweep",
-      "message": "Add README screenshots and keep local tool settings out of the repo",
-      "sha": "fdeebc9",
-      "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5",
-      "date": "2026-12-05T14:49:16Z"
+      "repo": "retrosvr",
+      "title": "RetroSVR",
+      "message": "Add macOS port: Retro8Bit.saver and Retro 8-Bit app",
+      "sha": "45b5066",
+      "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8",
+      "date": "2026-11-25T13:45:01+00:00"
     }
   ],
   "top": [
-    {
-      "name": "NightDriverStrip",
-      "title": "NightDriverStrip",
-      "tagline": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
-      "description": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/NightDriverStrip",
-      "homepage": "https://github.com/todddube/NightDriverStrip/releases",
-      "language": "G-code",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2025-09-14T21:49:52Z",
-      "last_commit": {
-        "date": "2026-12-06T15:18:28+00:00",
-        "message": "docs: STATUS notes release v2026.12.06.2",
-        "sha": "c1b9b35",
-        "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
-      },
-      "days_since_commit": 0,
-      "status": "active",
-      "commits_30d": 86,
-      "activity": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        5,
-        6,
-        0,
-        0,
-        0,
-        86
-      ],
-      "release": {
-        "tag": "v2026.12.06.2",
-        "name": "Mesmerizer v2026.12.06.2",
-        "date": "2026-12-06T15:17:58Z",
-        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06.2"
-      },
-      "built_with_claude": true
-    },
     {
       "name": "claudeMon",
       "title": "claudeMon",
@@ -262,14 +202,14 @@
       "open_issues": 0,
       "created_at": "2026-11-08T12:50:20Z",
       "last_commit": {
-        "date": "2026-12-04T20:34:45+00:00",
-        "message": "Merge pull request #10 from todddube/formula-0.2.1",
-        "sha": "00b91dd",
-        "url": "https://github.com/todddube/claudeMon/commit/00b91dd963bce54f985376ffd6739847b12e2b04"
+        "date": "2026-12-11T21:10:19+00:00",
+        "message": "Merge pull request #12 from todddube/formula-0.2.2",
+        "sha": "803df2a",
+        "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 6,
       "status": "active",
-      "commits_30d": 81,
+      "commits_30d": 22,
       "activity": [
         0,
         0,
@@ -277,20 +217,66 @@
         0,
         0,
         0,
-        0,
-        4,
-        7,
+        11,
         55,
         0,
-        15
+        3,
+        12,
+        4
       ],
       "release": {
-        "tag": "v0.2.1",
-        "name": "claudeMon 0.2.1",
-        "date": "2026-12-04T20:31:09Z",
-        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.1"
+        "tag": "v0.2.2",
+        "name": "claudeMon 0.2.2",
+        "date": "2026-12-11T21:06:37Z",
+        "url": "https://github.com/todddube/claudeMon/releases/tag/v0.2.2"
       },
-      "built_with_claude": false
+      "built_with_claude": false,
+      "pinned": true,
+      "site_only": false
+    },
+    {
+      "name": "macOSMCP",
+      "title": "MacBridge",
+      "tagline": "Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit.",
+      "description": "Macos MCP for Apple Apps",
+      "platform": "macOS",
+      "why": "Calendar and Reminders for Claude Code and Claude Desktop. A menu-bar app and MCP server that runs entirely on your Mac, with no network.",
+      "image": null,
+      "url": "https://github.com/todddube/macOSMCP",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-02-28T16:47:13Z",
+      "last_commit": {
+        "date": "2026-12-13T23:50:25+00:00",
+        "message": "ROADMAP: Read-only and Read & write badges checked on light and dark bars",
+        "sha": "144730b",
+        "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274"
+      },
+      "days_since_commit": 4,
+      "status": "active",
+      "commits_30d": 13,
+      "activity": [
+        0,
+        5,
+        2,
+        5,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        5
+      ],
+      "release": null,
+      "built_with_claude": true,
+      "pinned": true,
+      "site_only": false
     },
     {
       "name": "paratroopers-rebuild",
@@ -316,14 +302,14 @@
       "open_issues": 0,
       "created_at": "2026-11-28T10:39:14Z",
       "last_commit": {
-        "date": "2026-12-04T14:44:36+00:00",
-        "message": "Progress update: v0.8.6",
-        "sha": "dcec5af",
-        "url": "https://github.com/todddube/paratroopers-rebuild/commit/dcec5af54386c23a82886e811b5d4c8f24d7a7dc"
+        "date": "2026-12-13T16:35:50+00:00",
+        "message": "Progress update: v0.8.8",
+        "sha": "9e7fcc0",
+        "url": "https://github.com/todddube/paratroopers-rebuild/commit/9e7fcc0bcc737ffc75c21759c175b92b10d5f5d2"
       },
-      "days_since_commit": 2,
+      "days_since_commit": 5,
       "status": "active",
-      "commits_30d": 15,
+      "commits_30d": 22,
       "activity": [
         0,
         0,
@@ -334,107 +320,14 @@
         0,
         0,
         0,
+        15,
         0,
-        3,
-        12
+        7
       ],
       "release": null,
-      "built_with_claude": false
-    },
-    {
-      "name": "RasterKick",
-      "title": "RasterKick",
-      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/RasterKick",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [
-        "6502",
-        "c64",
-        "commodore-64",
-        "kick-assembler",
-        "mcp",
-        "retrodebugger",
-        "vice",
-        "vscode-extension"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-05T21:52:42Z",
-      "last_commit": {
-        "date": "2026-12-06T15:08:16+00:00",
-        "message": "Tests: platform-native paths in language tests (fixes Windows CI); drop unused Program.importTarget",
-        "sha": "fea665e",
-        "url": "https://github.com/todddube/RasterKick/commit/fea665ea14249539f913ec02066366f996046e1e"
-      },
-      "days_since_commit": 0,
-      "status": "active",
-      "commits_30d": 14,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14
-      ],
-      "release": null,
-      "built_with_claude": false
-    }
-  ],
-  "featured": [
-    {
-      "name": "macOSMCP",
-      "title": "MacBridge",
-      "tagline": "Free, open-source menu-bar app and MCP server giving Claude Code and Claude Desktop read and write access to Calendar and Reminders through EventKit.",
-      "description": "Macos MCP for Apple Apps",
-      "platform": "macOS",
-      "why": "Calendar and Reminders for Claude Code and Claude Desktop. A menu-bar app and MCP server that runs entirely on your Mac, with no network.",
-      "image": null,
-      "url": "https://github.com/todddube/macOSMCP",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 1,
-      "created_at": "2026-02-28T16:47:13Z",
-      "last_commit": {
-        "date": "2026-11-25T15:07:13+00:00",
-        "message": "1.9.0 build 10: close the delete prompt on hangup, new icon, README",
-        "sha": "42b4001",
-        "url": "https://github.com/todddube/macOSMCP/commit/42b400165c7b147e897c12a7e75ce5dd36e5e1c4"
-      },
-      "days_since_commit": 11,
-      "status": "active",
-      "commits_30d": 8,
-      "activity": [
-        0,
-        0,
-        0,
-        5,
-        5,
-        2,
-        0,
-        0,
-        0,
-        7,
-        1,
-        0
-      ],
-      "release": null,
-      "built_with_claude": true
+      "built_with_claude": false,
+      "pinned": true,
+      "site_only": false
     },
     {
       "name": "retrosvr",
@@ -458,7 +351,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 23,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -470,13 +363,15 @@
         0,
         0,
         0,
-        0,
-        0,
         1,
+        0,
+        0,
         0
       ],
       "release": null,
-      "built_with_claude": true
+      "built_with_claude": true,
+      "pinned": true,
+      "site_only": false
     },
     {
       "name": "Wlprz",
@@ -500,7 +395,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 13,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -512,14 +407,67 @@
         0,
         0,
         0,
-        0,
-        0,
         6,
-        1
+        0,
+        1,
+        0
       ],
       "release": null,
-      "built_with_claude": true
+      "built_with_claude": true,
+      "pinned": true,
+      "site_only": false
     },
+    {
+      "name": "NightDriverStrip",
+      "title": "Mesmerizer (NightDriverStrip)",
+      "tagline": "Firmware and web UI for a 64x32 RGB LED matrix on an ESP32: 62 effects, a phone-friendly control panel, crash-safe settings. Built on Dave Plummer's NightDriverStrip.",
+      "description": "Firmware and web UI for my Mesmerizer 64×32 LED matrix (ESP32). Built on Dave Plummer's NightDriverStrip.",
+      "platform": "ESP32 · LED matrix",
+      "why": "Firmware and a web control panel for my 64x32 ESP32 LED matrix: 62 light shows, audio-reactive effects, settings that survive updates and calm over-the-air flashing.",
+      "image": "https://raw.githubusercontent.com/todddube/NightDriverStrip/main/assets/ui-dark.png",
+      "url": "https://github.com/todddube/NightDriverStrip",
+      "homepage": "https://github.com/todddube/NightDriverStrip/releases",
+      "language": "G-code",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2025-09-14T21:49:52Z",
+      "last_commit": {
+        "date": "2026-12-06T15:18:28+00:00",
+        "message": "docs: STATUS notes release v2026.12.06.2",
+        "sha": "c1b9b35",
+        "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
+      },
+      "days_since_commit": 12,
+      "status": "active",
+      "commits_30d": 86,
+      "activity": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        3,
+        83,
+        0
+      ],
+      "release": {
+        "tag": "v2026.12.06.2",
+        "name": "Mesmerizer v2026.12.06.2",
+        "date": "2026-12-06T15:17:58Z",
+        "url": "https://github.com/todddube/NightDriverStrip/releases/tag/v2026.12.06.2"
+      },
+      "built_with_claude": true,
+      "pinned": true,
+      "site_only": true
+    }
+  ],
+  "featured": [
     {
       "name": "C64-Projects",
       "title": "C64 spritemove",
@@ -542,16 +490,16 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 43,
+      "days_since_commit": 55,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
-        0,
+        8,
         6,
         4,
-        10,
-        1,
-        10,
+        5,
+        6,
+        0,
         0,
         0,
         0,
@@ -584,7 +532,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 135,
+      "days_since_commit": 147,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -626,11 +574,10 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 13,
       "status": "active",
       "commits_30d": 1,
       "activity": [
-        0,
         0,
         2,
         0,
@@ -641,7 +588,8 @@
         0,
         0,
         0,
-        1
+        1,
+        0
       ],
       "release": null,
       "built_with_claude": true
@@ -668,15 +616,15 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 50,
+      "days_since_commit": 63,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
         0,
-        0,
-        0,
         2,
+        0,
+        0,
         0,
         0,
         0,
@@ -724,16 +672,16 @@
         "sha": "ed57d29",
         "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
       },
-      "days_since_commit": 44,
+      "days_since_commit": 56,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
         0,
         0,
+        5,
         0,
-        3,
-        2,
+        0,
         0,
         0,
         0,
@@ -772,7 +720,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 13,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -786,8 +734,8 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "release": {
         "tag": "v1.0b",
@@ -819,7 +767,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 132,
+      "days_since_commit": 144,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -866,8 +814,8 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 109,
-      "status": "recent",
+      "days_since_commit": 121,
+      "status": "quiet",
       "commits_30d": 0,
       "activity": [
         0,
@@ -894,6 +842,146 @@
   ],
   "others": [
     {
+      "name": "homebrew-claudemon",
+      "title": "homebrew-claudemon",
+      "tagline": "Homebrew tap for claudeMon, a task manager for Claude Code",
+      "description": "Homebrew tap for claudeMon, a task manager for Claude Code",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/homebrew-claudemon",
+      "homepage": "https://github.com/todddube/claudeMon",
+      "language": "Ruby",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-04T18:06:18Z",
+      "last_commit": {
+        "date": "2026-12-11T21:10:30+00:00",
+        "message": "claudemon: sync from todddube/claudeMon@main",
+        "sha": "0ee8dc8",
+        "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
+      },
+      "days_since_commit": 6,
+      "status": "active",
+      "commits_30d": 1,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "release": null,
+      "built_with_claude": false
+    },
+    {
+      "name": "ipsweep",
+      "title": "ipsweep",
+      "tagline": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
+      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/ipsweep",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-10-18T13:00:30Z",
+      "last_commit": {
+        "date": "2026-12-11T21:05:37+00:00",
+        "message": "Document live ping colours, device details and where history is kept",
+        "sha": "36b6592",
+        "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
+      },
+      "days_since_commit": 6,
+      "status": "active",
+      "commits_30d": 7,
+      "activity": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        2
+      ],
+      "release": {
+        "tag": "v0.13.0",
+        "name": "IPSweep 0.13.0",
+        "date": "2026-12-11T21:05:58Z",
+        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.13.0"
+      },
+      "built_with_claude": false
+    },
+    {
+      "name": "RasterKick",
+      "title": "RasterKick",
+      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/RasterKick",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [
+        "6502",
+        "c64",
+        "commodore-64",
+        "kick-assembler",
+        "mcp",
+        "retrodebugger",
+        "vice",
+        "vscode-extension"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-05T21:52:42Z",
+      "last_commit": {
+        "date": "2026-12-06T17:07:27+00:00",
+        "message": "M3: Claude Code agent plugin + skills installer; M3 done (except the Ultimate hardware check)",
+        "sha": "4903ed9",
+        "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02"
+      },
+      "days_since_commit": 12,
+      "status": "active",
+      "commits_30d": 24,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      "release": null,
+      "built_with_claude": false
+    },
+    {
       "name": "python",
       "title": "python",
       "tagline": "",
@@ -915,22 +1003,22 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 3,
       "activity": [
         0,
         0,
-        0,
+        1,
         1,
         0,
-        1,
         0,
         0,
         0,
         0,
         0,
-        3
+        3,
+        0
       ],
       "release": null,
       "built_with_claude": false
@@ -957,7 +1045,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 13,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -971,8 +1059,8 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "release": {
         "tag": "v0.9.0",
@@ -981,95 +1069,6 @@
         "url": "https://github.com/todddube/wthrr_windows/releases/tag/v0.9.0"
       },
       "built_with_claude": true
-    },
-    {
-      "name": "ipsweep",
-      "title": "ipsweep",
-      "tagline": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/ipsweep",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-10-18T13:00:30Z",
-      "last_commit": {
-        "date": "2026-12-05T14:49:16+00:00",
-        "message": "Add README screenshots and keep local tool settings out of the repo",
-        "sha": "fdeebc9",
-        "url": "https://github.com/todddube/ipsweep/commit/fdeebc996e2f2fb92f188a3b2465bbd8c01849a5"
-      },
-      "days_since_commit": 1,
-      "status": "active",
-      "commits_30d": 5,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        3,
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5
-      ],
-      "release": {
-        "tag": "v0.11.0",
-        "name": "IPSweep 0.11.0",
-        "date": "2026-12-05T19:19:13Z",
-        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.11.0"
-      },
-      "built_with_claude": false
-    },
-    {
-      "name": "homebrew-claudemon",
-      "title": "homebrew-claudemon",
-      "tagline": "Homebrew tap for claudeMon, a task manager for Claude Code",
-      "description": "Homebrew tap for claudeMon, a task manager for Claude Code",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/homebrew-claudemon",
-      "homepage": "https://github.com/todddube/claudeMon",
-      "language": "Ruby",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-04T18:06:18Z",
-      "last_commit": {
-        "date": "2026-12-04T20:34:53+00:00",
-        "message": "claudemon: sync from todddube/claudeMon@main",
-        "sha": "2791300",
-        "url": "https://github.com/todddube/homebrew-claudemon/commit/2791300f172e9444e210b40129eec341058746fb"
-      },
-      "days_since_commit": 1,
-      "status": "active",
-      "commits_30d": 1,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "release": null,
-      "built_with_claude": false
     },
     {
       "name": "audio_spec",
@@ -1093,7 +1092,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 386,
+      "days_since_commit": 398,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1135,7 +1134,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 427,
+      "days_since_commit": 439,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1177,7 +1176,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 524,
+      "days_since_commit": 537,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1219,7 +1218,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 658,
+      "days_since_commit": 671,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1261,7 +1260,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 944,
+      "days_since_commit": 956,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [

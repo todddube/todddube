@@ -41,7 +41,7 @@ def check_config(cfg):
     except Exception:
         errors.append(f"'timezone' {tz!r} is not a valid IANA timezone (e.g. America/New_York)")
 
-    for key in ("exclude", "include_forks"):
+    for key in ("exclude", "include_forks", "pinned", "site_pinned"):
         if key in cfg and not (isinstance(cfg[key], list) and all(isinstance(x, str) for x in cfg[key])):
             errors.append(f"'{key}' must be a list of repo names")
 
@@ -53,6 +53,17 @@ def check_config(cfg):
     gc = cfg.get("goatcounter", "")
     if not (isinstance(gc, str) and (gc == "" or re.fullmatch(r"[a-z0-9][a-z0-9-]{1,49}", gc))):
         errors.append("'goatcounter' must be your GoatCounter site code (the 'mysite' in mysite.goatcounter.com), or \"\" to turn it off")
+
+    pinned = cfg.get("pinned", [])
+    if isinstance(pinned, list):
+        if len(set(pinned)) != len(pinned):
+            errors.append("'pinned' lists a repo more than once")
+        tc = cfg.get("top_count", 4)
+        site_pinned = cfg.get("site_pinned", [])
+        if isinstance(site_pinned, list) and set(pinned) & set(site_pinned):
+            errors.append("a repo is in both 'pinned' and 'site_pinned'")
+        if isinstance(tc, int) and isinstance(site_pinned, list) and len(pinned) + len(site_pinned) > tc:
+            errors.append("'pinned' and 'site_pinned' together have more repos than 'top_count' has tiles; raise top_count (max 6)")
 
     featured = cfg.get("featured")
     if not isinstance(featured, list) or not featured:
