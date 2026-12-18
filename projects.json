@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:38:38+00:00",
+  "generated_at": "2026-12-18T15:37:30+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
@@ -29,7 +29,7 @@
     "label": "WK 51",
     "start": "2026-12-14",
     "end": "2026-12-20",
-    "today_index": 3,
+    "today_index": 4,
     "score": 0,
     "projects": 0,
     "active_days": 0,
@@ -204,7 +204,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -260,7 +260,7 @@
         "sha": "4903ed9",
         "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02"
       },
-      "days_since_commit": 10,
+      "days_since_commit": 11,
       "status": "active",
       "commits_30d": 24,
       "activity": [
@@ -309,7 +309,7 @@
         "sha": "9e7fcc0",
         "url": "https://github.com/todddube/paratroopers-rebuild/commit/9e7fcc0bcc737ffc75c21759c175b92b10d5f5d2"
       },
-      "days_since_commit": 3,
+      "days_since_commit": 4,
       "status": "active",
       "commits_30d": 22,
       "activity": [
@@ -322,8 +322,8 @@
         0,
         0,
         0,
-        8,
-        7,
+        15,
+        0,
         7
       ],
       "release": null,
@@ -357,7 +357,7 @@
         "sha": "803df2a",
         "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 22,
       "activity": [
@@ -368,8 +368,8 @@
         0,
         0,
         11,
-        52,
-        3,
+        55,
+        0,
         0,
         15,
         4
@@ -406,14 +406,14 @@
         "sha": "144730b",
         "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274"
       },
-      "days_since_commit": 3,
+      "days_since_commit": 4,
       "status": "active",
       "commits_30d": 13,
       "activity": [
         0,
-        0,
         5,
-        7,
+        2,
+        5,
         0,
         0,
         0,
@@ -448,7 +448,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 22,
+      "days_since_commit": 23,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -490,7 +490,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -532,15 +532,15 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 54,
+      "days_since_commit": 55,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         8,
+        6,
+        4,
         5,
-        5,
-        2,
-        9,
+        6,
         0,
         0,
         0,
@@ -574,7 +574,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 146,
+      "days_since_commit": 147,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -616,7 +616,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -658,7 +658,7 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 61,
+      "days_since_commit": 62,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -714,15 +714,15 @@
         "sha": "ed57d29",
         "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
       },
-      "days_since_commit": 55,
+      "days_since_commit": 56,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
         0,
         0,
-        4,
-        1,
+        5,
+        0,
         0,
         0,
         0,
@@ -762,7 +762,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -809,7 +809,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 143,
+      "days_since_commit": 144,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -856,8 +856,8 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 120,
-      "status": "recent",
+      "days_since_commit": 121,
+      "status": "quiet",
       "commits_30d": 0,
       "activity": [
         0,
@@ -905,7 +905,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -947,15 +947,15 @@
         "sha": "36b6592",
         "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 7,
       "activity": [
         0,
         0,
         0,
-        3,
-        3,
+        6,
+        0,
         0,
         0,
         0,
@@ -994,15 +994,15 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 3,
       "activity": [
         0,
         0,
         1,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -1036,7 +1036,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 11,
+      "days_since_commit": 12,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1083,7 +1083,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 397,
+      "days_since_commit": 398,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1125,7 +1125,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 438,
+      "days_since_commit": 439,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1167,7 +1167,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 535,
+      "days_since_commit": 536,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1209,7 +1209,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 669,
+      "days_since_commit": 670,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1251,7 +1251,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 955,
+      "days_since_commit": 956,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
