@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T15:04:24+00:00",
+  "generated_at": "2026-12-21T18:39:44+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
-    "active": 13,
-    "commits_30d": 189,
+    "active": 14,
+    "commits_30d": 188,
     "built_with_claude": 13
   },
   "metrics": {
@@ -26,40 +26,40 @@
   },
   "week": {
     "timezone": "America/New_York",
-    "label": "WK 51",
-    "start": "2026-12-14",
-    "end": "2026-12-20",
-    "today_index": 6,
-    "score": 3,
+    "label": "WK 52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "today_index": 0,
+    "score": 1,
     "projects": 1,
     "active_days": 1,
     "claude_commits": 0,
     "claude_pct": 0,
-    "streak": 1,
+    "streak": 3,
     "top_project": {
       "title": "Paratroopers: Air Assault",
-      "commits": 3
+      "commits": 1
     },
     "days": [
+      1,
       0,
       0,
       0,
       0,
       0,
-      3,
       0
     ],
     "languages": [],
     "last_week": {
-      "label": "WK 50",
-      "start": "2026-12-07",
-      "score": 16,
-      "projects": 4,
-      "active_days": 3,
-      "claude_pct": 44,
+      "label": "WK 51",
+      "start": "2026-12-14",
+      "score": 8,
+      "projects": 3,
+      "active_days": 2,
+      "claude_pct": 62,
       "top_project": {
         "title": "Paratroopers: Air Assault",
-        "commits": 7
+        "commits": 3
       }
     },
     "hi_score": {
@@ -68,10 +68,6 @@
       "label": "WK 49"
     },
     "trend": [
-      {
-        "start": "2026-09-28",
-        "score": 6
-      },
       {
         "start": "2026-10-05",
         "score": 14
@@ -114,7 +110,11 @@
       },
       {
         "start": "2026-12-14",
-        "score": 3
+        "score": 8
+      },
+      {
+        "start": "2026-12-21",
+        "score": 1
       }
     ]
   },
@@ -123,9 +123,9 @@
       "repo": "paratroopers-rebuild",
       "title": "Paratroopers: Air Assault",
       "message": "Progress update: v0.8.9",
-      "sha": "9dfe10f",
-      "url": "https://github.com/todddube/paratroopers-rebuild/commit/9dfe10f19a73c420f46520835b2dca7de5950c2d",
-      "date": "2026-12-20T04:56:48+00:00"
+      "sha": "71fe25c",
+      "url": "https://github.com/todddube/paratroopers-rebuild/commit/71fe25cf86f56d3f1b735bf68f47d705fd38ea8e",
+      "date": "2026-12-21T05:36:33+00:00"
     },
     {
       "repo": "macOSMCP",
@@ -197,7 +197,7 @@
         "sha": "803df2a",
         "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
       },
-      "days_since_commit": 8,
+      "days_since_commit": 9,
       "status": "active",
       "commits_30d": 19,
       "activity": [
@@ -206,9 +206,9 @@
         0,
         0,
         0,
-        4,
-        7,
-        55,
+        5,
+        50,
+        11,
         0,
         15,
         4,
@@ -246,22 +246,22 @@
         "sha": "144730b",
         "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274"
       },
-      "days_since_commit": 6,
+      "days_since_commit": 7,
       "status": "active",
-      "commits_30d": 13,
+      "commits_30d": 6,
       "activity": [
         0,
         5,
-        4,
-        3,
+        7,
+        0,
         0,
         0,
         0,
         7,
         1,
         0,
-        0,
-        5
+        5,
+        0
       ],
       "release": null,
       "built_with_claude": true,
@@ -292,14 +292,14 @@
       "open_issues": 0,
       "created_at": "2026-11-28T10:39:14Z",
       "last_commit": {
-        "date": "2026-12-20T04:56:48+00:00",
+        "date": "2026-12-21T05:36:33+00:00",
         "message": "Progress update: v0.8.9",
-        "sha": "9dfe10f",
-        "url": "https://github.com/todddube/paratroopers-rebuild/commit/9dfe10f19a73c420f46520835b2dca7de5950c2d"
+        "sha": "71fe25c",
+        "url": "https://github.com/todddube/paratroopers-rebuild/commit/71fe25cf86f56d3f1b735bf68f47d705fd38ea8e"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 25,
+      "commits_30d": 26,
       "activity": [
         0,
         0,
@@ -309,10 +309,10 @@
         0,
         0,
         0,
-        3,
-        12,
-        4,
-        6
+        8,
+        7,
+        7,
+        4
       ],
       "release": null,
       "built_with_claude": false,
@@ -341,7 +341,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 25,
+      "days_since_commit": 26,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -385,7 +385,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -429,7 +429,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 13,
+      "days_since_commit": 15,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -437,13 +437,13 @@
         1,
         0,
         0,
-        3,
-        8,
+        11,
         0,
         0,
         0,
-        82,
-        4,
+        0,
+        86,
+        0,
         0
       ],
       "release": {
@@ -480,14 +480,14 @@
         "sha": "a1ad75e",
         "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
       },
-      "days_since_commit": 57,
+      "days_since_commit": 58,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
-        4,
-        10,
-        1,
-        10,
+        7,
+        7,
+        2,
+        9,
         0,
         0,
         0,
@@ -522,7 +522,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 149,
+      "days_since_commit": 150,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -564,7 +564,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -606,7 +606,7 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 64,
+      "days_since_commit": 66,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -641,7 +641,7 @@
       "image": null,
       "url": "https://github.com/todddube/c64-agent-kit",
       "homepage": null,
-      "language": "Python",
+      "language": "Assembly",
       "topics": [
         "6502",
         "agent-skills",
@@ -657,19 +657,19 @@
       "open_issues": 0,
       "created_at": "2026-10-18T13:12:32Z",
       "last_commit": {
-        "date": "2026-10-23T15:19:25+00:00",
-        "message": "Document that the .prg is always named after the source file",
-        "sha": "ed57d29",
-        "url": "https://github.com/todddube/c64-agent-kit/commit/ed57d297ded068ed26d4e2af30a2b7fa44b4c35d"
+        "date": "2026-12-21T00:38:55+00:00",
+        "message": "c64-sprites: refer to sibling references by name so the path check passes",
+        "sha": "3f4827e",
+        "url": "https://github.com/todddube/c64-agent-kit/commit/3f4827e466b1232ee69991a2d7400c52024faa13"
       },
-      "days_since_commit": 57,
-      "status": "recent",
-      "commits_30d": 0,
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 3,
       "activity": [
         0,
         0,
-        3,
-        2,
+        4,
+        1,
         0,
         0,
         0,
@@ -677,7 +677,7 @@
         0,
         0,
         0,
-        0
+        3
       ],
       "release": null,
       "built_with_claude": true
@@ -710,7 +710,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -757,7 +757,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 146,
+      "days_since_commit": 147,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -804,7 +804,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 123,
+      "days_since_commit": 124,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -832,6 +832,57 @@
   ],
   "others": [
     {
+      "name": "RasterKick",
+      "title": "RasterKick",
+      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/RasterKick",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [
+        "6502",
+        "c64",
+        "commodore-64",
+        "kick-assembler",
+        "mcp",
+        "retrodebugger",
+        "vice",
+        "vscode-extension"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-05T21:52:42Z",
+      "last_commit": {
+        "date": "2026-12-20T15:28:20+00:00",
+        "message": "Add sidebar screenshots, demo mode for capturing them, tidier default layout",
+        "sha": "dd47c99",
+        "url": "https://github.com/todddube/RasterKick/commit/dd47c99ad0d266a7804f149630c05ea4ee492e80"
+      },
+      "days_since_commit": 1,
+      "status": "active",
+      "commits_30d": 26,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        2
+      ],
+      "release": null,
+      "built_with_claude": false
+    },
+    {
       "name": "homebrew-claudemon",
       "title": "homebrew-claudemon",
       "tagline": "Homebrew tap for claudeMon, a task manager for Claude Code",
@@ -853,7 +904,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 8,
+      "days_since_commit": 9,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -895,7 +946,7 @@
         "sha": "36b6592",
         "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
       },
-      "days_since_commit": 8,
+      "days_since_commit": 9,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -921,57 +972,6 @@
       "built_with_claude": false
     },
     {
-      "name": "RasterKick",
-      "title": "RasterKick",
-      "tagline": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "description": "Kick Assembler + VICE + RetroDebugger + your AI agent, in VS Code. C64 development extension (spec stage).",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/RasterKick",
-      "homepage": null,
-      "language": "JavaScript",
-      "topics": [
-        "6502",
-        "c64",
-        "commodore-64",
-        "kick-assembler",
-        "mcp",
-        "retrodebugger",
-        "vice",
-        "vscode-extension"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-05T21:52:42Z",
-      "last_commit": {
-        "date": "2026-12-06T17:07:27+00:00",
-        "message": "M3: Claude Code agent plugin + skills installer; M3 done (except the Ultimate hardware check)",
-        "sha": "4903ed9",
-        "url": "https://github.com/todddube/RasterKick/commit/4903ed98df9c4c71aed0c3b2b47587ec39878b02"
-      },
-      "days_since_commit": 13,
-      "status": "active",
-      "commits_30d": 24,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        12,
-        12,
-        0
-      ],
-      "release": null,
-      "built_with_claude": false
-    },
-    {
       "name": "python",
       "title": "python",
       "tagline": "",
@@ -993,7 +993,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 15,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -1035,7 +1035,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1082,7 +1082,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 400,
+      "days_since_commit": 401,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1124,7 +1124,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 441,
+      "days_since_commit": 442,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1166,7 +1166,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 538,
+      "days_since_commit": 540,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1208,7 +1208,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 672,
+      "days_since_commit": 674,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1250,7 +1250,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 958,
+      "days_since_commit": 959,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
