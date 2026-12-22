@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T18:39:44+00:00",
+  "generated_at": "2026-12-22T16:30:12+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 24,
-    "active": 14,
-    "commits_30d": 188,
+    "active": 15,
+    "commits_30d": 194,
     "built_with_claude": 13
   },
   "metrics": {
@@ -29,27 +29,30 @@
     "label": "WK 52",
     "start": "2026-12-21",
     "end": "2026-12-27",
-    "today_index": 0,
-    "score": 1,
-    "projects": 1,
-    "active_days": 1,
-    "claude_commits": 0,
-    "claude_pct": 0,
-    "streak": 3,
+    "today_index": 1,
+    "score": 7,
+    "projects": 3,
+    "active_days": 2,
+    "claude_commits": 5,
+    "claude_pct": 71,
+    "streak": 4,
     "top_project": {
-      "title": "Paratroopers: Air Assault",
-      "commits": 1
+      "title": "C64 spritemove",
+      "commits": 4
     },
     "days": [
-      1,
-      0,
+      5,
+      2,
       0,
       0,
       0,
       0,
       0
     ],
-    "languages": [],
+    "languages": [
+      "Assembly",
+      "Swift"
+    ],
     "last_week": {
       "label": "WK 51",
       "start": "2026-12-14",
@@ -78,7 +81,7 @@
       },
       {
         "start": "2026-10-19",
-        "score": 14
+        "score": 15
       },
       {
         "start": "2026-10-26",
@@ -114,26 +117,26 @@
       },
       {
         "start": "2026-12-21",
-        "score": 1
+        "score": 7
       }
     ]
   },
   "activity": [
     {
+      "repo": "macOSMCP",
+      "title": "MacBridge",
+      "message": "0.9.6: bolder menu-bar icon in Read & write",
+      "sha": "5e51844",
+      "url": "https://github.com/todddube/macOSMCP/commit/5e51844eb8bd9840b114ebc409ea3f3e00a9cb62",
+      "date": "2026-12-22T12:52:45+00:00"
+    },
+    {
       "repo": "paratroopers-rebuild",
       "title": "Paratroopers: Air Assault",
       "message": "Progress update: v0.8.9",
-      "sha": "71fe25c",
-      "url": "https://github.com/todddube/paratroopers-rebuild/commit/71fe25cf86f56d3f1b735bf68f47d705fd38ea8e",
-      "date": "2026-12-21T05:36:33+00:00"
-    },
-    {
-      "repo": "macOSMCP",
-      "title": "MacBridge",
-      "message": "ROADMAP: Read-only and Read & write badges checked on light and dark bars",
-      "sha": "144730b",
-      "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274",
-      "date": "2026-12-13T23:50:25+00:00"
+      "sha": "cc0e4ee",
+      "url": "https://github.com/todddube/paratroopers-rebuild/commit/cc0e4ee6a831f6839e7f0ea628303810814c5a85",
+      "date": "2026-12-22T00:31:58+00:00"
     },
     {
       "repo": "claudeMon",
@@ -197,7 +200,7 @@
         "sha": "803df2a",
         "url": "https://github.com/todddube/claudeMon/commit/803df2ad8be100b75d734716eb45f3d15cdb7668"
       },
-      "days_since_commit": 9,
+      "days_since_commit": 10,
       "status": "active",
       "commits_30d": 19,
       "activity": [
@@ -206,9 +209,9 @@
         0,
         0,
         0,
-        5,
-        50,
-        11,
+        9,
+        54,
+        3,
         0,
         15,
         4,
@@ -241,14 +244,14 @@
       "open_issues": 1,
       "created_at": "2026-02-28T16:47:13Z",
       "last_commit": {
-        "date": "2026-12-13T23:50:25+00:00",
-        "message": "ROADMAP: Read-only and Read & write badges checked on light and dark bars",
-        "sha": "144730b",
-        "url": "https://github.com/todddube/macOSMCP/commit/144730b6f966907f7428073496ccb1e66a871274"
+        "date": "2026-12-22T12:52:45+00:00",
+        "message": "0.9.6: bolder menu-bar icon in Read & write",
+        "sha": "5e51844",
+        "url": "https://github.com/todddube/macOSMCP/commit/5e51844eb8bd9840b114ebc409ea3f3e00a9cb62"
       },
-      "days_since_commit": 7,
+      "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 6,
+      "commits_30d": 7,
       "activity": [
         0,
         5,
@@ -261,7 +264,7 @@
         1,
         0,
         5,
-        0
+        1
       ],
       "release": null,
       "built_with_claude": true,
@@ -292,14 +295,14 @@
       "open_issues": 0,
       "created_at": "2026-11-28T10:39:14Z",
       "last_commit": {
-        "date": "2026-12-21T05:36:33+00:00",
+        "date": "2026-12-22T00:31:58+00:00",
         "message": "Progress update: v0.8.9",
-        "sha": "71fe25c",
-        "url": "https://github.com/todddube/paratroopers-rebuild/commit/71fe25cf86f56d3f1b735bf68f47d705fd38ea8e"
+        "sha": "cc0e4ee",
+        "url": "https://github.com/todddube/paratroopers-rebuild/commit/cc0e4ee6a831f6839e7f0ea628303810814c5a85"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 26,
+      "commits_30d": 27,
       "activity": [
         0,
         0,
@@ -312,7 +315,7 @@
         8,
         7,
         7,
-        4
+        5
       ],
       "release": null,
       "built_with_claude": false,
@@ -341,7 +344,7 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 26,
+      "days_since_commit": 27,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -385,7 +388,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 16,
+      "days_since_commit": 17,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -429,7 +432,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 15,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -475,19 +478,19 @@
       "open_issues": 0,
       "created_at": "2024-01-28T20:23:46Z",
       "last_commit": {
-        "date": "2026-10-24T14:33:49+00:00",
-        "message": "demos/Dust Tutorial - Spritro: cursor keys steer, Nightshift plays under the effects",
-        "sha": "a1ad75e",
-        "url": "https://github.com/todddube/C64-Projects/commit/a1ad75ee2a5d93798677f17f59b463447734c27b"
+        "date": "2026-12-22T13:18:29+00:00",
+        "message": "Pin games/tetris.c64 to its pushed master (multicolor tiles, documentation)",
+        "sha": "2ca0167",
+        "url": "https://github.com/todddube/C64-Projects/commit/2ca016724579e3a9bd8f722d8ad0847d18f3658c"
       },
-      "days_since_commit": 58,
-      "status": "recent",
-      "commits_30d": 0,
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 4,
       "activity": [
-        7,
-        7,
+        5,
+        5,
         2,
-        9,
+        10,
         0,
         0,
         0,
@@ -495,7 +498,7 @@
         0,
         0,
         0,
-        0
+        4
       ],
       "release": null,
       "built_with_claude": true
@@ -522,7 +525,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 150,
+      "days_since_commit": 151,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -564,7 +567,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 16,
+      "days_since_commit": 17,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -606,7 +609,7 @@
         "sha": "1073150",
         "url": "https://github.com/todddube/wthrr_mac/commit/10731505348d5c617e2c9ec3001d0978ca596a59"
       },
-      "days_since_commit": 66,
+      "days_since_commit": 67,
       "status": "recent",
       "commits_30d": 0,
       "activity": [
@@ -662,7 +665,7 @@
         "sha": "3f4827e",
         "url": "https://github.com/todddube/c64-agent-kit/commit/3f4827e466b1232ee69991a2d7400c52024faa13"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -710,7 +713,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 16,
+      "days_since_commit": 17,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -757,7 +760,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 147,
+      "days_since_commit": 148,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -804,7 +807,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 124,
+      "days_since_commit": 125,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -862,7 +865,7 @@
         "sha": "dd47c99",
         "url": "https://github.com/todddube/RasterKick/commit/dd47c99ad0d266a7804f149630c05ea4ee492e80"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "status": "active",
       "commits_30d": 26,
       "activity": [
@@ -904,7 +907,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 9,
+      "days_since_commit": 10,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -946,7 +949,7 @@
         "sha": "36b6592",
         "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
       },
-      "days_since_commit": 9,
+      "days_since_commit": 10,
       "status": "active",
       "commits_30d": 7,
       "activity": [
@@ -993,7 +996,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 15,
+      "days_since_commit": 16,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -1035,7 +1038,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 16,
+      "days_since_commit": 17,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1082,7 +1085,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 401,
+      "days_since_commit": 402,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1124,7 +1127,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 442,
+      "days_since_commit": 443,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1208,7 +1211,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 674,
+      "days_since_commit": 675,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1250,7 +1253,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 959,
+      "days_since_commit": 960,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
