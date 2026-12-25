@@ -210,13 +210,13 @@
       }
     },
     "2026-12-21": {
-      "commits": 20,
-      "projects": 4,
-      "active_days": 4,
-      "claude_commits": 9,
+      "commits": 42,
+      "projects": 7,
+      "active_days": 5,
+      "claude_commits": 29,
       "top_project": {
-        "title": "Paratroopers: Air Assault",
-        "commits": 11
+        "title": "C64 spritemove",
+        "commits": 18
       }
     }
   }
