@@ -1,5 +1,5 @@
 <!-- TOPBAR:START -->
-<a href="https://www.thedubes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-light.svg"><img alt="todddube / projects · data updated Dec 26, 2026 · site v1.4.0" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg" width="100%"></picture></a>
+<a href="https://www.thedubes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-light.svg"><img alt="todddube / projects · data updated Dec 26, 2026 · site v1.5.0" src="https://raw.githubusercontent.com/todddube/todddube/main/assets/profile/top-dark.svg" width="100%"></picture></a>
 <!-- TOPBAR:END -->
 
 <!-- METRICS:START -->
