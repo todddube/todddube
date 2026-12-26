@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:52:29+00:00",
+  "generated_at": "2026-12-26T15:32:41+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 26,
-    "active": 18,
+    "active": 17,
     "commits_30d": 230,
     "built_with_claude": 14
   },
@@ -201,7 +201,7 @@
         "sha": "5272275",
         "url": "https://github.com/todddube/claudeMon/commit/527227596f6441d2895372ec7810e70b521641fb"
       },
-      "days_since_commit": 2,
+      "days_since_commit": 3,
       "status": "active",
       "commits_30d": 23,
       "activity": [
@@ -260,8 +260,8 @@
         0,
         0,
         0,
-        0,
-        8,
+        7,
+        1,
         0,
         0,
         5,
@@ -312,11 +312,11 @@
         0,
         0,
         0,
-        0,
-        15,
-        0,
-        7,
-        17
+        3,
+        12,
+        2,
+        6,
+        16
       ],
       "release": null,
       "built_with_claude": false,
@@ -345,8 +345,8 @@
         "sha": "45b5066",
         "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
       },
-      "days_since_commit": 30,
-      "status": "active",
+      "days_since_commit": 31,
+      "status": "recent",
       "commits_30d": 0,
       "activity": [
         0,
@@ -433,7 +433,7 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 19,
+      "days_since_commit": 20,
       "status": "active",
       "commits_30d": 86,
       "activity": [
@@ -445,8 +445,8 @@
         0,
         0,
         0,
-        32,
-        54,
+        51,
+        35,
         0,
         0
       ],
@@ -495,8 +495,8 @@
         "date": "2026-12-24T16:55:16Z"
       },
       "release": {
-        "tag": "v1.5.1",
-        "url": "https://github.com/ChathurangaBW/tokenotch/releases/tag/v1.5.1"
+        "tag": "v1.6.0",
+        "url": "https://github.com/ChathurangaBW/tokenotch/releases/tag/v1.6.0"
       }
     },
     {
@@ -519,12 +519,12 @@
       "merged_prs": 26,
       "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
       "activity": [
-        0,
-        9,
+        2,
+        7,
         8,
         21,
-        4,
-        9,
+        8,
+        5,
         5,
         7,
         0,
@@ -532,7 +532,7 @@
         0,
         27
       ],
-      "commits_30d": 35,
+      "commits_30d": 33,
       "last_commit": {
         "date": "2026-12-25T18:08:41Z"
       },
@@ -569,10 +569,10 @@
       "status": "active",
       "commits_30d": 19,
       "activity": [
-        8,
-        2,
-        8,
-        4,
+        9,
+        1,
+        12,
+        0,
         0,
         0,
         0,
@@ -607,7 +607,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 154,
+      "days_since_commit": 155,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -747,7 +747,7 @@
         "sha": "b169e0e",
         "url": "https://github.com/todddube/c64-agent-kit/commit/b169e0e88ef1a2357e5039c4a1fa06375fb7d50b"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 5,
       "activity": [
@@ -801,8 +801,8 @@
         0,
         0,
         0,
-        0,
-        7,
+        5,
+        2,
         0,
         0
       ],
@@ -1078,7 +1078,7 @@
         "sha": "dd47c99",
         "url": "https://github.com/todddube/RasterKick/commit/dd47c99ad0d266a7804f149630c05ea4ee492e80"
       },
-      "days_since_commit": 5,
+      "days_since_commit": 6,
       "status": "active",
       "commits_30d": 26,
       "activity": [
@@ -1166,8 +1166,8 @@
       "status": "active",
       "commits_30d": 3,
       "activity": [
-        0,
         1,
+        0,
         1,
         0,
         0,
@@ -1251,7 +1251,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 405,
+      "days_since_commit": 406,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1293,7 +1293,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 446,
+      "days_since_commit": 447,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
