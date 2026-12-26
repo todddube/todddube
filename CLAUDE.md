@@ -8,14 +8,14 @@ Todd Dube's GitHub profile repository and the GitHub Pages site at www.thedubes.
 
 ## Repository Structure
 
-- `key-projects.json` - Curation: featured repos (in order), their taglines/platform/screenshot, `top_count` (auto-picked highlight tiles for the most active repos), and exclusions
+- `key-projects.json` - Curation: featured repos (in order), their taglines/platform/screenshot, `top_count` (auto-picked highlight tiles for the most active repos), `coop` (other people's projects I contribute to; only my work is counted), and exclusions
 - `.github/scripts/update_projects.py` - Pulls repo data from the GitHub API, writes `projects.json`, and rewrites README sections (METRICS, TOP, FEATURED, ...) between `<!-- NAME:START/END -->` markers
 - `.github/scripts/profile_cards.py` - Retro SVG cards (top bar with Pac-Man, stats, headline, high score, pixel headings; dark + light) written daily to `assets/profile/` so the profile README matches the site. GitHub strips CSS/fonts from READMEs, so the OFL font subsets in `assets/profile/fonts/` are embedded in each SVG
 - `.github/scripts/` also has `validate_config.py`, `health_check.py` and `weekly_recap.py`; tests are in `.github/scripts/tests/` (stdlib `unittest`, run by the Validate workflow)
 - `projects.json` - Generated data (including the weekly `week` block); do not hand-edit
 - `weekly.json` - Generated week-by-week history behind the HI-SCORE; created by the first workflow run, never hand-edit
 - `metrics.json` - Generated daily stars/followers/forks snapshots and repo views behind the metrics strip (`TRAFFIC_TOKEN` secret enables views; `goatcounter` in `key-projects.json` enables the site visitor counter); never hand-edit
-- `README.md` - Profile README; TOPBAR / METRICS / SCORE / TOP / FEATURED / ACTIVITY / MORE / UPDATED sections are generated (the card images too), so github.com/todddube stays in step with the site
+- `README.md` - Profile README; TOPBAR / METRICS / SCORE / TOP / COOP / FEATURED / ACTIVITY / MORE / UPDATED sections are generated (the card images too), so github.com/todddube stays in step with the site
 - `index.html` - Single-file site that fetches `projects.json` client-side; follows the system light/dark setting by default; the toggle saves an override in localStorage (`td-theme-choice`)
 - `CNAME`, `.nojekyll` - Custom domain; serve `index.html` as-is
 - `versions.json` - Site version history (newest first, one or two lines each), shown in the status bar under the nav; edited only by `.github/scripts/release.py`

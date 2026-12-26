@@ -239,6 +239,63 @@ def build_project(r, cfg, curation):
     return project, feed, records
 
 
+# ---------- Co-op: other people's projects I contribute to ----------
+
+def build_coop(entry, owner, cfg):
+    """One project owned by someone else, counting only `owner`'s work in it. None if it's gone.
+
+    `branch` also counts commits on a not-yet-released branch; `image_ref` pins the screenshot to
+    a branch or commit, so it keeps loading after that branch is deleted.
+    """
+    full = entry["repo"]
+    r = get(f"/repos/{full}")
+    if r is None:
+        return None
+    default = r["default_branch"]
+    weeks = cfg.get("activity_weeks", 12)
+    since = (NOW - timedelta(weeks=weeks)).isoformat()
+    mine = {}
+    for branch in dict.fromkeys([default, entry.get("branch") or default]):
+        for page in range(1, 6):
+            batch = get(f"/repos/{full}/commits", sha=branch, author=owner, since=since, per_page=100, page=page) or []
+            mine.update((c["sha"], c) for c in batch)
+            if len(batch) < 100:
+                break
+    commits = [c for c in mine.values() if len(c.get("parents", [])) < 2]  # skip merge commits
+
+    activity = [0] * weeks
+    for c in commits:
+        idx = weeks - 1 - (NOW - parse_date(c["commit"]["author"]["date"])).days // 7
+        if 0 <= idx < weeks:
+            activity[idx] += 1
+
+    prs = get("/search/issues", q=f"repo:{full} is:pr is:merged author:{owner}", per_page=1) or {}
+    release = get(f"/repos/{full}/releases/latest")
+    latest = max(commits, key=lambda c: c["commit"]["author"]["date"], default=None)
+    image = entry.get("image")
+    if image:
+        image = f"https://raw.githubusercontent.com/{full}/{entry.get('image_ref') or default}/{requests.utils.quote(image)}"
+    return {
+        "name": r["name"],
+        "maintainer": r["owner"]["login"],
+        "title": entry.get("title") or r["name"],
+        "tagline": entry.get("tagline") or r.get("description") or "",
+        "my_part": entry.get("my_part"),
+        "platform": entry.get("platform"),
+        "language": r.get("language"),
+        "url": r["html_url"],
+        "image": image,
+        "links": entry.get("links", []),
+        "stars": r["stargazers_count"],
+        "merged_prs": prs.get("total_count", 0),
+        "prs_url": f"{r['html_url']}/pulls?q=is%3Apr+is%3Amerged+author%3A{owner}",
+        "activity": activity,
+        "commits_30d": sum(1 for c in commits if (NOW - parse_date(c["commit"]["author"]["date"])).days < 30),
+        "last_commit": {"date": latest["commit"]["author"]["date"] if latest else None},
+        "release": {"tag": release["tag_name"], "url": release["html_url"]} if release else None,
+    }
+
+
 # ---------- Weekly high score ----------
 
 def week_label(start):
@@ -515,6 +572,18 @@ def render_more(projects):
     return "\n".join(rows)
 
 
+def render_coop(projects):
+    rows = ["| Project | My part | Merged PRs |", "|---|---|---|"]
+    for p in projects:
+        links = "".join(f" · [{l['label']}]({l['url']})" for l in p["links"])
+        rows.append(
+            f"| **[{md_escape(p['title'])}]({p['url']})**<br><sub>by {p['maintainer']}{links}</sub> "
+            f"| {md_escape(p['my_part'] or p['tagline'])} "
+            f"| [{p['merged_prs']}]({p['prs_url']}) |"
+        )
+    return "\n".join(rows)
+
+
 def replace_section(content, name, body):
     pattern = re.compile(rf"(<!-- {name}:START -->).*?(<!-- {name}:END -->)", re.DOTALL)
     if not pattern.search(content):
@@ -619,6 +688,14 @@ def main():
     )
     feed = pinned_board(top) if pinned or site_pinned else leader_board(feed, cfg.get("activity_items", 8))
 
+    coop = []
+    for entry in cfg.get("coop", []):
+        p = build_coop(entry, owner, cfg)
+        if p:
+            coop.append(p)
+        else:
+            print(f"::warning::Co-op repo '{entry['repo']}' in key-projects.json was not found")
+
     data = {
         "generated_at": NOW.isoformat(timespec="seconds"),
         "owner": owner,
@@ -632,6 +709,7 @@ def main():
         "week": week,
         "activity": feed,
         "top": top,
+        "coop": coop,
         "featured": featured,
         "others": others,
     }
@@ -656,6 +734,7 @@ def main():
         owner, "ticker", "Latest commits: " + "; ".join(f"{c['title']}: {c['message']}" for c in readme_feed[:3]), "https://www.thedubes.com"))
     content = replace_section(content, "SCORE", profile_cards.picture(owner, "score", profile_cards.score_alt(week)))
     content = replace_section(content, "TOP", render_top(readme_top))
+    content = replace_section(content, "COOP", render_coop(coop))
     content = replace_section(content, "FEATURED", render_featured(featured))
     content = replace_section(content, "ACTIVITY", render_activity(readme_feed))
     content = replace_section(content, "MORE", render_more(others))

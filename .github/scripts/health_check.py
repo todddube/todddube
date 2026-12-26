@@ -62,7 +62,7 @@ def check(data, status_fn=http_status, now=None, sleep=time.sleep):
     if dupes:
         errors.append(f"The leader board lists {', '.join(dupes)} more than once; it should show one row per project.")
     todo, seen = [], set()
-    for p in data.get("top", []) + data["featured"] + data["others"]:
+    for p in data.get("top", []) + data.get("coop", []) + data["featured"] + data["others"]:
         entries = [(f"{p['name']} repo link", p["url"], errors)]
         if p.get("image"):
             entries.append((f"{p['name']} screenshot", p["image"], errors))
@@ -70,6 +70,7 @@ def check(data, status_fn=http_status, now=None, sleep=time.sleep):
             entries.append((f"{p['name']} release link", p["release"]["url"], warnings))
         if p.get("homepage"):
             entries.append((f"{p['name']} homepage", p["homepage"], warnings))
+        entries += [(f"{p['name']} {link['label']}", link["url"], warnings) for link in p.get("links", [])]
         for label, url, bucket in entries:
             if url not in seen:
                 seen.add(url)

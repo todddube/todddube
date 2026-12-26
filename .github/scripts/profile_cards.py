@@ -37,6 +37,7 @@ THEMES = {
 HEADINGS = {
     "leader-board": ("LEADER BOARD", "Newest commit in each pinned project."),
     "most-active": ("Pinned", "My main projects, always up top."),
+    "co-op": ("Co-op mode", "Other people's projects I build on."),
     "high-score": ("High score", "1 point per commit, Mon-Sun."),
     "more-projects": ("More projects", "Bars: commits per week, last 12 weeks."),
     "everything-else": ("Everything else", "Older experiments and starting points."),

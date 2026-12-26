@@ -32,7 +32,7 @@ def build():
     cards = out / "cards"
     profile_cards.write_cards(data, cards, version)
     names = ["top", "stats", "ticker", "hero", "score"]
-    heads = ["leader-board", "most-active", "high-score", "more-projects", "everything-else"]
+    heads = ["leader-board", "most-active", "co-op", "high-score", "more-projects", "everything-else"]
 
     def col(theme):
         imgs = "".join(f'<img src="cards/{n}-{theme}.svg" alt="{n}">' for n in names)

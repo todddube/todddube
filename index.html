@@ -489,6 +489,7 @@
             <a class="top-name" href="https://github.com/todddube">todddube <span>/ projects</span></a>
             <div class="top-links">
                 <a class="section-link" href="#top-section">Pinned</a>
+                <a class="section-link" href="#coop-section">Co-op</a>
                 <a class="section-link" href="#score-section">High score</a>
                 <a class="section-link" href="#how">How I build</a>
                 <a class="section-link" href="#building">More projects</a>
@@ -546,6 +547,14 @@
                     <p class="section-note">My main projects, always up top.</p>
                 </div>
                 <div class="tile-grid" id="top"></div>
+            </section>
+
+            <section class="section" id="coop-section" aria-labelledby="coop-title" hidden>
+                <div class="section-head">
+                    <h2 id="coop-title">Co-op mode</h2>
+                    <p class="section-note">Other people&rsquo;s projects I build on. Bars show my commits only.</p>
+                </div>
+                <div id="coop"></div>
             </section>
 
             <section class="section" id="score-section" aria-labelledby="score-title" hidden>
@@ -778,6 +787,29 @@
             }).join('');
         }
 
+        function renderCoop(projects) {
+            document.getElementById('coop').innerHTML = projects.map(p => {
+                const facts = [
+                    `<li>by ${esc(p.maintainer)}</li>`,
+                    factsHtml(p),
+                    p.merged_prs > 0 && `<li><a href="${esc(p.prs_url)}">${plural(p.merged_prs, 'merged pull request')} of mine</a></li>`,
+                    ...p.links.map(l => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`)
+                ].filter(Boolean).join('');
+                return `
+                <article class="project">
+                    <a class="media" href="${esc(p.url)}" tabindex="-1" aria-hidden="true">${mediaHtml(p)}</a>
+                    <div>
+                        <h3><a href="${esc(p.url)}">${esc(p.title)}</a></h3>
+                        <p class="tagline">${esc(p.tagline)}</p>
+                        <ul class="facts">${facts}</ul>
+                        ${p.my_part ? `<p class="last"><span class="claude-tag">My part:</span> ${esc(p.my_part)}</p>` : ''}
+                    </div>
+                    <div class="activity">${activityHtml(p)}</div>
+                </article>`;
+            }).join('');
+            document.getElementById('coop-section').hidden = !projects.length;
+        }
+
         function renderOthers(projects) {
             document.getElementById('others').innerHTML = projects.map(p => `
                 <tr>
@@ -966,6 +998,7 @@
                 const rest = data.featured;
                 renderTop(top);
                 renderFeatured(rest);
+                renderCoop(data.coop || []);
                 document.getElementById('top-section').hidden = !top.length;
                 document.getElementById('building').hidden = !rest.length;
                 if (data.week) {

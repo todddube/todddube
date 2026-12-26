@@ -85,6 +85,12 @@
       "platform": "Commodore 64"
     },
     {
+      "repo": "ipsweep",
+      "title": "ipsweep",
+      "tagline": "Native macOS LAN scanner in Swift and SwiftUI: device discovery, identification, port scans and Wake-on-LAN.",
+      "platform": "macOS"
+    },
+    {
       "repo": "reviewAppPerms",
       "title": "ReviewAppPerms",
       "tagline": "Inspect, audit and revoke macOS privacy permissions. Reads both TCC databases and shows which apps can use your camera, microphone, files and screen.",
@@ -102,6 +108,32 @@
       "tagline": "Browser extension for Chrome, Edge and Safari showing component-level status for the AI dev tools you rely on.",
       "platform": "Browser",
       "image": "dist/Screenshot_1.jpg"
+    }
+  ],
+  "coop": [
+    {
+      "repo": "ChathurangaBW/tokenotch",
+      "title": "Tokenotch",
+      "platform": "macOS menu bar",
+      "tagline": "Your Claude session and weekly usage as two small bars in the Mac menu bar. A native Swift app by ChathurangaBW.",
+      "my_part": "The live activity graph, Claude Code session counter, About window, Xcode project and newest-copy takeover, plus the idea for the seasonal themes.",
+      "image": "docs/screenshot.png"
+    },
+    {
+      "repo": "EnricoFlammini/Dashboard_EERO",
+      "title": "eero Dashboard",
+      "platform": "macOS app · web · Docker",
+      "tagline": "Self-hosted dashboard for eero mesh Wi-Fi networks, by Enrico Flammini, now with a native macOS menu bar app.",
+      "my_part": "The native macOS menu bar app (merged for 1.8.4; a preview you build yourself), eero app parity for settings, wiring, data transfer and Thread, guest network devices and fixes.",
+      "image": "docs/screenshots/macos-window.png",
+      "image_ref": "a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c",
+      "branch": "1.8.4",
+      "links": [
+        {
+          "label": "macOS app guide",
+          "url": "https://github.com/EnricoFlammini/Dashboard_EERO/blob/a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c/docs/desktop-macos.md"
+        }
+      ]
     }
   ],
   "include_forks": [],

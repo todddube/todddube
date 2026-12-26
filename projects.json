@@ -1,25 +1,38 @@
 {
-  "generated_at": "2026-12-25T16:16:30+00:00",
+  "generated_at": "2026-12-26T09:51:06+00:00",
   "owner": "todddube",
   "totals": {
-    "projects": 25,
-    "active": 17,
-    "commits_30d": 229,
-    "built_with_claude": 13
+    "projects": 26,
+    "active": 18,
+    "commits_30d": 230,
+    "built_with_claude": 14
   },
   "metrics": {
-    "stars": 4,
+    "stars": 5,
     "followers": 9,
     "forks": 1,
-    "stars_7d": 1,
-    "stars_30d": null,
-    "stars_trend": null,
+    "stars_7d": 2,
+    "stars_30d": 2,
+    "stars_trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
     "followers_7d": 1,
     "followers_30d": null,
     "views_14d": null,
     "most_starred": {
       "title": "claudeMon",
-      "stars": 1,
+      "stars": 2,
       "url": "https://github.com/todddube/claudeMon"
     },
     "goatcounter": null
@@ -29,24 +42,24 @@
     "label": "WK 52",
     "start": "2026-12-21",
     "end": "2026-12-27",
-    "today_index": 4,
-    "score": 42,
-    "projects": 7,
-    "active_days": 5,
-    "claude_commits": 29,
-    "claude_pct": 69,
-    "streak": 7,
+    "today_index": 5,
+    "score": 49,
+    "projects": 8,
+    "active_days": 6,
+    "claude_commits": 35,
+    "claude_pct": 71,
+    "streak": 8,
     "top_project": {
       "title": "C64 spritemove",
-      "commits": 18
+      "commits": 19
     },
     "days": [
       5,
       5,
       9,
       13,
-      10,
-      0,
+      15,
+      2,
       0
     ],
     "languages": [
@@ -118,7 +131,7 @@
       },
       {
         "start": "2026-12-21",
-        "score": 42
+        "score": 49
       }
     ]
   },
@@ -126,18 +139,18 @@
     {
       "repo": "macOSMCP",
       "title": "MacBridge",
-      "message": "0.9.9: contacts_count, and no impossible birthday ages",
-      "sha": "6565842",
-      "url": "https://github.com/todddube/macOSMCP/commit/6565842f6e4982d2290993a91de5be1c839ccbd5",
-      "date": "2026-12-25T15:24:49+00:00"
+      "message": "0.12.0: a Read only switch for Calendar, Reminders and Contacts",
+      "sha": "e9c6cc6",
+      "url": "https://github.com/todddube/macOSMCP/commit/e9c6cc64a309843ad6813eaa43755e6d3b4094f0",
+      "date": "2026-12-26T09:33:43+00:00"
     },
     {
       "repo": "paratroopers-rebuild",
       "title": "Paratroopers: Air Assault",
       "message": "Progress update: v0.9.10",
-      "sha": "0b34b5b",
-      "url": "https://github.com/todddube/paratroopers-rebuild/commit/0b34b5bf562f7e9777504c566b74b042c1fca708",
-      "date": "2026-12-25T05:57:15+00:00"
+      "sha": "73d24d1",
+      "url": "https://github.com/todddube/paratroopers-rebuild/commit/73d24d17c9b29c429d1fe55d219d3df1f8b978ae",
+      "date": "2026-12-26T05:50:09+00:00"
     },
     {
       "repo": "claudeMon",
@@ -191,7 +204,7 @@
         "terminal",
         "tui"
       ],
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "open_issues": 0,
       "created_at": "2026-11-08T12:50:20Z",
@@ -213,9 +226,9 @@
         11,
         55,
         0,
-        0,
         15,
         4,
+        0,
         4
       ],
       "release": {
@@ -245,14 +258,14 @@
       "open_issues": 1,
       "created_at": "2026-02-28T16:47:13Z",
       "last_commit": {
-        "date": "2026-12-25T15:24:49+00:00",
-        "message": "0.9.9: contacts_count, and no impossible birthday ages",
-        "sha": "6565842",
-        "url": "https://github.com/todddube/macOSMCP/commit/6565842f6e4982d2290993a91de5be1c839ccbd5"
+        "date": "2026-12-26T09:33:43+00:00",
+        "message": "0.12.0: a Read only switch for Calendar, Reminders and Contacts",
+        "sha": "e9c6cc6",
+        "url": "https://github.com/todddube/macOSMCP/commit/e9c6cc64a309843ad6813eaa43755e6d3b4094f0"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 9,
+      "commits_30d": 13,
       "activity": [
         5,
         2,
@@ -265,7 +278,7 @@
         0,
         0,
         5,
-        4
+        8
       ],
       "release": null,
       "built_with_claude": true,
@@ -296,14 +309,14 @@
       "open_issues": 0,
       "created_at": "2026-11-28T10:39:14Z",
       "last_commit": {
-        "date": "2026-12-25T05:57:15+00:00",
+        "date": "2026-12-26T05:50:09+00:00",
         "message": "Progress update: v0.9.10",
-        "sha": "0b34b5b",
-        "url": "https://github.com/todddube/paratroopers-rebuild/commit/0b34b5bf562f7e9777504c566b74b042c1fca708"
+        "sha": "73d24d1",
+        "url": "https://github.com/todddube/paratroopers-rebuild/commit/73d24d17c9b29c429d1fe55d219d3df1f8b978ae"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 38,
+      "commits_30d": 39,
       "activity": [
         0,
         0,
@@ -316,7 +329,7 @@
         15,
         0,
         7,
-        16
+        17
       ],
       "release": null,
       "built_with_claude": false,
@@ -391,7 +404,7 @@
       },
       "days_since_commit": 20,
       "status": "active",
-      "commits_30d": 7,
+      "commits_30d": 1,
       "activity": [
         0,
         0,
@@ -445,8 +458,8 @@
         0,
         0,
         0,
-        0,
-        86,
+        32,
+        54,
         0,
         0
       ],
@@ -459,6 +472,87 @@
       "built_with_claude": true,
       "pinned": true,
       "site_only": true
+    }
+  ],
+  "coop": [
+    {
+      "name": "tokenotch",
+      "maintainer": "ChathurangaBW",
+      "title": "Tokenotch",
+      "tagline": "Your Claude session and weekly usage as two small bars in the Mac menu bar. A native Swift app by ChathurangaBW.",
+      "my_part": "The live activity graph, Claude Code session counter, About window, Xcode project and newest-copy takeover, plus the idea for the seasonal themes.",
+      "platform": "macOS menu bar",
+      "language": "Swift",
+      "url": "https://github.com/ChathurangaBW/tokenotch",
+      "image": "https://raw.githubusercontent.com/ChathurangaBW/tokenotch/main/docs/screenshot.png",
+      "links": [],
+      "stars": 4,
+      "merged_prs": 3,
+      "prs_url": "https://github.com/ChathurangaBW/tokenotch/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ],
+      "commits_30d": 16,
+      "last_commit": {
+        "date": "2026-12-24T16:55:16Z"
+      },
+      "release": {
+        "tag": "v1.5.1",
+        "url": "https://github.com/ChathurangaBW/tokenotch/releases/tag/v1.5.1"
+      }
+    },
+    {
+      "name": "Dashboard_EERO",
+      "maintainer": "EnricoFlammini",
+      "title": "eero Dashboard",
+      "tagline": "Self-hosted dashboard for eero mesh Wi-Fi networks, by Enrico Flammini, now with a native macOS menu bar app.",
+      "my_part": "The native macOS menu bar app (merged for 1.8.4; a preview you build yourself), eero app parity for settings, wiring, data transfer and Thread, guest network devices and fixes.",
+      "platform": "macOS app · web · Docker",
+      "language": "Python",
+      "url": "https://github.com/EnricoFlammini/Dashboard_EERO",
+      "image": "https://raw.githubusercontent.com/EnricoFlammini/Dashboard_EERO/a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c/docs/screenshots/macos-window.png",
+      "links": [
+        {
+          "label": "macOS app guide",
+          "url": "https://github.com/EnricoFlammini/Dashboard_EERO/blob/a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c/docs/desktop-macos.md"
+        }
+      ],
+      "stars": 102,
+      "merged_prs": 26,
+      "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
+      "activity": [
+        0,
+        9,
+        8,
+        21,
+        4,
+        9,
+        5,
+        7,
+        0,
+        6,
+        0,
+        27
+      ],
+      "commits_30d": 35,
+      "last_commit": {
+        "date": "2026-12-25T18:08:41Z"
+      },
+      "release": {
+        "tag": "v1.8.0",
+        "url": "https://github.com/EnricoFlammini/Dashboard_EERO/releases/tag/v1.8.0"
+      }
     }
   ],
   "featured": [
@@ -479,19 +573,19 @@
       "open_issues": 0,
       "created_at": "2024-01-28T20:23:46Z",
       "last_commit": {
-        "date": "2026-12-25T15:25:41+00:00",
-        "message": "README: generated 'What's mine' and skills sections, kept current by a macOS action",
-        "sha": "6cbb675",
-        "url": "https://github.com/todddube/C64-Projects/commit/6cbb6756faf69ef9b0e6edf6b74e6f8ee39b42d6"
+        "date": "2026-12-25T17:09:16+00:00",
+        "message": "disk: autostarting animated menu with eleven demos",
+        "sha": "ec32e35",
+        "url": "https://github.com/todddube/C64-Projects/commit/ec32e35ccc7e699893555c70e1d93663d19aca77"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 18,
+      "commits_30d": 19,
       "activity": [
-        6,
+        8,
+        2,
+        8,
         4,
-        5,
-        7,
         0,
         0,
         0,
@@ -499,7 +593,7 @@
         0,
         0,
         0,
-        18
+        19
       ],
       "release": null,
       "built_with_claude": true
@@ -610,7 +704,7 @@
         "sha": "f101623",
         "url": "https://github.com/todddube/wthrr_mac/commit/f1016231a9e750c86b7feabf504d4f703afcfee4"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 2,
       "activity": [
@@ -687,6 +781,53 @@
       "built_with_claude": true
     },
     {
+      "name": "ipsweep",
+      "title": "ipsweep",
+      "tagline": "Native macOS LAN scanner in Swift and SwiftUI: device discovery, identification, port scans and Wake-on-LAN.",
+      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
+      "platform": "macOS",
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/ipsweep",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-10-18T13:00:30Z",
+      "last_commit": {
+        "date": "2026-12-11T21:05:37+00:00",
+        "message": "Document live ping colours, device details and where history is kept",
+        "sha": "36b6592",
+        "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
+      },
+      "days_since_commit": 14,
+      "status": "active",
+      "commits_30d": 7,
+      "activity": [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      "release": {
+        "tag": "v0.13.0",
+        "name": "IPSweep 0.13.0",
+        "date": "2026-12-11T21:05:58Z",
+        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.13.0"
+      },
+      "built_with_claude": false
+    },
+    {
       "name": "reviewAppPerms",
       "title": "ReviewAppPerms",
       "tagline": "Inspect, audit and revoke macOS privacy permissions. Reads both TCC databases and shows which apps can use your camera, microphone, files and screen.",
@@ -761,7 +902,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 151,
+      "days_since_commit": 152,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -808,7 +949,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 128,
+      "days_since_commit": 129,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -836,6 +977,48 @@
   ],
   "others": [
     {
+      "name": "bambuStalk",
+      "title": "bambuStalk",
+      "tagline": "Read-only diagnostic status and error capture for Bambu Lab A1 printers over the local network",
+      "description": "Read-only diagnostic status and error capture for Bambu Lab A1 printers over the local network",
+      "platform": null,
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/bambuStalk",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-25T16:52:35Z",
+      "last_commit": {
+        "date": "2026-12-25T16:52:34+00:00",
+        "message": "Add read-only Bambu A1 diagnostic capture tool",
+        "sha": "276ba78",
+        "url": "https://github.com/todddube/bambuStalk/commit/276ba78f28e29ac8c75ea26deabbc13b637831ba"
+      },
+      "days_since_commit": 0,
+      "status": "active",
+      "commits_30d": 1,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "release": null,
+      "built_with_claude": true
+    },
+    {
       "name": "ghostty-config",
       "title": "ghostty-config",
       "tagline": "My first Ghostty setup: config and notes from moving over from macOS Terminal.app",
@@ -857,7 +1040,7 @@
         "sha": "3b35db8",
         "url": "https://github.com/todddube/ghostty-config/commit/3b35db81c123f48f602eb61228905e21a2e5b31b"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -950,7 +1133,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 13,
+      "days_since_commit": 14,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -962,59 +1145,12 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
       "release": null,
-      "built_with_claude": false
-    },
-    {
-      "name": "ipsweep",
-      "title": "ipsweep",
-      "tagline": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "description": "Native macOS LAN scanner in Swift/SwiftUI: device discovery, identification, port scans, Wake-on-LAN",
-      "platform": null,
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/ipsweep",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-10-18T13:00:30Z",
-      "last_commit": {
-        "date": "2026-12-11T21:05:37+00:00",
-        "message": "Document live ping colours, device details and where history is kept",
-        "sha": "36b6592",
-        "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
-      },
-      "days_since_commit": 13,
-      "status": "active",
-      "commits_30d": 7,
-      "activity": [
-        0,
-        0,
-        6,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        2,
-        0
-      ],
-      "release": {
-        "tag": "v0.13.0",
-        "name": "IPSweep 0.13.0",
-        "date": "2026-12-11T21:05:58Z",
-        "url": "https://github.com/todddube/ipsweep/releases/tag/v0.13.0"
-      },
       "built_with_claude": false
     },
     {
@@ -1039,7 +1175,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 19,
+      "days_since_commit": 20,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -1212,7 +1348,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 543,
+      "days_since_commit": 544,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1296,7 +1432,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 963,
+      "days_since_commit": 964,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [

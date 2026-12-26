@@ -99,6 +99,7 @@ Edit `key-projects.json`:
 | `featured[].why` | One-line pitch shown on a repo's highlight tile when it makes the top (falls back to `tagline`). |
 | `featured[].path` | Optional folder inside the repo (e.g. `spritemove`). The card links to that folder instead of the repo root. |
 | `exclude` | Repos never shown. |
+| `coop` | Other people's projects you contribute to (`repo` as `owner/name`), shown under "Co-op mode" with only your commits and merged PRs. Optional: `title`, `tagline`, `my_part`, `platform`, `image`, `image_ref` (branch or commit holding the image), `branch` (also count commits on an unreleased branch), `links`. These don't count toward the weekly score. |
 | `include_forks` | Forks to treat as your own work (forks are hidden by default). |
 | `activity_items` / `activity_weeks` | Rows on the leader board (one per project) and weeks in the activity strip. |
 

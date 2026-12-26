@@ -24,6 +24,32 @@ CONFIG = ROOT / "key-projects.json"
 API = "https://api.github.com"
 FEATURED_KEYS = {"repo", "title", "tagline", "platform", "image", "path", "why"}
 MAX_WHY = 200
+COOP_KEYS = {"repo", "title", "tagline", "my_part", "platform", "image", "image_ref", "branch", "links"}
+
+
+def check_coop(entries):
+    """The "coop" list: other people's repos, named owner/name. Returns (errors, warnings)."""
+    if not isinstance(entries, list):
+        return ["'coop' must be a list"], []
+    errors, warnings, seen = [], [], set()
+    for i, c in enumerate(entries):
+        if not isinstance(c, dict) or not re.fullmatch(r"[\w.-]+/[\w.-]+", str(c.get("repo", ""))):
+            errors.append(f"coop[{i}]: needs a 'repo' written as owner/name")
+            continue
+        where = f"coop[{i}] ({c['repo']})"
+        if c["repo"] in seen:
+            errors.append(f"{where}: listed more than once")
+        seen.add(c["repo"])
+        warnings += [f"{where}: unknown key '{k}' (typo?)" for k in c if k not in COOP_KEYS]
+        for key in COOP_KEYS - {"repo", "links"}:
+            if key in c and not (isinstance(c[key], str) and c[key].strip()):
+                errors.append(f"{where}: '{key}' must be a non-empty string")
+        links = c.get("links", [])
+        if not (isinstance(links, list) and all(
+                isinstance(x, dict) and isinstance(x.get("label"), str) and str(x.get("url", "")).startswith("https://")
+                for x in links)):
+            errors.append(f"{where}: 'links' must be a list of {{\"label\", \"url\"}} with https URLs")
+    return errors, warnings
 
 
 def check_config(cfg):
@@ -64,6 +90,10 @@ def check_config(cfg):
             errors.append("a repo is in both 'pinned' and 'site_pinned'")
         if isinstance(tc, int) and isinstance(site_pinned, list) and len(pinned) + len(site_pinned) > tc:
             errors.append("'pinned' and 'site_pinned' together have more repos than 'top_count' has tiles; raise top_count (max 6)")
+
+    coop_errors, coop_warnings = check_coop(cfg.get("coop", []))
+    errors += coop_errors
+    warnings += coop_warnings
 
     featured = cfg.get("featured")
     if not isinstance(featured, list) or not featured:
@@ -139,6 +169,17 @@ def check_online(cfg, get=api_get):
                 s, _ = get(f"/repos/{owner}/{name}/contents/{ref}?ref={urllib.parse.quote(branch)}")
                 if s == 404:
                     errors.append(f"{name}: '{key}' {f[key]!r} doesn't exist on {branch}")
+    for c in cfg.get("coop", []):
+        status, repo = get(f"/repos/{c['repo']}")
+        if status in (403, 429, 0):
+            warnings.append(f"{c['repo']}: couldn't reach the GitHub API (status {status or 'none'}); online checks skipped")
+        elif status == 404 or repo is None:
+            errors.append(f"{c['repo']}: no public repo by that name")
+        elif c.get("image"):
+            ref = urllib.parse.quote(c.get("image_ref") or repo.get("default_branch", "main"))
+            s, _ = get(f"/repos/{c['repo']}/contents/{urllib.parse.quote(c['image'])}?ref={ref}")
+            if s == 404:
+                errors.append(f"{c['repo']}: 'image' {c['image']!r} doesn't exist")
     return errors, warnings
 
 
