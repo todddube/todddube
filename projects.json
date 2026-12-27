@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T15:32:41+00:00",
+  "generated_at": "2026-12-27T14:10:13+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 26,
     "active": 17,
-    "commits_30d": 230,
+    "commits_30d": 231,
     "built_with_claude": 14
   },
   "metrics": {
@@ -12,8 +12,21 @@
     "followers": 9,
     "forks": 1,
     "stars_7d": 2,
-    "stars_30d": null,
-    "stars_trend": null,
+    "stars_30d": 2,
+    "stars_trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
     "followers_7d": 1,
     "followers_30d": null,
     "views_14d": null,
@@ -29,13 +42,13 @@
     "label": "WK 52",
     "start": "2026-12-21",
     "end": "2026-12-27",
-    "today_index": 5,
-    "score": 49,
+    "today_index": 6,
+    "score": 50,
     "projects": 8,
-    "active_days": 6,
+    "active_days": 7,
     "claude_commits": 35,
-    "claude_pct": 71,
-    "streak": 8,
+    "claude_pct": 70,
+    "streak": 9,
     "top_project": {
       "title": "C64 spritemove",
       "commits": 19
@@ -47,7 +60,7 @@
       13,
       15,
       2,
-      0
+      1
     ],
     "languages": [
       "Assembly",
@@ -118,11 +131,19 @@
       },
       {
         "start": "2026-12-21",
-        "score": 49
+        "score": 50
       }
     ]
   },
   "activity": [
+    {
+      "repo": "paratroopers-rebuild",
+      "title": "Paratroopers: Air Assault",
+      "message": "Progress update: v0.9.10",
+      "sha": "c03cdb1",
+      "url": "https://github.com/todddube/paratroopers-rebuild/commit/c03cdb1c25f7291dcc271905410f2d316a8acb45",
+      "date": "2026-12-27T05:41:37+00:00"
+    },
     {
       "repo": "macOSMCP",
       "title": "MacBridge",
@@ -132,12 +153,20 @@
       "date": "2026-12-26T09:33:43+00:00"
     },
     {
-      "repo": "paratroopers-rebuild",
-      "title": "Paratroopers: Air Assault",
-      "message": "Progress update: v0.9.10",
-      "sha": "73d24d1",
-      "url": "https://github.com/todddube/paratroopers-rebuild/commit/73d24d17c9b29c429d1fe55d219d3df1f8b978ae",
-      "date": "2026-12-26T05:50:09+00:00"
+      "repo": "Dashboard_EERO",
+      "title": "eero Dashboard",
+      "message": "docs: the web UI has nine languages, not two",
+      "sha": "fc9ced3",
+      "url": "https://github.com/EnricoFlammini/Dashboard_EERO/commit/fc9ced30fce4967855e216bbb2734bb070d97f66",
+      "date": "2026-12-26T09:32:14Z"
+    },
+    {
+      "repo": "tokenotch",
+      "title": "Tokenotch",
+      "message": "Bring in the refreshed screenshots",
+      "sha": "d39bb7a",
+      "url": "https://github.com/ChathurangaBW/tokenotch/commit/d39bb7a3ab15c018b81d5a39172d966c628c4e2b",
+      "date": "2026-12-24T16:55:16Z"
     },
     {
       "repo": "claudeMon",
@@ -154,22 +183,6 @@
       "sha": "c1b9b35",
       "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0",
       "date": "2026-12-06T15:18:28+00:00"
-    },
-    {
-      "repo": "Wlprz",
-      "title": "Wlprz",
-      "message": "Update Makefile, README and project.yml",
-      "sha": "7427449",
-      "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0",
-      "date": "2026-12-05T15:43:47+00:00"
-    },
-    {
-      "repo": "retrosvr",
-      "title": "RetroSVR",
-      "message": "Add macOS port: Retro8Bit.saver and Retro 8-Bit app",
-      "sha": "45b5066",
-      "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8",
-      "date": "2026-11-25T13:45:01+00:00"
     }
   ],
   "top": [
@@ -201,7 +214,7 @@
         "sha": "5272275",
         "url": "https://github.com/todddube/claudeMon/commit/527227596f6441d2895372ec7810e70b521641fb"
       },
-      "days_since_commit": 3,
+      "days_since_commit": 4,
       "status": "active",
       "commits_30d": 23,
       "activity": [
@@ -209,8 +222,8 @@
         0,
         0,
         0,
-        0,
-        11,
+        4,
+        7,
         55,
         0,
         15,
@@ -250,13 +263,13 @@
         "sha": "e9c6cc6",
         "url": "https://github.com/todddube/macOSMCP/commit/e9c6cc64a309843ad6813eaa43755e6d3b4094f0"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 13,
       "activity": [
         5,
-        2,
-        5,
+        4,
+        3,
         0,
         0,
         0,
@@ -269,6 +282,97 @@
       ],
       "release": null,
       "built_with_claude": true,
+      "pinned": true,
+      "site_only": false
+    },
+    {
+      "name": "tokenotch",
+      "maintainer": "ChathurangaBW",
+      "title": "Tokenotch",
+      "tagline": "Your Claude session and weekly usage as two small bars in the Mac menu bar. A native Swift app by ChathurangaBW.",
+      "why": "Claude usage in the Mac menu bar, by ChathurangaBW. I added the live activity graph, the session counter and the Xcode project.",
+      "my_part": "The live activity graph, Claude Code session counter, About window, Xcode project and newest-copy takeover, plus the idea for the seasonal themes.",
+      "platform": "macOS menu bar",
+      "language": "Swift",
+      "url": "https://github.com/ChathurangaBW/tokenotch",
+      "image": "https://raw.githubusercontent.com/ChathurangaBW/tokenotch/main/docs/screenshot.png",
+      "links": [],
+      "stars": 5,
+      "merged_prs": 3,
+      "prs_url": "https://github.com/ChathurangaBW/tokenotch/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ],
+      "commits_30d": 16,
+      "last_commit": {
+        "date": "2026-12-24T16:55:16Z",
+        "message": "Bring in the refreshed screenshots",
+        "sha": "d39bb7a",
+        "url": "https://github.com/ChathurangaBW/tokenotch/commit/d39bb7a3ab15c018b81d5a39172d966c628c4e2b"
+      },
+      "release": {
+        "tag": "v1.6.0",
+        "url": "https://github.com/ChathurangaBW/tokenotch/releases/tag/v1.6.0"
+      },
+      "pinned": true,
+      "site_only": false
+    },
+    {
+      "name": "Dashboard_EERO",
+      "maintainer": "EnricoFlammini",
+      "title": "eero Dashboard",
+      "tagline": "Self-hosted dashboard for eero mesh Wi-Fi networks, by Enrico Flammini, now with a native macOS menu bar app.",
+      "why": "Mesh Wi-Fi dashboard by Enrico Flammini. I built its native macOS menu bar app, merged for 1.8.4.",
+      "my_part": "The native macOS menu bar app (merged for 1.8.4; a preview you build yourself), eero app parity for settings, wiring, data transfer and Thread, guest network devices and fixes.",
+      "platform": "macOS app · web · Docker",
+      "language": "Python",
+      "url": "https://github.com/EnricoFlammini/Dashboard_EERO",
+      "image": "https://raw.githubusercontent.com/EnricoFlammini/Dashboard_EERO/a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c/docs/screenshots/macos-window.png",
+      "links": [
+        {
+          "label": "macOS app guide",
+          "url": "https://github.com/EnricoFlammini/Dashboard_EERO/blob/a1c52e453c57ba70a9a9bd1f446ddfb05d529c4c/docs/desktop-macos.md"
+        }
+      ],
+      "stars": 102,
+      "merged_prs": 27,
+      "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
+      "activity": [
+        2,
+        14,
+        4,
+        18,
+        8,
+        5,
+        5,
+        7,
+        0,
+        6,
+        15,
+        16
+      ],
+      "commits_30d": 37,
+      "last_commit": {
+        "date": "2026-12-26T09:32:14Z",
+        "message": "docs: the web UI has nine languages, not two",
+        "sha": "fc9ced3",
+        "url": "https://github.com/EnricoFlammini/Dashboard_EERO/commit/fc9ced30fce4967855e216bbb2734bb070d97f66"
+      },
+      "release": {
+        "tag": "v1.8.0",
+        "url": "https://github.com/EnricoFlammini/Dashboard_EERO/releases/tag/v1.8.0"
+      },
       "pinned": true,
       "site_only": false
     },
@@ -296,14 +400,14 @@
       "open_issues": 0,
       "created_at": "2026-11-28T10:39:14Z",
       "last_commit": {
-        "date": "2026-12-26T05:50:09+00:00",
+        "date": "2026-12-27T05:41:37+00:00",
         "message": "Progress update: v0.9.10",
-        "sha": "73d24d1",
-        "url": "https://github.com/todddube/paratroopers-rebuild/commit/73d24d17c9b29c429d1fe55d219d3df1f8b978ae"
+        "sha": "c03cdb1",
+        "url": "https://github.com/todddube/paratroopers-rebuild/commit/c03cdb1c25f7291dcc271905410f2d316a8acb45"
       },
       "days_since_commit": 0,
       "status": "active",
-      "commits_30d": 39,
+      "commits_30d": 40,
       "activity": [
         0,
         0,
@@ -314,100 +418,12 @@
         0,
         3,
         12,
-        2,
+        4,
         6,
-        16
+        15
       ],
       "release": null,
       "built_with_claude": false,
-      "pinned": true,
-      "site_only": false
-    },
-    {
-      "name": "retrosvr",
-      "title": "RetroSVR",
-      "tagline": "Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels.",
-      "description": "Retro Screen Saver for Windows",
-      "platform": "Windows",
-      "why": null,
-      "image": null,
-      "url": "https://github.com/todddube/retrosvr",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-01-31T15:38:23Z",
-      "last_commit": {
-        "date": "2026-11-25T13:45:01+00:00",
-        "message": "Add macOS port: Retro8Bit.saver and Retro 8-Bit app",
-        "sha": "45b5066",
-        "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
-      },
-      "days_since_commit": 31,
-      "status": "recent",
-      "commits_30d": 0,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "release": null,
-      "built_with_claude": true,
-      "pinned": true,
-      "site_only": false
-    },
-    {
-      "name": "Wlprz",
-      "title": "Wlprz",
-      "tagline": "Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar.",
-      "description": "",
-      "platform": "macOS",
-      "why": "Live wallpapers for macOS: videos, images and interactive GPU shader scenes, per display, with playlists, schedules and battery-aware playback.",
-      "image": null,
-      "url": "https://github.com/todddube/Wlprz",
-      "homepage": null,
-      "language": "Swift",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-11-25T19:27:40Z",
-      "last_commit": {
-        "date": "2026-12-05T15:43:47+00:00",
-        "message": "Update Makefile, README and project.yml",
-        "sha": "7427449",
-        "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
-      },
-      "days_since_commit": 20,
-      "status": "active",
-      "commits_30d": 1,
-      "activity": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6,
-        0,
-        1,
-        0,
-        0
-      ],
-      "release": null,
-      "built_with_claude": true,
       "pinned": true,
       "site_only": false
     },
@@ -437,16 +453,16 @@
       "status": "active",
       "commits_30d": 86,
       "activity": [
-        0,
         1,
+        0,
         0,
         0,
         11,
         0,
         0,
         0,
-        51,
-        35,
+        73,
+        13,
         0,
         0
       ],
@@ -467,13 +483,14 @@
       "maintainer": "ChathurangaBW",
       "title": "Tokenotch",
       "tagline": "Your Claude session and weekly usage as two small bars in the Mac menu bar. A native Swift app by ChathurangaBW.",
+      "why": "Claude usage in the Mac menu bar, by ChathurangaBW. I added the live activity graph, the session counter and the Xcode project.",
       "my_part": "The live activity graph, Claude Code session counter, About window, Xcode project and newest-copy takeover, plus the idea for the seasonal themes.",
       "platform": "macOS menu bar",
       "language": "Swift",
       "url": "https://github.com/ChathurangaBW/tokenotch",
       "image": "https://raw.githubusercontent.com/ChathurangaBW/tokenotch/main/docs/screenshot.png",
       "links": [],
-      "stars": 4,
+      "stars": 5,
       "merged_prs": 3,
       "prs_url": "https://github.com/ChathurangaBW/tokenotch/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
       "activity": [
@@ -492,18 +509,24 @@
       ],
       "commits_30d": 16,
       "last_commit": {
-        "date": "2026-12-24T16:55:16Z"
+        "date": "2026-12-24T16:55:16Z",
+        "message": "Bring in the refreshed screenshots",
+        "sha": "d39bb7a",
+        "url": "https://github.com/ChathurangaBW/tokenotch/commit/d39bb7a3ab15c018b81d5a39172d966c628c4e2b"
       },
       "release": {
         "tag": "v1.6.0",
         "url": "https://github.com/ChathurangaBW/tokenotch/releases/tag/v1.6.0"
-      }
+      },
+      "pinned": true,
+      "site_only": false
     },
     {
       "name": "Dashboard_EERO",
       "maintainer": "EnricoFlammini",
       "title": "eero Dashboard",
       "tagline": "Self-hosted dashboard for eero mesh Wi-Fi networks, by Enrico Flammini, now with a native macOS menu bar app.",
+      "why": "Mesh Wi-Fi dashboard by Enrico Flammini. I built its native macOS menu bar app, merged for 1.8.4.",
       "my_part": "The native macOS menu bar app (merged for 1.8.4; a preview you build yourself), eero app parity for settings, wiring, data transfer and Thread, guest network devices and fixes.",
       "platform": "macOS app · web · Docker",
       "language": "Python",
@@ -516,33 +539,122 @@
         }
       ],
       "stars": 102,
-      "merged_prs": 26,
+      "merged_prs": 27,
       "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
       "activity": [
         2,
-        7,
-        8,
-        21,
+        14,
+        4,
+        18,
         8,
         5,
         5,
         7,
         0,
         6,
-        0,
-        27
+        15,
+        16
       ],
-      "commits_30d": 33,
+      "commits_30d": 37,
       "last_commit": {
-        "date": "2026-12-25T18:08:41Z"
+        "date": "2026-12-26T09:32:14Z",
+        "message": "docs: the web UI has nine languages, not two",
+        "sha": "fc9ced3",
+        "url": "https://github.com/EnricoFlammini/Dashboard_EERO/commit/fc9ced30fce4967855e216bbb2734bb070d97f66"
       },
       "release": {
         "tag": "v1.8.0",
         "url": "https://github.com/EnricoFlammini/Dashboard_EERO/releases/tag/v1.8.0"
-      }
+      },
+      "pinned": true,
+      "site_only": false
     }
   ],
   "featured": [
+    {
+      "name": "retrosvr",
+      "title": "RetroSVR",
+      "tagline": "Windows screensaver of classic 8-bit demoscene effects: starfields, plasma and scrollers in chunky 4x pixels.",
+      "description": "Retro Screen Saver for Windows",
+      "platform": "Windows",
+      "why": null,
+      "image": null,
+      "url": "https://github.com/todddube/retrosvr",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-01-31T15:38:23Z",
+      "last_commit": {
+        "date": "2026-11-25T13:45:01+00:00",
+        "message": "Add macOS port: Retro8Bit.saver and Retro 8-Bit app",
+        "sha": "45b5066",
+        "url": "https://github.com/todddube/retrosvr/commit/45b5066066ae5b84181b06fb09ac3060f46afba8"
+      },
+      "days_since_commit": 32,
+      "status": "recent",
+      "commits_30d": 0,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "release": null,
+      "built_with_claude": true
+    },
+    {
+      "name": "Wlprz",
+      "title": "Wlprz",
+      "tagline": "Live wallpapers for macOS: video, images and GPU shader scenes on every display, from the menu bar.",
+      "description": "",
+      "platform": "macOS",
+      "why": "Live wallpapers for macOS: videos, images and interactive GPU shader scenes, per display, with playlists, schedules and battery-aware playback.",
+      "image": null,
+      "url": "https://github.com/todddube/Wlprz",
+      "homepage": null,
+      "language": "Swift",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-11-25T19:27:40Z",
+      "last_commit": {
+        "date": "2026-12-05T15:43:47+00:00",
+        "message": "Update Makefile, README and project.yml",
+        "sha": "7427449",
+        "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
+      },
+      "days_since_commit": 21,
+      "status": "active",
+      "commits_30d": 1,
+      "activity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        0
+      ],
+      "release": null,
+      "built_with_claude": true
+    },
     {
       "name": "C64-Projects",
       "title": "C64 spritemove",
@@ -565,13 +677,13 @@
         "sha": "ec32e35",
         "url": "https://github.com/todddube/C64-Projects/commit/ec32e35ccc7e699893555c70e1d93663d19aca77"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 19,
       "activity": [
-        9,
+        10,
         1,
-        12,
+        11,
         0,
         0,
         0,
@@ -607,7 +719,7 @@
         "sha": "b371dd0",
         "url": "https://github.com/todddube/spacerunner/commit/b371dd01b03524d7227d9858a81eeb2a72137fda"
       },
-      "days_since_commit": 155,
+      "days_since_commit": 156,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -649,7 +761,7 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 20,
+      "days_since_commit": 21,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -661,8 +773,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
@@ -691,7 +803,7 @@
         "sha": "f101623",
         "url": "https://github.com/todddube/wthrr_mac/commit/f1016231a9e750c86b7feabf504d4f703afcfee4"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "status": "active",
       "commits_30d": 2,
       "activity": [
@@ -752,8 +864,8 @@
       "commits_30d": 5,
       "activity": [
         0,
-        0,
-        5,
+        3,
+        2,
         0,
         0,
         0,
@@ -789,13 +901,13 @@
         "sha": "36b6592",
         "url": "https://github.com/todddube/ipsweep/commit/36b6592e3767dadfd86d4b114b8f7257069e7b38"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 15,
       "status": "active",
       "commits_30d": 7,
       "activity": [
         0,
-        0,
-        6,
+        3,
+        3,
         0,
         0,
         0,
@@ -842,7 +954,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 20,
+      "days_since_commit": 21,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -854,8 +966,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
@@ -889,7 +1001,7 @@
         "sha": "8dbf8fe",
         "url": "https://github.com/todddube/lander/commit/8dbf8fe4baa30d5b361774239aa234431c719dd8"
       },
-      "days_since_commit": 152,
+      "days_since_commit": 153,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -936,7 +1048,7 @@
         "sha": "c134d88",
         "url": "https://github.com/todddube/vstat/commit/c134d88bfac4aa50e05c190f2a58d7cf287457e9"
       },
-      "days_since_commit": 129,
+      "days_since_commit": 130,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -985,7 +1097,7 @@
         "sha": "276ba78",
         "url": "https://github.com/todddube/bambuStalk/commit/276ba78f28e29ac8c75ea26deabbc13b637831ba"
       },
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1027,7 +1139,7 @@
         "sha": "3b35db8",
         "url": "https://github.com/todddube/ghostty-config/commit/3b35db81c123f48f602eb61228905e21a2e5b31b"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1090,8 +1202,8 @@
         0,
         0,
         0,
-        0,
-        24,
+        7,
+        17,
         0,
         2
       ],
@@ -1120,7 +1232,7 @@
         "sha": "0ee8dc8",
         "url": "https://github.com/todddube/homebrew-claudemon/commit/0ee8dc8f4d40a05da94d21ddb2f6f2851a0a8d59"
       },
-      "days_since_commit": 14,
+      "days_since_commit": 15,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1162,7 +1274,7 @@
         "sha": "0b7a065",
         "url": "https://github.com/todddube/python/commit/0b7a065fdbe15693b27d9d88e3492b7e0eb04826"
       },
-      "days_since_commit": 20,
+      "days_since_commit": 21,
       "status": "active",
       "commits_30d": 3,
       "activity": [
@@ -1174,8 +1286,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0
       ],
@@ -1204,7 +1316,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 20,
+      "days_since_commit": 21,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1216,8 +1328,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
@@ -1251,7 +1363,7 @@
         "sha": "e5e8c8a",
         "url": "https://github.com/todddube/audio_spec/commit/e5e8c8ad3dd3c7b07fadc87ee04d8ef200af8935"
       },
-      "days_since_commit": 406,
+      "days_since_commit": 407,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1293,7 +1405,7 @@
         "sha": "965dac8",
         "url": "https://github.com/todddube/agentic/commit/965dac8909e39197f30cb1e4fbef4b6460848fcb"
       },
-      "days_since_commit": 447,
+      "days_since_commit": 448,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1335,7 +1447,7 @@
         "sha": "25c62da",
         "url": "https://github.com/todddube/claude/commit/25c62daab4c2239af586f14f11236a80cdc6ce5b"
       },
-      "days_since_commit": 544,
+      "days_since_commit": 545,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1377,7 +1489,7 @@
         "sha": "3a6e961",
         "url": "https://github.com/todddube/docker/commit/3a6e961fa64a54757ea05ad1012969f5857a4232"
       },
-      "days_since_commit": 678,
+      "days_since_commit": 679,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [
@@ -1419,7 +1531,7 @@
         "sha": "d457300",
         "url": "https://github.com/todddube/powershell/commit/d4573009b11cb359b32175635ff128f4e6493968"
       },
-      "days_since_commit": 964,
+      "days_since_commit": 965,
       "status": "quiet",
       "commits_30d": 0,
       "activity": [

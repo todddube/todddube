@@ -24,7 +24,7 @@ CONFIG = ROOT / "key-projects.json"
 API = "https://api.github.com"
 FEATURED_KEYS = {"repo", "title", "tagline", "platform", "image", "path", "why"}
 MAX_WHY = 200
-COOP_KEYS = {"repo", "title", "tagline", "my_part", "platform", "image", "image_ref", "branch", "links"}
+COOP_KEYS = {"repo", "title", "why", "tagline", "my_part", "platform", "image", "image_ref", "branch", "links"}
 
 
 def check_coop(entries):

@@ -716,7 +716,7 @@
                         <p class="why">${esc(p.why || p.tagline)}</p>
                     </div>
                     <div class="tile-foot">
-                        <ul class="facts">${[p.platform && `<li>${esc(p.platform)}</li>`, p.release && `<li><a href="${esc(p.release.url)}">${esc(p.release.tag)}</a></li>`].filter(Boolean).join('')}</ul>
+                        <ul class="facts">${[p.maintainer && `<li>by ${esc(p.maintainer)}</li>`, p.platform && `<li>${esc(p.platform)}</li>`, p.release && `<li><a href="${esc(p.release.url)}">${esc(p.release.tag)}</a></li>`].filter(Boolean).join('')}</ul>
                         <div class="bars grow" role="img" aria-label="${p.activity.reduce((a, b) => a + b, 0)} commits in the last 12 weeks">${bars(p.activity, 4, true)}</div>
                         <p class="last">Last commit ${ago(p.last_commit.date)}</p>
                     </div>

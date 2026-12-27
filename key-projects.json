@@ -114,6 +114,7 @@
     {
       "repo": "ChathurangaBW/tokenotch",
       "title": "Tokenotch",
+      "why": "Claude usage in the Mac menu bar, by ChathurangaBW. I added the live activity graph, the session counter and the Xcode project.",
       "platform": "macOS menu bar",
       "tagline": "Your Claude session and weekly usage as two small bars in the Mac menu bar. A native Swift app by ChathurangaBW.",
       "my_part": "The live activity graph, Claude Code session counter, About window, Xcode project and newest-copy takeover, plus the idea for the seasonal themes.",
@@ -122,6 +123,7 @@
     {
       "repo": "EnricoFlammini/Dashboard_EERO",
       "title": "eero Dashboard",
+      "why": "Mesh Wi-Fi dashboard by Enrico Flammini. I built its native macOS menu bar app, merged for 1.8.4.",
       "platform": "macOS app · web · Docker",
       "tagline": "Self-hosted dashboard for eero mesh Wi-Fi networks, by Enrico Flammini, now with a native macOS menu bar app.",
       "my_part": "The native macOS menu bar app (merged for 1.8.4; a preview you build yourself), eero app parity for settings, wiring, data transfer and Thread, guest network devices and fixes.",
@@ -139,7 +141,7 @@
   "include_forks": [],
   "top_count": 6,
   "site_pinned": ["NightDriverStrip"],
-  "pinned": ["claudeMon", "macOSMCP", "paratroopers-rebuild", "retrosvr", "Wlprz"],
+  "pinned": ["claudeMon", "macOSMCP", "tokenotch", "Dashboard_EERO", "paratroopers-rebuild"],
   "exclude": [
     "todddube",
     "agentic_demo",

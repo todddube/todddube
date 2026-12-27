@@ -10,8 +10,8 @@ import validate_config as vc  # noqa: E402
 
 
 def commit(sha, days=1, parents=1):
-    return {"sha": sha, "parents": [{}] * parents,
-            "commit": {"author": {"date": (up.NOW - timedelta(days=days)).isoformat()}}}
+    return {"sha": sha, "parents": [{}] * parents, "html_url": f"https://github.com/them/app/commit/{sha}",
+            "commit": {"message": f"fix {sha}\n\nbody", "author": {"date": (up.NOW - timedelta(days=days)).isoformat()}}}
 
 
 def fake_get(path, **params):
@@ -34,6 +34,7 @@ class Coop(unittest.TestCase):
         self.assertEqual(sum(p["activity"]), 2)
         self.assertEqual(p["commits_30d"], 1)
         self.assertEqual(p["merged_prs"], 2)
+        self.assertEqual((p["last_commit"]["sha"], p["last_commit"]["message"]), ("a", "fix a"))
         self.assertEqual(p["image"], "https://raw.githubusercontent.com/them/app/abc/a%20b.png")
 
     def test_missing_repo(self):

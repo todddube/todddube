@@ -280,6 +280,7 @@ def build_coop(entry, owner, cfg):
         "maintainer": r["owner"]["login"],
         "title": entry.get("title") or r["name"],
         "tagline": entry.get("tagline") or r.get("description") or "",
+        "why": entry.get("why"),
         "my_part": entry.get("my_part"),
         "platform": entry.get("platform"),
         "language": r.get("language"),
@@ -291,7 +292,12 @@ def build_coop(entry, owner, cfg):
         "prs_url": f"{r['html_url']}/pulls?q=is%3Apr+is%3Amerged+author%3A{owner}",
         "activity": activity,
         "commits_30d": sum(1 for c in commits if (NOW - parse_date(c["commit"]["author"]["date"])).days < 30),
-        "last_commit": {"date": latest["commit"]["author"]["date"] if latest else None},
+        "last_commit": {
+            "date": latest["commit"]["author"]["date"] if latest else None,
+            "message": latest["commit"]["message"].split("\n")[0] if latest else None,
+            "sha": latest["sha"][:7] if latest else None,
+            "url": latest["html_url"] if latest else None,
+        },
         "release": {"tag": release["tag_name"], "url": release["html_url"]} if release else None,
     }
 
@@ -524,7 +530,9 @@ def render_top(projects):
     rows = ["| Project | Commits (30 days) | Last 12 weeks |", "|---|---|---|"]
     for p in projects:
         rows.append(
-            f"| **[{md_escape(p['title'])}]({p['url']})**<br><sub>{md_escape(p['tagline'])}</sub> "
+            f"| **[{md_escape(p['title'])}]({p['url']})**<br><sub>{md_escape(p['tagline'])}"
+            + (f" My commits only." if p.get("maintainer") else "")
+            + f"</sub> "
             f"| {p['commits_30d']} | `{spark(p['activity'])}` |"
         )
     return "\n".join(rows)
@@ -664,6 +672,14 @@ def main():
         **metrics_history,
     }, indent=2, ensure_ascii=False) + "\n")
 
+    coop = []
+    for entry in cfg.get("coop", []):
+        p = build_coop(entry, owner, cfg)
+        if p:
+            coop.append(p)
+        else:
+            print(f"::warning::Co-op repo '{entry['repo']}' in key-projects.json was not found")
+
     by_name = {p["name"]: p for p in projects}
     featured = [by_name[f["repo"]] for f in cfg.get("featured", []) if f["repo"] in by_name]
     for f in cfg.get("featured", []):
@@ -673,10 +689,12 @@ def main():
     # The most active projects (commits in the last 30 days) become highlight tiles at the top
     pinned = cfg.get("pinned", [])
     site_pinned = cfg.get("site_pinned", [])  # pinned on the website only; the profile README skips them
+    # A co-op project can be pinned by its repo name; unpinned ones never compete for a tile
+    pinned_coop = [p for p in coop if p["name"] in pinned + site_pinned and p["name"] not in by_name]
     for n in pinned + site_pinned:
-        if n not in by_name:
+        if n not in by_name and n not in {p["name"] for p in pinned_coop}:
             print(f"::warning::Pinned repo '{n}' in key-projects.json was not found among public repos")
-    top = pick_top(projects, cfg.get("top_count", 4), pinned + site_pinned)
+    top = pick_top(projects + pinned_coop, cfg.get("top_count", 4), pinned + site_pinned)
     for p in top:
         p["pinned"] = p["name"] in pinned or p["name"] in site_pinned
         p["site_only"] = p["name"] in site_pinned
@@ -687,14 +705,6 @@ def main():
         key=lambda p: p["last_commit"]["date"], reverse=True,
     )
     feed = pinned_board(top) if pinned or site_pinned else leader_board(feed, cfg.get("activity_items", 8))
-
-    coop = []
-    for entry in cfg.get("coop", []):
-        p = build_coop(entry, owner, cfg)
-        if p:
-            coop.append(p)
-        else:
-            print(f"::warning::Co-op repo '{entry['repo']}' in key-projects.json was not found")
 
     data = {
         "generated_at": NOW.isoformat(timespec="seconds"),
