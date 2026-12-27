@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:11:26+00:00",
+  "generated_at": "2026-12-27T15:53:48+00:00",
   "owner": "todddube",
   "totals": {
     "projects": 26,
@@ -255,8 +255,8 @@
       "commits_30d": 13,
       "activity": [
         5,
-        4,
-        3,
+        5,
+        2,
         0,
         0,
         0,
@@ -336,8 +336,8 @@
       "merged_prs": 27,
       "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
       "activity": [
-        2,
-        14,
+        4,
+        12,
         4,
         18,
         8,
@@ -436,20 +436,20 @@
         "sha": "c1b9b35",
         "url": "https://github.com/todddube/NightDriverStrip/commit/c1b9b35cd88d3087d8e779ea7efece30acfe9af0"
       },
-      "days_since_commit": 20,
+      "days_since_commit": 21,
       "status": "active",
       "commits_30d": 86,
       "activity": [
         1,
         0,
         0,
-        0,
         11,
         0,
         0,
         0,
-        73,
-        13,
+        0,
+        86,
+        0,
         0,
         0
       ],
@@ -529,8 +529,8 @@
       "merged_prs": 27,
       "prs_url": "https://github.com/EnricoFlammini/Dashboard_EERO/pulls?q=is%3Apr+is%3Amerged+author%3Atodddube",
       "activity": [
-        2,
-        14,
+        4,
+        12,
         4,
         18,
         8,
@@ -622,7 +622,7 @@
         "sha": "7427449",
         "url": "https://github.com/todddube/Wlprz/commit/7427449bcd0a4a26f21cfa5526a3f071f7599bf0"
       },
-      "days_since_commit": 21,
+      "days_since_commit": 22,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -748,11 +748,11 @@
         "sha": "c1c3c8c",
         "url": "https://github.com/todddube/vstat_mac/commit/c1c3c8cffbd8e414e488bb0e331c8217ed46ee4d"
       },
-      "days_since_commit": 21,
+      "days_since_commit": 22,
       "status": "active",
       "commits_30d": 1,
       "activity": [
-        2,
+        0,
         0,
         0,
         0,
@@ -846,7 +846,7 @@
         "sha": "b169e0e",
         "url": "https://github.com/todddube/c64-agent-kit/commit/b169e0e88ef1a2357e5039c4a1fa06375fb7d50b"
       },
-      "days_since_commit": 1,
+      "days_since_commit": 2,
       "status": "active",
       "commits_30d": 5,
       "activity": [
@@ -941,7 +941,7 @@
         "sha": "9992e3a",
         "url": "https://github.com/todddube/reviewAppPerms/commit/9992e3a80981d075a1617e95022737b38e9c8258"
       },
-      "days_since_commit": 21,
+      "days_since_commit": 22,
       "status": "active",
       "commits_30d": 1,
       "activity": [
@@ -1177,7 +1177,7 @@
         "sha": "dd47c99",
         "url": "https://github.com/todddube/RasterKick/commit/dd47c99ad0d266a7804f149630c05ea4ee492e80"
       },
-      "days_since_commit": 6,
+      "days_since_commit": 7,
       "status": "active",
       "commits_30d": 26,
       "activity": [
@@ -1189,10 +1189,10 @@
         0,
         0,
         0,
-        7,
         17,
-        0,
-        2
+        7,
+        2,
+        0
       ],
       "release": null,
       "built_with_claude": false
@@ -1303,7 +1303,7 @@
         "sha": "5a09064",
         "url": "https://github.com/todddube/wthrr_windows/commit/5a090647a9caa862f64b6f88fffc40c44e9748ee"
       },
-      "days_since_commit": 21,
+      "days_since_commit": 22,
       "status": "active",
       "commits_30d": 1,
       "activity": [
