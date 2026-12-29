@@ -1,12 +1,14 @@
 import sys
 import unittest
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import update_projects as up  # noqa: E402
 import validate_config as vc  # noqa: E402
+import weekly_recap as wr  # noqa: E402
 
 
 def commit(sha, days=1, parents=1):
@@ -40,6 +42,16 @@ class Coop(unittest.TestCase):
     def test_missing_repo(self):
         with mock.patch.object(up, "get", lambda *a, **k: None):
             self.assertIsNone(up.build_coop({"repo": "them/gone"}, "me", {}))
+
+    def test_weekly_recap_skips_coop_entries(self):
+        week = {"commits": 1, "projects": 1, "active_days": 1, "claude_commits": 0, "top_project": None}
+        mine = {"title": "Mine", "created_at": "2026-12-22T12:00:00Z",
+                "release": {"tag": "v1", "date": "2026-12-23T12:00:00Z"}}
+        theirs = {"title": "Theirs", "maintainer": "them", "release": {"tag": "v9"}}
+        _, body = wr.build_recap({"weeks": {"2026-12-21": week}}, [theirs, mine], date(2026, 12, 29),
+                                 ZoneInfo("America/New_York"))
+        self.assertIn("**Released:** Mine v1", body)
+        self.assertNotIn("Theirs", body)
 
     def test_config_errors(self):
         errors, warnings = vc.check_coop([{"repo": "noslash"}, {"repo": "a/b", "links": [{"label": "x"}], "oops": "y"}])

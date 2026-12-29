@@ -99,6 +99,9 @@ def build_recap(weekly, projects, today, tz, metrics=None):
 
     trend = [weeks.get((start - timedelta(days=7 * i)).isoformat(), {}).get("commits", 0) for i in range(11, -1, -1)]
 
+    # Co-op entries are other people's projects: their releases and repos aren't mine to report
+    projects = [p for p in projects if not p.get("maintainer")]
+
     shipped = [
         f"{p['title']} {p['release']['tag']}"
         for p in projects if p.get("release") and start <= local_date(p["release"]["date"], tz) <= end
