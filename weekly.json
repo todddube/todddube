@@ -220,13 +220,13 @@
       }
     },
     "2026-12-28": {
-      "commits": 3,
-      "projects": 1,
-      "active_days": 3,
-      "claude_commits": 0,
+      "commits": 9,
+      "projects": 3,
+      "active_days": 4,
+      "claude_commits": 5,
       "top_project": {
         "title": "Paratroopers: Air Assault",
-        "commits": 3
+        "commits": 4
       }
     }
   }
